@@ -48,7 +48,23 @@ def pid(value: Any) -> str:
 
 
 def normalize_event(record: Mapping[str, Any]) -> dict[str, Any]:
-    """Canonical fields for Sysmon 1 and Security-Auditing 4688; no trust inference."""
+    """Chuẩn hóa tên trường giữa Sysmon Event 1 và Windows Security Auditing Event 4688.
+
+    Lý do và quy tắc chuyển đổi:
+    - Sysmon Event 1 dùng các trường: `Image`, `ProcessId`, `ParentProcessId`, `ParentImage`.
+    - Windows Security Event 4688 dùng các trường khác biệt:
+      + `NewProcessName` -> ánh xạ sang `image`.
+      + `NewProcessId` -> ánh xạ sang `processid`.
+      + `CreatorProcessId` -> ánh xạ sang `parentprocessid`.
+      + `ParentProcessName` / `CreatorProcessName` -> ánh xạ sang `parentimage`.
+      + `MandatoryLabel` (SID đặc quyền của Windows) -> ánh xạ sang mức độ toàn vẹn (IntegrityLevel):
+        * S-1-16-0: Untrusted
+        * S-1-16-4096: Low (Sandbox, trình duyệt)
+        * S-1-16-8192: Medium (Người dùng thông thường)
+        * S-1-16-12288: High (Chạy quyền Administrator/Elevated)
+        * S-1-16-16384: System (Dịch vụ hệ thống NT AUTHORITY\\SYSTEM)
+        * S-1-16-20480: Installer
+    """
     fields = _flatten(record)
     event_id = text(fields.get("eventid", fields.get("eventcode", "")))
     if event_id == "4688" and ("newprocessid" in fields or "newprocessname" in fields):
@@ -78,16 +94,6 @@ def timestamp(value: Any) -> datetime | None:
     return (parsed.replace(tzinfo=timezone.utc) if parsed.tzinfo is None else parsed).astimezone(timezone.utc)
 
 
-def boolean(value: Any) -> bool | None:
-    """Decode explicit signature flags; missing or unfamiliar values stay unknown."""
-    value = text(value).lower()
-    if value in {"true", "1", "yes", "valid", "trusted"}:
-        return True
-    if value in {"false", "0", "no", "invalid", "unsigned", "expired", "untrusted", "notsigned", "hashmismatch", "nottrusted"}:
-        return False
-    return None
-
-
 def parse_label(value: Any) -> int | None:
     """Decode ground truth using -1=malicious, +1=benign (never infer labels)."""
     value = text(value).lower()
@@ -111,11 +117,7 @@ def sha256(value: Any) -> str:
 
 @dataclass(frozen=True)
 class ProcessRecord:
-    """One process with explicitly observed identity, PE and signature metadata.
-
-    signature_valid refers to validity of the signature; signer is the certificate
-    subject, not the PE CompanyName. Neither Image nor CompanyName proves trust.
-    """
+    """A Sysmon process; Microsoft identity is resolved by exact hash lookup."""
 
     process_guid: str = ""
     parent_process_guid: str = ""
@@ -125,8 +127,7 @@ class ProcessRecord:
     integrity_level: str = ""
     sha256: str = ""
     original_file_name: str = ""
-    signer: str = ""
-    signature_valid: bool | None = None
+    is_microsoft_binary: bool = False
     computer: str = ""
     label: int | None = None
     source: str = ""
@@ -140,28 +141,23 @@ class ProcessRecord:
         """Case-insensitive Windows executable basename, independent of host OS."""
         return ntpath.basename(self.image).lower()
 
-    @property
-    def microsoft_signed(self) -> bool:
-        """Require an explicit valid signature and Microsoft certificate subject."""
-        subject = self.signer.strip().lower()
-        names = {"microsoft corporation", "microsoft windows", "microsoft windows publisher", "microsoft windows hardware compatibility publisher"}
-        attributes = {k.strip(): v.strip() for k, v in re.findall(r"(?:^|[,;])\s*(cn|o)\s*=\s*([^,;]+)", subject)}
-        microsoft = (attributes["o"] == "microsoft corporation" if "o" in attributes
-                     else attributes.get("cn", subject) in names)
-        return self.signature_valid is True and microsoft
 
 
 @dataclass(frozen=True)
 class ProcessPair:
-    """Joined processes; label is the child's ground truth, when provided."""
+    """Đối tượng cặp tiến trình Cha - Con đã được ghép cặp.
+    - label: Nhãn ground-truth của tiến trình con (-1: mã độc/tấn công, +1: bình thường).
+    - inline_parent: True nếu thông tin tiến trình cha được trích từ sự kiện con thay vì sự kiện cha riêng biệt.
+    """
 
     parent: ProcessRecord
     child: ProcessRecord
     inline_parent: bool = False
+    allow_inferred_microsoft: bool = False
 
     @property
     def time_diff(self) -> float | None:
-        """Real creation delta in seconds, or None if either timestamp is absent."""
+        """Khoảng cách thời gian tạo giữa con và cha tính bằng giây (delta = child - parent)."""
         if self.parent.utc_time is None or self.child.utc_time is None:
             return None
         return (self.child.utc_time - self.parent.utc_time).total_seconds()
@@ -172,11 +168,16 @@ class ProcessPair:
 
     @property
     def eligible(self) -> bool:
-        return self.parent.microsoft_signed or self.child.microsoft_signed
+        """Require a Microsoft hash, or explicit opt-in to provisional identity."""
+        verified = self.parent.is_microsoft_binary or self.child.is_microsoft_binary
+        inferred = any(p.metadata.get('microsoft_identity_status') == 'inferred' for p in (self.parent, self.child))
+        return verified or (self.allow_inferred_microsoft and inferred)
 
 
 def _flatten(record: Mapping[str, Any]) -> dict[str, Any]:
-    """Flatten common Event/System/EventData wrappers and retain named Data fields."""
+    """Làm phẳng đệ quy các cấu trúc JSON/XML lồng nhau (nested) từ log Windows/Sysmon/Splunk/Winlogbeat.
+    Chuyển đổi thành dict một cấp với các khóa chuẩn hóa (chữ thường, bỏ ký tự đặc biệt).
+    """
     result: dict[str, Any] = {}
 
     def visit(value: Any, prefix: str = "", role: str = "") -> None:
@@ -300,10 +301,6 @@ class DataLoader:
         def get(*names: str) -> Any:
             return next((fields[key(prefix + name)] for name in names if text(fields.get(key(prefix + name)))), "")
 
-        valid = boolean(get("SignatureValid", "SignatureStatus"))
-        signed = boolean(get("Signed"))
-        if signed is False:
-            valid = False
         return ProcessRecord(
             process_guid=text(get("ProcessGuid")).lower(),
             parent_process_guid=text(get("ParentProcessGuid")).lower() if not prefix else "",
@@ -313,8 +310,6 @@ class DataLoader:
             integrity_level=text(get("IntegrityLevel", "ProcessIntegrityLevel")),
             sha256=sha256(get("SHA256", "Hashes")),
             original_file_name=text(get("OriginalFileName")),
-            signer=text(get("Signer", "Signature", "SignatureSubject")),
-            signature_valid=valid,
             computer=text(fields.get("computer", fields.get("computername", fields.get("hostname", fields.get("host", ""))))).lower(),
             label=parse_label(get("Label", "GroundTruth")) if not prefix else None,
             source=source,
@@ -335,7 +330,7 @@ class DataLoader:
         for entry in entries:
             path = Path(entry)
             if self.production:
-                from .pipeline.data_policy import reject_fixture_path
+                from .data_policy import reject_fixture_path
                 reject_fixture_path(path)
             if not path.exists():
                 raise FileNotFoundError(path)
@@ -343,6 +338,25 @@ class DataLoader:
         return self._pair((r, str(p)) for p in dict.fromkeys(files) for r in self._read(p))
 
     def _pair(self, rows: Iterable[tuple[Mapping[str, Any], str]]) -> list[ProcessPair]:
+        """Ghép cặp các sự kiện tiến trình trong bộ nhớ (in-memory join).
+
+        Giải thuật xử lý:
+        1. Phân loại và lập chỉ mục nhanh:
+           - `processes`: Dictionary ánh xạ `(dataset_id, computer, process_guid) -> ProcessRecord`.
+             Dùng cho việc ghép cặp chính xác theo Sysmon ProcessGuid.
+           - `pid_events`: Dictionary gom nhóm các sự kiện theo `(dataset_id, computer, pid)`.
+             Dùng cho việc ghép cặp Security Event 4688 (nơi PID bị hệ điều hành tái sử dụng).
+        2. Sắp xếp dòng thời gian PID (`history.sort(key=lambda r: r.utc_time)`):
+           - Với mỗi máy tính và mỗi PID, các tiến trình được xếp tăng dần theo thời gian tạo.
+        3. Ghép cặp con với cha:
+           - Ưu tiên 1 (Sysmon): Tìm cha theo `child.parent_process_guid`.
+           - Ưu tiên 2 (Event 4688): Dùng thuật toán tìm kiếm nhị phân `bisect_right` trên danh sách thời gian `pid_times`:
+             Tìm tiến trình cha mang `parent_process_id` được tạo ngay trước hoặc cùng thời điểm con sinh ra (`child.utc_time`).
+           - Ưu tiên 3 (Inline fallback): Nếu không có sự kiện cha độc lập trong log, tạo cha từ thông tin inline nhúng kèm.
+        4. Loại bỏ các cặp không hợp lệ:
+           - Tiến trình cha tự trỏ vào chính nó (`parent is child`).
+           - Khoảng cách thời gian âm (`time_diff < 0`, tức cha sinh sau con).
+        """
         self.stats = {k: 0 for k in ("records", "filtered_events", "invalid_records", "duplicate_events", "missing_parents", "inline_parents", "negative_deltas", "pairs")}
         processes: dict[tuple[str, str, str], ProcessRecord] = {}
         events: list[tuple[ProcessRecord, ProcessRecord]] = []
@@ -352,9 +366,9 @@ class DataLoader:
             try:
                 fields = normalize_event(row)
                 if self.production:
-                    from .pipeline.data_policy import reject_synthetic_record
+                    from .data_policy import reject_synthetic_record
                     reject_synthetic_record(fields)
-                event_id = text(fields.get("eventid", fields.get("eventcode", fields.get("winlogeventid", fields.get("eventcode", "")))))
+                event_id = text(fields.get("eventid", fields.get("eventcode", fields.get("winlogeventid", ""))))
                 provider = text(fields.get("providername", fields.get("winlogprovidername", "")))
                 if (not event_id and not self.assume_event_id1) or (event_id and event_id not in {"1", "1.0", "4688"}) or (provider and event_id != "4688" and "sysmon" not in provider.lower()):
                     self.stats["filtered_events"] += 1
@@ -383,12 +397,14 @@ class DataLoader:
                 self.stats["invalid_records"] += 1
                 if self.strict or self.production and "Synthetic" in str(exc):
                     raise ValueError(f"{source}, record {number}: {exc}") from exc
+        # Sắp xếp các sự kiện PID theo thời gian để chuẩn bị tìm kiếm nhị phân
         for history in pid_events.values():
             history.sort(key=lambda record: record.utc_time)
         pid_times = {scope: [record.utc_time for record in history] for scope, history in pid_events.items()}
         pairs: list[ProcessPair] = []
         for child, inline in events:
             parent = processes.get((child.dataset_id, child.computer, child.parent_process_guid)) if child.parent_process_guid else None
+            # Tìm kiếm nhị phân theo PID và mốc thời gian nếu không có GUID
             if parent is None and not child.parent_process_guid and child.parent_process_id and child.utc_time:
                 scope = (child.dataset_id, child.computer, child.parent_process_id)
                 history = pid_events.get(scope, [])
@@ -408,8 +424,8 @@ class DataLoader:
                 parent = replace(inline, process_guid=child.parent_process_guid)
                 self.stats["inline_parents"] += 1
             else:
-                # Fill missing fields only; the actual parent event takes precedence.
-                updates = {name: getattr(inline, name) for name in ("image", "command_line", "integrity_level", "sha256", "original_file_name", "signer", "signature_valid", "utc_time") if getattr(parent, name) in ("", None) and getattr(inline, name) not in ("", None)}
+                # Bổ sung các trường còn thiếu từ thông tin inline nếu sự kiện cha chưa có
+                updates = {name: getattr(inline, name) for name in ("image", "command_line", "integrity_level", "sha256", "original_file_name", "utc_time") if getattr(parent, name) in ("", None) and getattr(inline, name) not in ("", None)}
                 parent = replace(parent, **updates)
             pair = ProcessPair(parent, child, inline_parent=inline_parent)
             if pair.time_diff is not None and pair.time_diff < 0:

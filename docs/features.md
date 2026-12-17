@@ -1,6 +1,7 @@
 # Danh mục và Đặc tả 44 Đặc trưng (44-Dimensional Feature Vector) trong LotLDetectionV2
 
-Hệ thống **LotLDetectionV2** trích xuất vector đặc trưng **44 chiều cố định** cho mỗi cặp tiến trình **Cha – Con (Parent-Child Process Pair)**. Kiến trúc đặc trưng này được cài đặt chính xác dựa trên Chương 5 (Mục 5.2.3, Bảng 5 & Bảng 7) trong luận văn của **Utz Nisslmueller (2022)**.
+The process-pair representation is adapted from the thesis for Sysmon 1 input.
+It contains 44 features and uses hash-based Microsoft identity filtering.
 
 ---
 
@@ -43,7 +44,7 @@ $$\text{Vector (44)} = [\underbrace{\text{Child F1 \dots F18}}_{18} \quad \Vert 
 
 ---
 
-## 3. Chi tiết 8 Đặc trưng Ngữ cảnh ($F_{19} \dots F_{26}$)
+## 3. Chi tiết 8 Đặc trưng Ngữ cảnh ($F_{19} \dots F_{25}$)
 
 | ID | Tên Đặc trưng trong Mã nguồn | Loại | Mô tả chi tiết | Ý nghĩa Phát hiện |
 | :---: | :--- | :---: | :--- | :--- |
@@ -51,21 +52,17 @@ $$\text{Vector (44)} = [\underbrace{\text{Child F1 \dots F18}}_{18} \quad \Vert 
 | **F20** | `F20_child_image` | Float | Giá trị nhúng 1 chiều (`FastText dim=1`) của đường dẫn ảnh tiến trình **Con**. | Phân biệt hành vi hợp lệ của từng binary cụ thể (ví dụ `cp` vs `extrac32`). |
 | **F21** | `F21_parent_filename_mismatch` | Boolean | `1` nếu tên file cha gọi ra khác với `OriginalFileName` trong PE Header, ngược lại `0`. | Bắt kỹ thuật ngụy trang (Masquerading: đổi tên hacker tool thành tên hệ thống). |
 | **F22** | `F22_child_filename_mismatch` | Boolean | `1` nếu tên file con gọi ra khác với `OriginalFileName` trong PE Header, ngược lại `0`. | Bắt kỹ thuật đổi tên LOLBin để trốn tránh phát hiện. |
-| **F23** | `F23_time_delta` | Float | Độ lệch thời gian sinh giữa cha và con ($\Delta t = t_{child} - t_{parent}$), chuẩn hóa Min-Max về đoạn $[0, 1]$. | Phân biệt tiến trình được gọi tự động bằng script ($\Delta t \approx 0$) hay do người dùng gõ tay. |
+| **F23** | `F23_time_delta` | Float | Độ lệch thời gian sinh giữa cha và con ($\Delta t = t_{child} - t_{parent}$), tính bằng giây; dùng 0 khi thiếu mốc thời gian. | Phân biệt tiến trình được gọi tự động bằng script ($\Delta t \approx 0$) hay do người dùng gõ tay. |
 | **F24** | `F24_parent_integrity` | Integer | Mức đặc quyền Integrity Level của Cha (Untrusted=1, Low=2, Medium=3, High=4, System=5, Installer=6). | Xác lập mô hình đặc quyền chuẩn giữa cha và con. |
 | **F25** | `F25_child_integrity` | Integer | Mức đặc quyền Integrity Level của Con (quy đổi tương tự thang 1..6). | Phát hiện hành vi leo thang đặc quyền bất thường (UAC Bypass, Privilege Escalation). |
-| **F26** | `F26_invalid_signature` | Boolean | `1` nếu có ít nhất một tiến trình trong cặp **không có chữ ký Microsoft hợp lệ**, ngược lại `0`. | Xác minh nguồn gốc Authenticode (bộ lọc then chốt của bài toán LOLBin). |
+| **F26** | `F26_not_both_microsoft` | Boolean | `0` khi hash của cả cha và con đều được nhận diện là Microsoft; `1` khi ít nhất một bên chưa được nhận diện là Microsoft. | Chỉ dùng kết quả tra hash, không kiểm tra chữ ký. Giá trị `1` không đồng nghĩa với tấn công. |
 
 ---
 
-## 4. So sánh với bài báo của Utz Nisslmueller (2022)
+## 4. Adaptation for Sysmon 1
 
-Hệ thống mã nguồn trong dự án **LotLDetectionV2** tuân thủ **100% logic toán học và kỹ thuật** của bài báo gốc:
-
-1. **Số lượng chiều không gian (Dimensionality):** Hoàn toàn trùng khớp cố định 44 chiều ($18 \times 2 + 8 = 44$).
-2. **Chi tiết F7 (`f7_mode`):** Trong bài báo (trang 22), tác giả in nhầm điều kiện $p > 0.05$ cho Chi-square (ngược với chuẩn thống kê là $p < 0.05$). Mã nguồn dự án rất tinh tế khi cung cấp cờ `--f7-mode`:
-   - `paper`: Tái lập chuẩn xác 100% bug của bài báo ($p > 0.05$).
-   - `statistical`: Sử dụng điều kiện chuẩn kiểm định giả thuyết thống kê ($p < 0.05$).
-3. **Chi tiết F15 (Entropy & Base64):** Sử dụng đúng ngưỡng Shannon Entropy $> 7.0$ và hàm kiểm tra `base64.b64decode` chuẩn xác như mô tả ở Trang 25 của luận văn.
-4. **Chi tiết F19-F20 (Image Embedder):** Sử dụng FastText n-gram thu gọn về đúng `dim=1` để phản ánh đường dẫn ảnh mà không làm bùng nổ số chiều.
-5. **Chi tiết F26 (Signature Filter):** Lọc Authenticode dựa trên định nghĩa LOLBin gốc (Định nghĩa 2.1.1): LOLBin bắt buộc phải là binary chính hãng được ký bởi Microsoft.
+The current representation has 44 features: 18 child command features, 18 parent
+command features and 8 contextual features (F19-F26). It adapts the thesis rather
+than reproducing its full feature set. F23 uses seconds directly, without scaling.
+Microsoft identity is resolved separately through exact hash evidence; raw event
+publisher names, company strings and paths do not establish identity.

@@ -1,4 +1,4 @@
-"""Extract the fixed 44-dimensional representation described in thesis §5.2.3.
+"""Extract the 44-dimensional representation adapted from thesis section 5.2.3.
 
 Order: child F1..F18, parent F1..F18, contextual F19..F26. These features
 are indicators of behavior, not independent verdicts of maliciousness.
@@ -34,7 +34,7 @@ COMMAND_FEATURES = (
 CONTEXT_FEATURES = (
     "F19_parent_image", "F20_child_image", "F21_parent_filename_mismatch",
     "F22_child_filename_mismatch", "F23_time_delta", "F24_parent_integrity",
-    "F25_child_integrity", "F26_invalid_signature",
+    "F25_child_integrity", "F26_not_both_microsoft",
 )
 FEATURE_NAMES = tuple(f"{role}_F{i}_{name}" for role in ("child", "parent")
                       for i, name in enumerate(COMMAND_FEATURES, 1)) + CONTEXT_FEATURES
@@ -51,7 +51,9 @@ ADS_PATTERN = re.compile(r"[A-Za-z0-9_.-]+\.[A-Za-z0-9]+:[A-Za-z0-9_.-]+(?:\.[A-
 
 
 def shannon_entropy(value: str) -> float:
-    """Empirical Shannon entropy in bits per character, as requested in F15."""
+    """Tính toán độ hỗn loạn thông tin Shannon Entropy (bit/ký tự) của chuỗi.
+    Dùng trong đặc trưng F15 để phát hiện chuỗi ngẫu nhiên hoặc chuỗi mã hóa obfuscated (ngưỡng > 7.0).
+    """
     if not value:
         return 0.0
     return -sum((count / len(value)) * math.log2(count / len(value)) for count in Counter(value).values())
@@ -63,8 +65,6 @@ class FeatureExtractor:
     f7_mode='statistical' marks p<0.05; 'paper' intentionally reproduces the
     inverted p>0.05 condition printed on thesis page 22. Laplace smoothing avoids
     undefined chi-square statistics when a character class was absent in history.
-    Unknown PE filenames yield mismatch=0; unknown signatures conservatively
-    yield F26=1. Missing context is also exposed in pipeline coverage reports.
     """
 
     def __init__(self, references: ReferenceDatabase, *, f7_mode: str = "paper",
@@ -87,8 +87,11 @@ class FeatureExtractor:
 
     @staticmethod
     def _locations(command: str) -> tuple[list[str], list[str], list[str]]:
+        """Phân tách chuỗi dòng lệnh thành 3 loại đường dẫn: URLs, mạng UNC và đường dẫn cục bộ (Local).
+        Lưu ý: Phải tách URL trước rồi mới tìm Local Path, tránh nhận diện nhầm URI path thành ổ đĩa cục bộ.
+        """
         urls = [m.group().rstrip(").,;") for m in URL_PATTERN.finditer(command)]
-        # Remove URLs before looking for drive paths; URL paths must not count as local.
+        # Xóa URLs khỏi chuỗi trước khi tìm kiếm UNC và đường dẫn cục bộ
         without_urls = URL_PATTERN.sub(" ", command)
         uncs = [(m.group(1) or m.group(2)).rstrip(").,;") for m in UNC_PATTERN.finditer(without_urls)]
         locals_ = [m.group(1) or m.group(2) for m in LOCAL_PATTERN.finditer(UNC_PATTERN.sub(" ", without_urls))]
@@ -96,6 +99,7 @@ class FeatureExtractor:
 
     @staticmethod
     def _extension(path: str) -> str:
+        """Trích xuất phần mở rộng tệp (.exe, .ps1, v.v.), hỗ trợ bóc tách từ cả URL."""
         if path.lower().startswith(("http://", "https://")):
             try:
                 path = urlsplit(path).path
@@ -104,10 +108,12 @@ class FeatureExtractor:
         return ntpath.splitext(unquote(path).rstrip("\"'.,;)"))[1].lower()
 
     def _protected(self, path: str) -> bool:
+        """Kiểm tra đường dẫn có nằm trong thư mục hệ thống được bảo vệ (C:\\Windows, %SystemRoot%) hay không."""
         path = ntpath.normpath(path).lower()
         return any(path == root or path.startswith(root + "\\") for root in self.privileged_directories)
 
     def _hostnames(self, command: str, urls: list[str], uncs: list[str]) -> set[str]:
+        """Bóc tách toàn bộ hostname, địa chỉ IP và tên miền DNS độc lập khỏi câu lệnh."""
         hosts: set[str] = set()
         for url in urls:
             try:
@@ -124,13 +130,13 @@ class FeatureExtractor:
                 hosts.add(str(ipaddress.IPv4Address(match.group())))
             except ipaddress.AddressValueError:
                 pass
-        # Bare DNS names are useful too. Exclude all known file suffixes and paths.
-        file_extensions = EXECUTABLE_EXTENSIONS | self.references.suspicious_extensions | {".txt", ".log", ".json", ".xml", ".csv", ".bin", ".dat", ".png", ".jpg", ".pdf"}
+        # Tìm tên miền DNS rời trong câu lệnh, loại trừ các đuôi file thông dụng
+        file_extensions = (EXECUTABLE_EXTENSIONS | self.references.suspicious_extensions
+                           | {".txt", ".log", ".json", ".xml", ".csv", ".bin", ".dat", ".png", ".jpg", ".pdf"}) - {".com"}
         remaining = URL_PATTERN.sub(" ", command)
         remaining = LOCAL_PATTERN.sub(" ", remaining)
         remaining = UNC_PATTERN.sub(" ", remaining)
         remaining = re.sub(r'^\s*(?:"[^"]*"|[^\s]+)', " ", remaining, count=1)
-        file_extensions = file_extensions - {".com"}
         for match in DOMAIN_PATTERN.finditer(remaining):
             host = match.group().lower()
             if ntpath.splitext(host)[1] not in file_extensions:
@@ -138,14 +144,23 @@ class FeatureExtractor:
         return hosts
 
     def _untrusted_host(self, host: str) -> bool:
+        """Kiểm tra xem máy chủ có thuộc diện không tin cậy (Untrusted Host) hay không:
+        1. Địa chỉ IPv4 Public (có thể định tuyến ra Internet toàn cầu, không phải IP riêng private 192.168.x.x, 10.x.x.x).
+        2. Tên miền thuộc danh mục LOTS (Living off the Land Secrets: Pastebin, Discord CDN, Ngrok, GitHub Raw...).
+        """
         try:
             address = ipaddress.ip_address(host)
-            # Globally routable IPv4; exclude private, loopback, multicast/reserved.
+            # IPv4 public toàn cầu; loại trừ IP private cục bộ, loopback localhost, multicast
             return address.version == 4 and address.is_global and not address.is_multicast
         except ValueError:
             return any(host == domain or host.endswith("." + domain) for domain in self.references.lots_domains)
 
     def _ratio_deviation(self, command: str) -> int:
+        """Kiểm định Chi-Square Goodness-of-Fit giữa tỷ lệ ký tự quan sát với tỷ lệ kỳ vọng nền tảng.
+        - `observed`: Số lượng 5 loại ký tự [hoa, thường, số, khoảng trắng, đặc biệt] của dòng lệnh hiện tại.
+        - `expected`: Tần số kỳ vọng tính từ tỷ lệ trung bình của toàn bộ ngữ liệu huấn luyện (baseline).
+        - Trả về 1 nếu có sự sai lệch bất thường về mặt phân phối thống kê.
+        """
         observed = character_counts(command)
         if not observed.sum():
             return 0
@@ -156,7 +171,26 @@ class FeatureExtractor:
         return int(p_value > 0.05 if self.f7_mode == "paper" else p_value < 0.05)
 
     def command_features(self, process: ProcessRecord) -> np.ndarray:
-        """Return F1..F18 for one process, using frozen historical statistics."""
+        """Trích xuất vector 18 đặc trưng hành vi dòng lệnh (F1..F18) cho một tiến trình:
+        - F1 (no_documentation): Binary hoàn toàn không có trong cơ sở tri thức xcyclopedia (1 nếu chưa có tài liệu).
+        - F2 (documented_usage): Tất cả các switch truyền vào đều nằm trong tài liệu chính thức.
+        - F3 (undocumented_usage): Tồn tại ít nhất 1 switch không được ghi nhận trong tài liệu.
+        - F4 (anomalous_argument): Tồn tại switch hiếm gặp (< 1% xuất hiện trong ngữ liệu tập train).
+        - F5 (potential_obfuscation): Dấu hiệu làm rối câu lệnh cmd/batch (`^`, `""`, `set`, `&&`, `for %`...).
+        - F6 (potential_hex): Chuỗi hex dài bất thường (chứa shellcode hoặc payload nhị phân).
+        - F7 (char_ratio_deviation): Kiểm định Chi-Square phát hiện sai lệch phân phối ký tự so với baseline.
+        - F8 (remote_code): Đường dẫn URL hoặc UNC trỏ trực tiếp đến file thực thi (.exe, .dll, .ps1...).
+        - F9 (potentially_untrusted_code): Thực thi script/binary nằm ngoài thư mục hệ thống bảo vệ (C:\\Windows).
+        - F10 (suspicious_extension): Chứa đuôi tệp nguy hiểm/đáng ngờ theo danh mục Filesec.
+        - F11 (untrusted_hostname): Kết nối tới IPv4 Public hoặc tên miền dịch vụ chia sẻ LOTS (Pastebin, Discord...).
+        - F12 (url_encoding): Chứa ký tự mã hóa URL hex (%20, %2f...).
+        - F13 (one_hostname_one_path): Đúng 1 hostname và đúng 1 đường dẫn cục bộ (mô hình tải và lưu tệp mã độc).
+        - F14 (web_remote_keywords): Chứa từ khóa giao thức mạng (http, www., .com, html, tcp, udp).
+        - F15 (potential_encoding): Phát hiện chuỗi Base64 hợp lệ hoặc độ hỗn loạn Shannon Entropy cao (> 7.0).
+        - F16 (dump_related_string): Chứa từ khóa liên quan đến trích xuất bộ nhớ / mật khẩu (lsass, sam, ntds, dump...).
+        - F17 (multiple_filesystem_paths): Có từ 2 đường dẫn tệp trở lên (sao chép, di chuyển hoặc nén tệp).
+        - F18 (ads_syntax): Sử dụng cú pháp luồng dữ liệu thay thế NTFS Alternate Data Streams (file:stream).
+        """
         if not self.fitted:
             raise RuntimeError("FeatureExtractor must be fitted before extraction")
         command = process.command_line
@@ -168,11 +202,10 @@ class FeatureExtractor:
         hosts = self._hostnames(command, urls, uncs)
         tokens = split_command_line(command)
         paths = urls + uncs + local_paths
-        # Also consider bare/relative code filenames for F9.
+        # Xem xét các file mã nguồn/thực thi dạng tương đối cho F9
         relative_code = [token for token in tokens if self._extension(token) in EXECUTABLE_EXTENSIONS
                          and token not in paths and not token.lower().startswith(("http://", "https://", "\\\\", "//"))]
-        # An unqualified executable name resolves via Image; do not flag the
-        # launcher itself merely because argv[0] omits its protected full path.
+        # Nếu argv[0] là tên file thực thi thì lấy luôn Image của tiến trình để tránh cảnh báo nhầm launcher chính nó
         if tokens and relative_code and relative_code[0] == tokens[0] and process.image:
             relative_code[0] = process.image
         code_paths = [path for path in paths + relative_code if self._extension(path) in EXECUTABLE_EXTENSIONS]
@@ -209,7 +242,10 @@ class FeatureExtractor:
 
     @staticmethod
     def filename_mismatch(process: ProcessRecord) -> int:
-        """Compare known OriginalFilename to Image and the invoked executable."""
+        """Phát hiện giả mạo tên tệp thực thi (Masquerading / Renaming LOLBin).
+        So sánh OriginalFileName trong PE Header với Image name trên đĩa và binary được gọi trong CommandLine.
+        Trả về 1 nếu tên file bị đổi khác so với tên gốc do Microsoft đặt.
+        """
         original = ntpath.basename(process.original_file_name).lower()
         if not original:
             return 0
@@ -217,22 +253,26 @@ class FeatureExtractor:
         tokens = split_command_line(process.command_line)
         if tokens:
             invoked = ntpath.basename(tokens[0]).lower()
-            # The .exe suffix is optional when invoking a Windows executable.
+            # Đuôi .exe là tùy chọn khi gọi lệnh trên Windows (ví dụ gõ 'certutil' thay vì 'certutil.exe')
             names.append(invoked + ".exe" if not ntpath.splitext(invoked)[1] and original.endswith(".exe") else invoked)
         return int(any(name != original for name in names))
 
     def extract(self, pair: ProcessPair) -> np.ndarray:
-        """Extract one finite float64 vector in the public FEATURE_NAMES order."""
+        """Extract 18 child, 18 parent and 8 context features.
+
+        F26 is 1 unless both processes are identified as Microsoft by hash.
+        It does not inspect certificates or signature-validity fields.
+        """
         if not self.fitted:
             raise RuntimeError("FeatureExtractor must be fitted before extraction")
         parent, child = pair.parent, pair.child
         context = np.asarray([
             self.embedder.transform(parent.image), self.embedder.transform(child.image),
             self.filename_mismatch(parent), self.filename_mismatch(child),
-            self.corpus.normalized_time(pair.time_diff),
+            pair.time_diff if pair.time_diff is not None else 0.0,
             INTEGRITY_LEVELS.get(parent.integrity_level.lower(), -1),
             INTEGRITY_LEVELS.get(child.integrity_level.lower(), -1),
-            int(not (parent.microsoft_signed and child.microsoft_signed)),
+            int(not (parent.is_microsoft_binary and child.is_microsoft_binary)),
         ], dtype=np.float64)
         result = np.concatenate((self.command_features(child), self.command_features(parent), context))
         if result.shape != (44,) or not np.isfinite(result).all():

@@ -1,0 +1,3878 @@
+{
+  "498760eb880b550c408a5204bfec1775a161bc4781828cae84626298b90200b3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "unsecapp.dll"
+  },
+  "27df0052dc30abf0c834b61c684ba8e11b4a480b308908267282dd2ed71ea894": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CONHOST.EXE"
+  },
+  "da30dd11e22890c29f33b017b6dcd5e28977518dd93fc503778ce1af2426dd7b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskhostw.exe"
+  },
+  "aecfb06f61d2a6c697b469c9d3ee61972bbcedd30ded294828b88d6f95b86bb8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "consent.exe"
+  },
+  "18e9f0139965e4f349ca7482681738b55a79f136dfc3e9af488d31f22a87d78d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGEDIT.EXE"
+  },
+  "b276aa5385601d8e8b302c4e8eeb3d8682a72861de149beb6bc28726e4ec815b": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "svchost.exe"
+  },
+  "7bc7d4062bb3f8271dbc93b5d55011219ad2d8ed0d67aced925e46e7eda9b438": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dllhost.exe"
+  },
+  "e9846557aac226d991752f6eca62395e5d9bced7311d30ce888c8e23b5713656": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchProtocolHost.exe"
+  },
+  "bd9699e3da3de952145565d1825da68c3880c7e92af1d5ea94589d0a5820f668": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedgeupdate.dll"
+  },
+  "97d33b99aab79c32fe5a9cd134824ac1b2effb89956d0817590876deed282288": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Wmiprvse.exe"
+  },
+  "ec40264f6f478d30f098fff73d7b75121dc92bde736bbc9e89ce206807d33c6e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "raserver.exe"
+  },
+  "5185ef79c627a10b72b5c37728410c223d648cb20e9cfa47677f7e97062fcaf2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "VSSVC.EXE"
+  },
+  "3974ccc64faa92230554d21d1292fa8587dbc55f9d4a2ef2b8ee16f552aaa812": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "backgroundTaskHost.exe"
+  },
+  "c1e86197124463163202c88daf8ddfb84ca359b9bbb14e50f7ceff256178d611": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchFilterHost.exe"
+  },
+  "ce973173e194e6f239efd3155d763feaa77fcac74c9f1fa3c2a3e5409e396b93": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sppsvc.exe"
+  },
+  "bbf2bf78d81d5f963216347a6eddbabd4e007ddce3659d9d608a0305e4d4d956": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SppExtComObj.exe"
+  },
+  "1721b942dee057c5cf45c455096557173f2cc261bca542bd70aa201090133c4e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "slui.exe"
+  },
+  "10ccd06b4405d2c18880ef8aed9d6f023f2d49f49f1603cb476238b2f2fa8381": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WerMgr"
+  },
+  "5f3fd0b609102e927c403dbf185a6d623c2b23ffd1c66bd3ff45ce361eebbde5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MoUSOCoreWorker.exe"
+  },
+  "cce6e20beccd434445f58e9d572cf9f1575a5598b21f61a85d20d9bdad8da46e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "UsoClient"
+  },
+  "c54275d41a0f0064588282cdcad216d8c8950c72df67edcf621fcca630064002": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsqmcons.exe"
+  },
+  "8a5410d1a08fcc5cf03b9ce98e62e0049e8e8295cd35b845eebdc882ca657bc1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sc.exe"
+  },
+  "a3e7955af55b84f77aaaa4ff44d24fa2bbe3e92bfd1cd5839300da2d7a07f2ad": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TrustedInstaller.exe"
+  },
+  "286e6369a1ffc19cfccbab3c13689450c946b39124cd60adf47cd2245bca90fb": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TiWorker.exe"
+  },
+  "032233b9effcaf9a5446687ff76885ce2f69c89a277fd3bef36c3abe763f29e9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RuntimeBroker.exe"
+  },
+  "5efaa346669939fea3013ce4a82bfeea10e4adfdef7245414ec5210c7b8f47ea": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "BackgroundTransferHost.exe"
+  },
+  "02112a08c5d1ed4252bf38b75b418e6b83bed3ad7ac7e9fb17daf2dbc883ecb2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MoNotificationUx.exe"
+  },
+  "2df5787283285ad6b89adc5f3c8f8d11e02b0fb7ef3fac48f280a46ad0c4430f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DirectXDatabaseUpdater.exe"
+  },
+  "46f4d289596dc0ddf838acfb14722bc02bc609d15ea8ab707725ab594f2a38a2": {
+    "publisher": "Secure By Design Inc.",
+    "original_file_name": "-"
+  },
+  "793a59bede5e2f048418da6a4a32c009e11332808d32b95e7b5900f3d0feacc5": {
+    "publisher": "Secure By Design Inc.",
+    "original_file_name": "-"
+  },
+  "4bbe8bee8f13f8c1443ddcfc92d71d0d09dfaf403d1309a465d585c2404cc8bb": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "7zS.sfx.exe"
+  },
+  "880e638380ddffe44165f7f58bba6da1ad684eb92f43f7c060f6744e24c95de4": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "dab97346901ae36ddc4553255da518c4128efd426613cbb66b242daba210c97b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGSVR32.EXE"
+  },
+  "830420883b4ec7411c16900ca969c2430ec8451d4724f3e362ce444ec911d7a8": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice_installer.exe"
+  },
+  "b002422ca1d1eb69c6f3964c53b170b50126706ccc5e85cc0e0ee4ac82762d53": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice.exe"
+  },
+  "dccedd947a1a8bbb2268209611c84ef2b626f0a13ee2dbdb3e2520efa5bb8f6b": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "default-browser-agent.exe"
+  },
+  "5cb00963e6384b069b12ab560ea62dd22554c845fe007b8b198ea60ccf47d1c5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msiexec.exe"
+  },
+  "3e379ecdb875bb5f714ef8c969b31a75c75ab161d402cb446b592904c46e37b4": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msiexec.exe"
+  },
+  "a25b357b570f2170043d8c64b809e3ed14d49da58d633f211956fc9f2440fbe1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DsmUserTask.exe"
+  },
+  "2d5399c92ec3cb73449c2cc704635d61b3654bf25b95ccf3299a6364b6b7ae17": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ApplicationFrameHost.exe"
+  },
+  "0511e11fe4e2ca8c74644a70df0ee55ee1ee05050a48eb070653870083466e58": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SystemSettings.exe"
+  },
+  "ea1d3f4ae01ea1bf8e3b3839958afdc9531110c982f30ab6fac945bd79dd93ad": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wuauclt.exe"
+  },
+  "0f013c349fce684c14a91d380d6fb936bc2706ab3fbaac2886097c12bee6bcde": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DrvInst.EXE"
+  },
+  "62f622b022d4d8a52baf02bcf0c163f6fd046265cc4553d2a8b267f8eded4b76": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "8d857a27b6d49656d267a9a53d07f26dfb7cf9bdc5966e5ae2a8c5cfc41157d5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AppHostNameRegistrationVerifier.exe"
+  },
+  "ad4b3cb532c565a396cbc5d3d985e87b1a0208b52645f964c88eeb8443881223": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "ae3ab892289e60a8574dc0b036a4a79a519e5062e2b88096b1abf179ec89c42f": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "2b1255f19b2fcc942806bb6c4f11d47bdd9d4562e2b217afcecc3e6fcb2e86d5": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "faf87844fe0f04833f24e6edb844a6c737ffcddef7cf0800978bc16637d501af": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msteams.exe"
+  },
+  "caf85c93f15919e41cc110103ee93c7a8ee61745c710618bb6abe44863f79b41": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedgewebview2.exe"
+  },
+  "8d87d20abde52b9183baa67d8a9c4377233387dd248edcea068ab3c12e4da9b0": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msteamsupdate.exe"
+  },
+  "1b8d54bd8636c28dc06979f3ef2d8109cbf51907b316d3ded9e81241612e537c": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "ed55c589317414d4039c0a16e89d6291df556d5652ef0f7672c62df9f5470c12": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CompPkgSrv.exe"
+  },
+  "ccf7f23a3289bee64b2185e8df470d925bf6183f9d3fcfc581fd03591885e309": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SecurityHealthHost.exe"
+  },
+  "bc1462975dc1047acace72d40dc87b3baca7c2a3bf71d5f54ecaafb1bf924161": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mrtstub.exe"
+  },
+  "6aec293f9121dbf7283f0c971cf93f419400aa0008328aed017d6b2600cfe5a7": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "3d5d8d5555afec93ab388d2988c494a6343be1111b14a7741ecc9c668bd0b670": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "e03135dee205d01acc5c793fa93f4a84800c347c3e7c227dae8668c6fcb6c83a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MiniSearchHost.exe"
+  },
+  "a57cc270a953c7a04c7a5a8efa38166cbe0b8616378f8e807c41839add44fe19": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mrt.exe"
+  },
+  "1f11872e65ef8869bcbd678a37c2ac5777bcefff9048292006de9017cd0b7bf4": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "75dc8211bf053eba421d02f7fa7da01bb8d9501d457d555082d6f2ac097c5e30": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "BytecodeGenerator.exe"
+  },
+  "a4f133997db41a5999403573ef6db77017ffb10a3a5b7f3c00e76d9d883746af": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "903c363820a87176d678684ba11c224fc101cf572cb065197c7d254d13bb0a7c": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "42b181e9b5f424472212742a187260d4edc73b7683ae83460c974508130e08ad": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.10.2-amd64.exe"
+  },
+  "1f0f331e97c74dfa18fc7d19baef82bfe19324d9c79fab775f82ca55cc7b59cb": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.10.2-amd64.exe"
+  },
+  "01627340404bc7c933d2219b4d147b38777e69b4a75dbb92905b7581bcd7121b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MusNotification.exe"
+  },
+  "53f323d1e593efc85553553f87a634dd8ed1266593ef7dc1ef6c808809eb8885": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python.exe"
+  },
+  "f6c9532e1f4b66be96f0f56bd7c3a3c1997ea8066b91bfcc984e41f072c347ba": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Cmd.Exe"
+  },
+  "1687311b4e7a3720be20490e8ed6cc772a32336a7bed8896e475b8ec616c6b81": {
+    "publisher": "Open Source Developer, Robin Krom",
+    "original_file_name": "-"
+  },
+  "eb88b9a51ea3730b4a95bbcb28e101c2a1736ad65e63aae7abaa09a8b37ddbef": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "ngen.exe"
+  },
+  "c5be32520ff3a1a6acdf66b30a9a068f20f946f2e1091c6f85d6e9f09fba1624": {
+    "publisher": "Microsoft Dynamic Code Publisher",
+    "original_file_name": "mscorsvw.exe"
+  },
+  "5c30cf9a2a8bbbb5443c2bb0ed86b734cf6dd0e0ce2535a16e7d2c1c90e84fe7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "OpenWith.exe"
+  },
+  "fdc3900da9cf5b4b7f4b461eb54f2f7abf2af104de8bfdd0b7f6a46f092f9cc6": {
+    "publisher": "Open Source Developer, Robin Krom",
+    "original_file_name": "Greenshot.exe"
+  },
+  "793ad39e3ce2f8422bf7a11118b00ee0006f48ac1f6212c42780725be236df1d": {
+    "publisher": "voidtools",
+    "original_file_name": "-"
+  },
+  "8f853443c0b0e8c144315a27d1e8bf1595bd09cb364393226accfe105c0a2c85": {
+    "publisher": "voidtools",
+    "original_file_name": "Everything.exe"
+  },
+  "28db6e8986893d17ab8b7afde2d65308dabd9de1bde858130d201cb997a4b0e4": {
+    "publisher": "Irfan Skiljan",
+    "original_file_name": "iview459_setup.exe"
+  },
+  "e50fd9690d252c701928a5611dfcae04251b556fe022920440f38bd48bfdb92a": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "WinRAR.exe"
+  },
+  "51eb245b9cb58f374ba65e759191c8438a4957ff1bd33234b7488088edb34cd0": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "Uninstall.exe"
+  },
+  "fc5ec0b3c1c0de3550c6f05c81002e8ae46b774355787ecd1473a2cef39060e9": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "RarExtInstaller.exe"
+  },
+  "3bf65660b03e579d06bc0301d3071400d5ebb64ded986426b5d6d9dc2ccb6717": {
+    "publisher": "Notepad++",
+    "original_file_name": "-"
+  },
+  "efd5df81a12ca00d70e7eff61311d6c097d2455f6edc0c224288e85b27437202": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGSVR32.EXE"
+  },
+  "69a90f344e17180128546fe480ff4b068ffd81fbe8b8eec48a8a9b62c8268f56": {
+    "publisher": "Pierre GOUGELET",
+    "original_file_name": "-"
+  },
+  "67bfc32e2d9027f4e42606c790fc134cc20a400c6cb2d98188a508880b14d998": {
+    "publisher": "Takashi Sawanaka",
+    "original_file_name": "-"
+  },
+  "5a520b3de6c24fbd81a0281f7b3d3fdb97455f1d5e14880bde423dd765a2c8b6": {
+    "publisher": "Takashi Sawanaka",
+    "original_file_name": "WinMerge32BitPluginProxy.exe"
+  },
+  "c7d4e119149a7150b7101a4bd9fffbf659fba76d058f7bf6cc73c99fb36e8221": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PowerShell.EXE"
+  },
+  "a61fa37d4e2f6a350616755344ea31f6e4074353fc1740cfabf8e42c00a109f4": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "fe4f716ac9a242194b166cc50ed41d9e9d3b7e338276f13542d070e0467f72fa": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "d5402b38b60099335e091c6d6b8143eb64a6eb02f24bf014edbd598313440463": {
+    "publisher": "Martin Prikryl",
+    "original_file_name": "WinSCP-5.19.6-Setup.exe                           "
+  },
+  "6f95f7f53b3b6537aeb7c5f0025dbca5e88e6131b7453cfb4ee4d1f11eeaebfc": {
+    "publisher": "Martin Prikryl",
+    "original_file_name": "winscp.exe"
+  },
+  "4ee06aed39ceb428eb211f3f1a0185317b0248da7cf161b502bd2c094e0279f5": {
+    "publisher": "Tim Kosse",
+    "original_file_name": "FileZilla_3.58.0_win32-setup.exe"
+  },
+  "0c0fffd0d0e32c6851b75c442c4d3e968efd1a1a35ec4319927b444755bdeffd": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdateSetup.exe"
+  },
+  "1a3e536efffc26dfb236d3961f4841116e3320485dcfaba2e86123a93998f505": {
+    "publisher": "Musecy SM LTD",
+    "original_file_name": "                                                  "
+  },
+  "33558e742299d9cbda7be206731dfd90df65da7decae648af8f573ce68fb2e41": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WmiApSrv.exe"
+  },
+  "fa42b9b84754e2e8368e8929fa045be86dbd72678176ee75814d2a16d23e5c26": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "MpSigStub.exe"
+  },
+  "d95dac655ddb13bd05da80d7d88c20756ac1e9af02903369dbe5554134bfaae3": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "AM_Engine.exe"
+  },
+  "b237de10d4fe5d44eabe97a7640d2a74b4d722a7cb2376cf5df2be632eda3f51": {
+    "publisher": "Gary Kramlich",
+    "original_file_name": "-"
+  },
+  "9e7bc065f3afc04186a20b825fb550478d21e05281899137609fb99e082569f9": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "AM_Base.exe"
+  },
+  "6823597efe773c7ac5c1b62ee472af0fe49cfc6754a7e5cdab8b18934870d392": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "AM_Delta.exe"
+  },
+  "f7e7b369570438578e6988abe90b26568773e967696979aac8fb72303f149126": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Cmd.Exe"
+  },
+  "0cff2d41a69d72de30607b8fc09da90e352393e154a342efcddb91e06b3a2147": {
+    "publisher": "VideoLAN",
+    "original_file_name": "-"
+  },
+  "4a1fd92619414b38d03c025aea9c0c7d7bc06fb800485a45850ff695741f9ac4": {
+    "publisher": "VideoLAN",
+    "original_file_name": "vlc.exe"
+  },
+  "9eaa9b2064919142ea6874b69525b9139273eaee51c42f85a8e7ca0e236470eb": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MsMpEngCP.exe"
+  },
+  "565a2f75e889a2e2c4317c4642600db38f65bb093c43afb9644e09f80a4bd5d4": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OneDriveSetup.exe"
+  },
+  "be288c1c68fd64a0facd30159aeb8f1d36892550725231afec2b4c2c354d861e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "smartscreen.exe"
+  },
+  "b3dd4e3676584e752e16db22dfc76b295f90bf84c2ffe3403ec6526192639293": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "FileSyncConfig.exe"
+  },
+  "d39ada5f24c6e17c9ae5711f6e1b8b799eb8f036fa5ca1a3d7d45a51360cccd2": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "7zS.sfx.exe"
+  },
+  "cc19a79eae4880c14a46b4bedd1f98b843be6979c8eb5e783cf3fc925faacd3a": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "28537fe4ba812251c242785cefbea5166227aad60ec1e97883e2d3fadca03390": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice_installer.exe"
+  },
+  "a7bbdee5938e1df57ed93294c5bf6aeed9ff0d3fa994e59cd69454904cd740d8": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice.exe"
+  },
+  "7b8d806308b0dcbac95ab1a5df84211e2868c87c521bacdba182a675e4edb15f": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "Zoom"
+  },
+  "c62d6683eb1083a8a058b99ccb5d43fcb328fe052cbf6ab8054869f92d41053a": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "CptInstall.exe"
+  },
+  "493a3542e8887df7d1352e050c82e15a1d5586d283736004e4c67b368e19ab88": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "CptService.exe"
+  },
+  "d7fd009eb1a764f4d1831d543f002374459e69a2874f7377a81b7281a01efc9a": {
+    "publisher": "Spotify AB",
+    "original_file_name": "SpotifyInstaller.exe"
+  },
+  "cc70acc453b2bb1af45380d9ed0d29de151567ba7cd88a3edb732f68d1f136ac": {
+    "publisher": "Spotify AB",
+    "original_file_name": "Spotify.exe"
+  },
+  "e5a3f05161594e643c3848407d6ec82da66cadc1390bb4736661c23bc19f4abe": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "                                                  "
+  },
+  "83a1e02ed0f7651c66a2d8be92bb0081dbe9747a0fbb2ea2df872190b9cddd3b": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "DropboxUpdateSetup.exe"
+  },
+  "7655221b493047c61285e1de78807d0584920b0d14d150e2487da9728b1926f3": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "DropboxUpdate.exe"
+  },
+  "0b9b2a5c42bb8c50e303c18feb49d79294a9a8cea3cecb56478e330927059281": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "-"
+  },
+  "d11dfe6f3919c4491347545f49a20e2e53cfcfc8b96d46d6e0d7b1bcfccf8efb": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "Dropbox.exe"
+  },
+  "0dfee9f09687395a65022575ac1d29b546a03783162768675a29f99453040d02": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "unifiedinstaller"
+  },
+  "53cfae69bb8b4179bfbd217216bf41eedaffc793998f87a6e476257fae1690b9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "netsh.exe"
+  },
+  "3d07b9ce8f703d536568378782f85d20541e0965b7a8947d6edb883cf7a25039": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNONCE.EXE"
+  },
+  "3dfd292a4ae6bfd43b7796b009198d1f7b9342b14acd0a20613ef0fe0dd0cbd8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sc.exe"
+  },
+  "3d25899ac7c23117c89d8b9738b399581718d9ad37198c53e89d8d14e0b8b652": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "dbxsvc.exe"
+  },
+  "88e1993beb7b2d9c3a9c3a026dc8d0170159afd3e574825c23a34b917ca61122": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PowerShell.EXE"
+  },
+  "dead0ebd5b5bf5d4b0e68ba975e9a70f98820e85d056b0a6b3775fc4df4da0f6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DismHost.exe"
+  },
+  "961d1d7c062b09dc5c0ade68b79b0a6321c99acfd0aac3218e7eb797902058f4": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "goopdate.dll"
+  },
+  "0d8530dd92ce5a3ea9b0284b605778ed8bbae01b0d385c0bb1d5287b821cd0f8": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "-"
+  },
+  "4c1d9f1cb41545dd46430130fc3f0e15665bd1948942b0b85410305daa7aaa9c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "ec5f923e60d162c48058b7fde56a85e74e45d979ed923330b07dc32b1adad473": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "-"
+  },
+  "d937beb212863686a56269f948553f299ee8313d28930e71fde1b3ada109505c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchHost.exe"
+  },
+  "c56c4e137cdc4caec937a61a6a868072d4cbcaafd29a2bc321f3e2f946389ae9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ShellExperienceHost.exe"
+  },
+  "23036ef1362fa309aa700058cd7d47e982c1e7e14fc4f827dbdf29a860efb405": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "QtWebEngineProcess.exe"
+  },
+  "cc2316416cd1c8ba5c88241552ae70034ec7fea26bf95ebe11067891dad9eac5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mobsync.exe"
+  },
+  "e1aa98d073b336d65cb1d8749700231e354b016beda3708593c6a256dce2387e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ntkrnlmp.exe"
+  },
+  "ad72e9882860597b7487d132f001cc766858f42e5e4c2453962a6a7e6ae208dc": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "Zoom Installer"
+  },
+  "d1d6297c1618780628c1b7486213dfc5052b9b70ac11b9af1a67ef539bb3b71d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TiWorker.exe"
+  },
+  "95c71d35edd4b1b568b1d992ae5a6e8e0cfaaa70f96e2483add70bb244af3785": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "PDFPreviewHandlerHost.exe"
+  },
+  "8793677e37c8124ac4bd51aaac3b4e195d9140808f640ca7bfc4bc2c0d9b64d5": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "FoxitPDFReader.EXE"
+  },
+  "15cc2c72f2455fcc42b0c1c27fce34acb1843fcb5a20cdb8f6f0dc2241fba4c3": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "UpdateService.exe"
+  },
+  "aea89d4d63ffb0bba6c112df6b38a037b77a8d6a6cc49b7d18638d5225058e46": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dmclient.exe"
+  },
+  "3b91afa011e887752921e237486a5840f6eb64d6d86b8a2282cf9b29db49b01c": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "Foxit Updater.EXE"
+  },
+  "e399c390687589194d8aad385055f0cfa7d52ad9e837d8ff95008b8eb2b34e50": {
+    "publisher": "Apple Inc.",
+    "original_file_name": "mDNSResponder.exe"
+  },
+  "0682eef4ae722d6dad6b0c41f530d86e44f094f8487105372d5a03e0f0a437e9": {
+    "publisher": "Apple Inc.",
+    "original_file_name": "SoftwareUpdate.exe"
+  },
+  "39a4819265d67c89919672d415e22edb5f74a47bcf28ceef49f1ace80a721874": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dllhost.exe"
+  },
+  "489c00cf38152e8da04a726d3c23e7006a7d60bfd9dd2994ef0bde4699c77a6b": {
+    "publisher": "Apple Inc.",
+    "original_file_name": "AppleMobileDeviceService.exe"
+  },
+  "7d1cb6c4346657fd38cc4399a56780c510ebfeeb406d1c5826af64e4b0f71db4": {
+    "publisher": "Apple Inc.",
+    "original_file_name": "iTunesHelper.exe"
+  },
+  "5b8db574966d2427fa02202b591173905f64806559e37fbdca4654e55b568c8e": {
+    "publisher": "Jernej Simon\u010di\u010d",
+    "original_file_name": "                                                  "
+  },
+  "63481719e838d6f10367156bf95c263bd035a06657095d9bfaed8aa8f63e9614": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "-"
+  },
+  "2eb3d9410cdbb93342e28408136563aa3d8299ca7f8046c5adc74afcd9ce5274": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "Dropbox.exe"
+  },
+  "e85f6b9bdd5ebc1dbc49ccdb3adc1c107de9633d06ab33836fcdae46212095ef": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "dbxsvc.exe"
+  },
+  "7c819e13ef51b41c6c9da16327ebcfd612da7ccc02b997e96e7942eb803aa5d1": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "QtWebEngineProcess.exe"
+  },
+  "1b67cb60e0f9f5ba28cc8a74d18d95164c14ff835d3cdd2107e9a81a1dcf6ab1": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleDriveFSSetup.exe"
+  },
+  "760f3e5b989109b928a970ff5a826f6959657ed45bce984aeb3582078c58e0a8": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleDriveFS.exe"
+  },
+  "aed94dac75f03c0971123f951fb3e482ff3aad28046288b5ac6c95b9d5ab679f": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "windowsdesktop-runtime-5.0.14-win-x64.exe"
+  },
+  "5a5384044afa613664ba7a1eabf6f2f2428da9e1c2f908f948bdecbd9c6e03c0": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "windowsdesktop-runtime-5.0.14-win-x64.exe"
+  },
+  "303faff9dea4abb1e6c3988cb79cceea2410a0f27d4d4599be697318d2edff75": {
+    "publisher": ".NET",
+    "original_file_name": "windowsdesktop-runtime-6.0.1-win-x64.exe"
+  },
+  "9d1d1fdaae4ff062caca8f9f66d36926437008dbd1095a5c9406ff51dc470cc7": {
+    "publisher": ".NET",
+    "original_file_name": "windowsdesktop-runtime-6.0.1-win-x64.exe"
+  },
+  "a68704e639d75bab76cf2beec883e93981f454176fa355758afc9829037f10fa": {
+    "publisher": "Open Source Developer, Dominik Reichl",
+    "original_file_name": "                                                  "
+  },
+  "923beee0730beaa7141eb7e21e26f9a0fb96a01f237449c5b1c351677b21a53b": {
+    "publisher": "Open Source Developer, Dominik Reichl",
+    "original_file_name": "ShInstUtil.exe"
+  },
+  "de8551c7595e3f6f3a0a3b0a278deae6746047bcd92d8cd08c834ee0d0758d53": {
+    "publisher": "DOTPDN LLC",
+    "original_file_name": "SetupSfx.exe"
+  },
+  "669b35ac28760de835c64f6892f675323259a5c357eb7615901ebb1c804d5158": {
+    "publisher": "DOTPDN LLC",
+    "original_file_name": "SetupFrontEnd.dll"
+  },
+  "4bb656f5c709226760d2b007858fbe6b0352de3308c925ad2a08fc0a019132d6": {
+    "publisher": "DOTPDN LLC",
+    "original_file_name": "paintdotnet.dll"
+  },
+  "44a2b3af560873f8ec05935fc95f20a1da08189c4a2f2cefeea0b87bf9e3b3bc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "audioadg.exe"
+  },
+  "4d18d9aca0208f2c244e751ad6b3d8472308616a1d0caa38988da78aad9c11ae": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "LocalBridge.exe"
+  },
+  "60517f898bfac156cd298fd0a45f2e06cecee232a54667213458b99dc8d80de7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNDLL32.EXE"
+  },
+  "6485ad188540e7f1f90246bec13424d71aa0cfa286c519e352d5c1e66df6dbad": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net.exe"
+  },
+  "517cfc40ddeb8a94fa6f0db4f7b5cf5c25bc3b72d598198addd6b7eca52997b0": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net1.exe"
+  },
+  "9bdda122e179950683b953ef25bf593d80b11c962e9331f191651641d4308b06": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "-"
+  },
+  "994cd15250e0b7310c26b9c5f58b37d0a1092b1582b8d0f084d75161779d5520": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "schtasks.exe"
+  },
+  "feba40ebead06a16eef342c1b0ab0738b4f2baf865aab1fcc851acfc67eb5617": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "TeamViewer_Service.exe"
+  },
+  "4a224037f9832d0bbff2d61289f4f9030b72ebd42da90fb343ca94978bfd0459": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "logonui.exe"
+  },
+  "f2b37244f2df0679e88d87eb99972b9c2e8a5b069a8af0dfab38262b2316071e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "poqexec.exe"
+  },
+  "be09b15c760cd37ccab1e227cf0ce829e8efb1c88840e14ed9e48cfcea1817ab": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "smss.exe"
+  },
+  "ae3f9fdfd44e203f9a8dc96f29d165407573e0853e8ccee81af3d7b460a3a785": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AutoChk.Exe"
+  },
+  "2e4f398084f26185b89e9d0cd89f1f0faf603a2f1c44ddca3adef321a15af621": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "CSRSS.Exe"
+  },
+  "f118a260b679960d7fd27eb3f3b718ac5482912ea43d16ac06f52f563c386830": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "WinInit.exe"
+  },
+  "b46fabe1490f8cf4fc3996d4bf8799c175f3027fccb4285057dc72e1169cf1f7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINLOGON.EXE"
+  },
+  "82d52b1fa2d566f974325533a0c9f1bc4e14d114225ba5c126480e5e6fd5eec0": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "services.exe"
+  },
+  "c32f4526ab20443b20ae7b8219d522bcf6193d942b176a193929638abb0f2da6": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "lsass.exe"
+  },
+  "0a15b409e51d0d5b588a8033694c33582f417b99f41969a2fa4f3fbc1e76caa1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "fontdrvhost.exe"
+  },
+  "ee57340c0229cc5b6eaa06aaea526b79d899288b643817dff79121fb633fcc7e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dwm.exe"
+  },
+  "a672aaf91982a2b84e05ab159d8bdd8eb1162061fa86e0ed33d9678da373f973": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "upfc.exe"
+  },
+  "b63b9111f77560b96cf5fe4f3b8fd494483fc4fef5bcd0b6f703cf6221f877f5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TrustedInstaller.exe"
+  },
+  "300f4a77dcbc6a7be790b71b8bd04839b21c5b261e228851187a7c4e49972a2c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DXGIAdapterCache.exe"
+  },
+  "6e9efbe5069bfe1e6499dbb5825ffead1a7d5e11393bcab91f33e693721349ea": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "spoolsv.exe"
+  },
+  "fab2ce992425031130de9c5d3efccdc08f629a676893da73a74580b8c89e6cf8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ClipRenew.exe"
+  },
+  "68bd0981c0a0faf4ffb8c47d1d36ae70a621f4414094dac08ee48528cbe5052b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "-"
+  },
+  "be2e466b32eb25c0d19b6ca701414f642dd8e34a3cdf333dcbecc44537f3fb7f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sppsvc.exe"
+  },
+  "0cd571fc356bea8da255a4fc30a6bb84dde4d43670f000c7ff1a0f2d0a599cc1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "audioadg.exe"
+  },
+  "0d47cde61350669e12bdb22fb2b2b9c55f963c3ea77393583fa15e4bd308037d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "slui.exe"
+  },
+  "a2e008ab3dbac4e566f47745fecbbe41b623aa404a69082f994ddb771c8e535f": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "ngen.exe"
+  },
+  "567d1b878a97f242cb27dbc1b022eb902d3eda8cafa75ea4cea862a43438b50c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CONHOST.EXE"
+  },
+  "286cda2760e25ca64356f82a7420da8f4b8a3edcb2b7bfbb75d74b0571995ca7": {
+    "publisher": "Microsoft Dynamic Code Publisher",
+    "original_file_name": "mscorsvw.exe"
+  },
+  "6b7ed70e0728d01c277ed90a1b4f538e17b009054b435792dc589022838e72f9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sihost.exe"
+  },
+  "0485b01bf15802441fe1671cae60cdf82697b121b8eb21c2d5205ce6aae7ffbe": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CTFMON.EXE"
+  },
+  "fe22ddddc30c73aa54a7ea96006b14743a864be9a987ff3b2deb6b9141c2146a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "USERINIT.EXE"
+  },
+  "49af13fcadea3f3b5807f11df9d2636da4033f6a4ec294940fef671336c88ce7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "f0f2d2cc8db67da552a3e386cf7328c12678c330531d022a475211d0177fe08a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchIndexer.exe"
+  },
+  "8152d550176e103b3be1c0606fd1d869913af58a33d0af7d3c302a42a3d6ad1d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNONCE.EXE"
+  },
+  "3f96f3b23ceb6edc0242fdd29764e46497bf2bae3c636b155fab2d59828717f3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "pcaui.exe"
+  },
+  "bc339647288fac3173676c493c566c775bbd71a3108f2ebaf62c4c6e9050d7fc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "IE4UINIT.EXE"
+  },
+  "120a97f285de6c386301f7208f8194f813d3a14abf09475173fbf929fc6ae220": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "GRPCONV.EXE"
+  },
+  "9d3a27ff69f7a4aeff78806d21119b44c5072e7d0b260507326398b17b563e6c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchHost.exe"
+  },
+  "68fe5727fa5041270d46c17296f2d1e432c83f88143f054222c45e97cd1f4e48": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "LockApp.exe"
+  },
+  "630fc0bab7d7a2adaff35879d72057fc8678fc1673e4b380bb602d11c11e2430": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ntkrnlmp.exe"
+  },
+  "354b7b5f6d13bad37a062f3ce47d84a45efeda243813cd8bbcb8650d313e3ee4": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WLRMNDR.EXE"
+  },
+  "641d28ff6acbdcffcdd1c9e92d52252150e5e446704fd3fad4a3539683d3af0a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SecurityHealthSystray.exe"
+  },
+  "1b61da3e9192984da05194c58518dfa1ae7306e953905995af9f0cabf2359540": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "SecurityHealthService.exe"
+  },
+  "1692d1bc1d95c27be004fce4a13e946cd7b2c3769948a971ed0e662a27b97997": {
+    "publisher": "Open Source Developer, Dominik Reichl",
+    "original_file_name": "KeePass.exe"
+  },
+  "fc663ed0ce11015e578efdb2531bafd4a1009a7b5adb0e7fb6a686d5235a3641": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "b93560ecc1e1eb54bdc20311cf96cd43111a370a18265b8d2845800bfd13f027": {
+    "publisher": "Open Source Developer, Robin Krom",
+    "original_file_name": "GreenshotOCRCommand.exe"
+  },
+  "dfe2f8a137b596cdbe40b7299d0273f0d7305d8fdebbba86e1964d219e0ab9ea": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "SgrmBroker.exe"
+  },
+  "8e157b17a3612391de42f804e0668a7fda1a61eb5484665f4ade363ec7675b73": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MoUSOCoreWorker.exe"
+  },
+  "e05bff0c45c01b99555af982b0996166175c49ad7201475474b9da5323155b47": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "FileSyncConfig.exe"
+  },
+  "e908196299c6e527e9450debf87308107a0d8aa8eb9f904ea2cbc21c753b0a2f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wmicookr.dll"
+  },
+  "c67dda5f64ef108abab124aea9aaa0939337330a4ff11dba558233bc5aa754d8": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "DVDSetup.exe"
+  },
+  "12eeb8354a73e893aa3b97c821ee08b33f3ca444b3bf62a9b1d3d1bc91097918": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Bootstrapper.exe"
+  },
+  "7566c5e451a158d4ef5c42aa362a36bda887a0f03b3c20478795255e84dbd014": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OfficeClickToRun.exe"
+  },
+  "adb0cf3ceb94e1549993d6e3384dbcd4fe34e4bf86e5d3940dc2706cca2c1dba": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "21e81796a35a7544d86f9a216def715bac3155e570584fd8a38aba97b031e2fd": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OfficeC2RClient.exe"
+  },
+  "40d46ef4a60705a1901fc5994715812fa23e7d97f32eb945bb0d41c847042ae3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchProtocolHost.exe"
+  },
+  "5d74ed71f7978809ecbe024c4f0488ce4aa45e72de37b25b93fd0727c5f79e76": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchFilterHost.exe"
+  },
+  "3ab4e7bb0335a5ae05eed39274320166a914bc09b07d5aac422df77c53f6369c": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Integrator.exe"
+  },
+  "109c459b6f1077ec96439864396f4ab8e710fb5ec6cab09793a4b5324f2b157f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SystemSettings.exe"
+  },
+  "2cf3f53e333643f0351c1fea65247d450a6cd98b79c50daf8844b77effa00670": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "UserOOBEBroker.exe"
+  },
+  "e4fe83be8a4a032242b8f08671a280307018f63e0fd37648a414b9e41b405f6a": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "FileCoAuth.exe"
+  },
+  "93b7947e2b8b27227de7c26bcfb3dffb0a90089647cc268415ea5c3dd74d201d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AppVShNotify.exe"
+  },
+  "f3b81521032083407faf194b5c7230af4592b843898850618a138b9ae2d4fd2b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "schtasks.exe"
+  },
+  "c0e4f94f0814ef6d03950a54ef702ca262f4efdf03c752fb96de80fefc0a5bcb": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wevtutil.exe"
+  },
+  "bc801c839b6bc0d86ad31983872999d26883c9cfa2d8ca7eb01cad86a058fb8a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wevtutil.exe"
+  },
+  "f8e906c604a410fab3f085446727db8bcb568e21ae168671c813b307fe8b55a7": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OLicenseHeartbeat.exe"
+  },
+  "7d28157b9d5506ae75646d565ca9361b861e2aed57c8df982d37b61ea477a519": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "FileSyncConfig.exe"
+  },
+  "9906747639b782d738555a2522acd4a09ca8a3356f7848a4e68f284d888d891e": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MpCmdRun.exe"
+  },
+  "e9448595cac8f0cdf8b3c06405687808641b4bb3a14a5fe8b3b815df79390cb9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wuauclt.exe"
+  },
+  "86ed1cdbcb1343eeec956cb39d7f7651f51034cfc34c248038499c1c63881dbb": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "UpdatePlatform.exe"
+  },
+  "cd533bbf5f66d9e9a71554f44bc16ee8176ed117295910f1f51f7bb5d9c843db": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MiniSearchHost.exe"
+  },
+  "9344007d147845aaa177f3fb590ac3e5b09a6cdb1461f371568b7e2bfe1279be": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "sihclient.exe"
+  },
+  "596a1e4440adfea007bc954776cede0c8c46bf8ec87d910e5a882b1c0b771e6e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mofcomp.exe"
+  },
+  "7865857217786dc3dd1fa0b04ba410c7e2dff0b25ae512ff0b069a810b5b7adc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskkill.exe"
+  },
+  "2d637fb909e593998aee4541ca38704e4286ea5f2f80f5db98a8eb4299ed2508": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MsMpEng.exe"
+  },
+  "c788d9ce513a335f859d0648ccd3247ffe895d77b12520bd23f91c9c0aec06a3": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "NisSrv.exe"
+  },
+  "fe842c526abbee926c9cfe27f45ae3bc20f5614878120a9150b1a2dda1cd226d": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "firefox.exe"
+  },
+  "f4aeeed613cc1b6dc289c4efeebe779bbc3cc1836685d3c86eadbdb801c8ec62": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OneDriveUpdaterService.exe"
+  },
+  "08209e68e7081ae1ad58e41c440d9362a810be1fd1e0da16582c96e68f6063a4": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "MicrosoftEdgeUpdateSetup.exe"
+  },
+  "3747338d09d623c859b48af7784cdb95783910675857cb49e061ed805a25905d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DeviceCensus.exe"
+  },
+  "c6bdf041b02561700c71c6275df4704a52d1fed4ba6a1bec98a602c6c325d6e7": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedgeupdate.dll"
+  },
+  "6c09f6183d603009091fe18f4b45407efcf7309b46f221e0945ad2dd4a3659c8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "UsoClient"
+  },
+  "6d483505a0c9fd508ef48323099e2c64fce025e4b018df1d80d60aa00d8fb004": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "MicrosoftEdgeUpdateComRegisterShell64.exe"
+  },
+  "4171a5c572164da622a1cc2c7d6c029d481971b07a1447fd04fea7dc473f4c92": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OfficeClickToRun.exe"
+  },
+  "a3a4b648e4dcf3a4e5f7d13cc3d21b0353e496da75f83246cc8a15fada463bdf": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "FileSyncConfig.exe"
+  },
+  "48b46217e51ddbb5e0befcba4983e99e92f0fb59e1c7a3bdec314429490dc67c": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OneDriveUpdaterService.exe"
+  },
+  "47dcc9fa193d17fec71ef1314134489a925b3782be0dea5786cd7a72715e238d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WerMgr"
+  },
+  "bee5e7418304ad4b1782947388ddda0da082fbb2f5bba322ea30bce0b861af38": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "AM_Delta_Patch_1.359.1169.0.exe"
+  },
+  "38c485eb266c08d3f6b469094b26a7edf655f09191e561a180a3078c3595bad8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINHLP32.EXE"
+  },
+  "9c14e91757bd1a4f8f2ac4b3f9d6294a8250c8da03a110d358a6c785b56a273a": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "pingsender.exe"
+  },
+  "cb3dbe6c2b61901e70b4346c35afac15c61946dc7cbc81c70c10af46acf9a0db": {
+    "publisher": "Pierre GOUGELET",
+    "original_file_name": "XnView.exe"
+  },
+  "b1824adc7e6055dde7ad94bbeea8bf1a4c6a003ffa0093ed2021455f44cc0ab4": {
+    "publisher": "Eclipse.org Foundation, Inc.",
+    "original_file_name": "java.exe"
+  },
+  "8896d46bed0367b130bf65233f98ff35d71f1f097d30f7bf29cccb16fb5f39e9": {
+    "publisher": "Tim Kosse",
+    "original_file_name": "filezilla.exe"
+  },
+  "20c2ee6b1872ce7968fe4da84b2d21859b538daf7018400992e6ec3d1a9a11ed": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "mini_installer.exe"
+  },
+  "576012201de9003aecbdd304473ca994ae114045324174f71be735237fb1b678": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "145b0f9f80c4adb66a51e3d8ecf69d35fac9fc792a8db2bc6a6b9d6821fceace": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MpCmdRun.exe"
+  },
+  "78c2f9b33b08fe044818024c59b0185c119eb21ec4077b8d15c56b2a27e0e550": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "PerfBoost.exe"
+  },
+  "5f3ac320f6262749c10b0ab4c8f17f228573bd2d19ba598efdc2defe1397ec87": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "AppVShNotify.exe"
+  },
+  "040ba05377f0ebf1f8f37b3fdf41959cf35623644fe70206e30a18397184d087": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Integrator.exe"
+  },
+  "015fb5ced626444d2d3a2f2514551176f831608946fd3d414b4f3ee11e93d6d3": {
+    "publisher": "Notepad++",
+    "original_file_name": "notepad++.exe"
+  },
+  "b6ea57810e1ba1c84779fa5c88143455df96677818eb91122ae4a2e1450372f0": {
+    "publisher": "Notepad++",
+    "original_file_name": "gup.exe"
+  },
+  "2553bf7ac7894f547fa5e7702266b7002cdc3dd42999baece00619bcbab7334f": {
+    "publisher": "Simon Tatham",
+    "original_file_name": "PuTTY"
+  },
+  "76b4e06c1fdc1d2b9a5dfddafaeca20491699d0929c5d07ba1a004df369073a7": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedgewebview2.exe"
+  },
+  "db1c496180fad44391dccd194650574037926f31314ef4d720966e02a220cdf2": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "electron.exe"
+  },
+  "6d9d361265c9fb27d66e1b823076e631ecc0c88ee0bf4bbef4b5ed1df82bea38": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsl.exe"
+  },
+  "ef7d2e4387bc2ff0da05f546a20a159134cb429ecfb1517a655729aed12071eb": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "reg.exe"
+  },
+  "192913de062d51d9ffa32ced4463d63d9f769c94786ee9eabc9eb257149e7003": {
+    "publisher": "Takashi Sawanaka",
+    "original_file_name": "WinMergeU.EXE"
+  },
+  "63a8f7d60b4fae6975662d84570ebfd3c3fa35f099084dc84168a8c4c1210ac5": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "f1cccbeba01b4c71b90f99bf3f8a3bd8bce405694604c1cdb72e3410f146d9fe": {
+    "publisher": "Opera Software AS",
+    "original_file_name": "-"
+  },
+  "0d2aa81da805d09f92d21c47cd6efed4bc27f9179083c111c742ef5c05bcaff2": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "WinRAR.exe"
+  },
+  "ee51f6c4623c642f58c40794937c6c5a61c2fd6e8382eaba4de0acaa40a7bd7d": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "FileCoAuth.exe"
+  },
+  "36e22ab2cc24eb04ed3d4157afc801a7d894d778cee73915372231d96e7d2341": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WUDFHost.exe"
+  },
+  "8e7739d2477794cc0d752e0be4db560a4956529da6c0babb2c19e503aa972ec0": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "unsecapp.dll"
+  },
+  "c59205c19edc4b83db79df597b94e36f11b8c2820625041889be0445a52c7ba7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CONHOST.EXE"
+  },
+  "4c8915e07be1904a3bc02e4f8db0a80bb932ce610d97eabb9151b4e51f449980": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "backgroundTaskHost.exe"
+  },
+  "68455b27eddb80b636127783478f0014aeb80abe98d788c37f18b342ae15be27": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedge.exe"
+  },
+  "dedec4acec0895f5a7622adcb29c359f8855723653fe906c279565a01b7f2ac6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "consent.exe"
+  },
+  "2b4e57dd23cc9bba1a9f03e9127d7a8668ccf3bac8da412b2205c6b7e7925bf1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchProtocolHost.exe"
+  },
+  "949bfb5b4c7d58d92f3f9c5f8ec7ca4ceaffd10ec5f0020f0a987c472d61c54b": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "svchost.exe"
+  },
+  "6a9a16b9df6c8e7648d9a45fc3ba60358a1ea36014462b0b270a2b226d75e4b1": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedgewebview2.exe"
+  },
+  "3074fa572ca1a3ab76f0135a9b56a92b13e973380bf4a63bb920fa797c7d76a8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RuntimeBroker.exe"
+  },
+  "97feb6bb167f63aa4083195d228947346f135416c3092c2a41f2aef888a15ac2": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "identity_helper.exe"
+  },
+  "1a57aace161268ab4d04e77cacfd92ad24d0febaa9d8ac1c35a0c8e9a514a25a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "smartscreen.exe"
+  },
+  "7994ecd68d57c7ad9221f5e6fa4a5fec4badd831c01c50c726a46352181cad80": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdateSetup.exe"
+  },
+  "84eaf43f33d95da9ab310fc36dc3cfe53823d2220946f021f18cf3f729b8d64e": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "3fab22aa35a7ffaa0a0c6c9d42a0432b8b4862cc282becf7c87eddd89d505d07": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MoUSOCoreWorker.exe"
+  },
+  "57ab41c169fe75e29a8722728830c62650db657e14ffa9b35cbdff4dd2c66a62": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AppIDCertstoreCheck.exe"
+  },
+  "2e30276360aad7c9dfbe1d3c4f896f11b28fe90fe01e5d470398985fd5de21db": {
+    "publisher": "Secure By Design Inc.",
+    "original_file_name": "-"
+  },
+  "328c03aab39559077483c52dcdb5e7a025cbf808d39a43341270040d85bc2e76": {
+    "publisher": "Secure By Design Inc.",
+    "original_file_name": "-"
+  },
+  "7e067b7da5da60458b5f7d5a99bc7c7c1f41999cd2559985f09267b1ec2e56ec": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CTFMON.EXE"
+  },
+  "c109bcb63391ac3ea93fb97fbdf3f6ed71316cacb592ef46efaea0024bc9ed59": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "5abc3d36000a7f153d33a38728ea57219d2fdb31e3e7558e9295c4bef3e9dd82": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "7zSD.sfx"
+  },
+  "7831e6179092fac1ff8784d055be5c55542942dbd9c2e05c00adeeba84b1e108": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sppsvc.exe"
+  },
+  "a86386e31099e29b74a1d0463f7f83c1237e11cf96764a9f2bfe313b46c1a02f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dmclient.exe"
+  },
+  "cd9791bd45f72636b1fa948eb05b3327eb87b4bb7001ef43fab6c5b2b7fe70f7": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "02779144af756aab953f13f9e4d28ab3d01a77eb3962756d74099c06babf21b1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGSVR32.EXE"
+  },
+  "15431b1d13c1f52ee4840c7afe9c800894b5ab9a53ec564eb508cb42bf2bb07b": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice_installer.exe"
+  },
+  "9095f18bb7b332332355537343a6043a312226314786a5636d6f8cdad2493d4a": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice.exe"
+  },
+  "c6b7551766cafd7f1e16e81454305c71cf2c071eb3ec6b015affda4bebcc6f86": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "default-browser-agent.exe"
+  },
+  "d547edcd7b44b78d890e7b525d12c7ae7cd1adb0cdf276c9f0a0b96c11b37352": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "firefox.exe"
+  },
+  "c255b493ce939b874d0f338799aab5053d7b21be126c724fdd2324a4dca52abd": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "0e67d2b67b22234085b2d2b8c8d9d1a64f09026e6f0d958426b8089c079ddeac": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "60d69ba51b7e0e173f00e0f51e211f6ac53e49724ef5885f229ab798629a4feb": {
+    "publisher": "Google LLC",
+    "original_file_name": "goopdate.dll"
+  },
+  "3f72cce093ebef9322b5043e9a22cadd01900fd9d0e431a044751cb4af3dbed5": {
+    "publisher": "Google LLC",
+    "original_file_name": "elevation_service.exe"
+  },
+  "54545f352215a9c0f370a01980aadcd5749a93589931662d89a974d7bd60f476": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedgeupdate.dll"
+  },
+  "8e1811171008052b69388746f18619b8593b9ec73ecfb09bfc2f2c4ab22c0716": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "101dbf984c4b3876defe2699d6160acbf1bb3f213e02a32f08fdcdc06821c542": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "cad4aa1cf58f6b2e2aceb789d53b18418e67066ec406b2fac786cb845ef89d2b": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "67cbe3a7b9c9b7a2e9fb10a33c1a9a3fd297b6f1598aea374bd9b5d2dee352ec": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sc.exe"
+  },
+  "3aefdbec13437abf938de087029736613d09e295c1fadad0b0f1869996787d74": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "5e001fcbcecffecd63711d3ec1d965b8b35ac5f944ff8689448617091f630354": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "ea0f3bcf9e4005807a4a318162701ca928f21b75910e939443112b769d7f3861": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "52ad6f9b2b68a34e66aeaa6cbc3ebb22d27db0b7804a5b16aca4feeb6e05f801": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "04de630d6f6cd8888597b55581032d01d6b6f1c26e106e7aae40ce6f2374d865": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msiexec.exe"
+  },
+  "5a31ea6a517a065166fafa01a0ac6a350d0e2dcba1b6dd4fdb41ae59109568e1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msiexec.exe"
+  },
+  "8234f2a3d3e49a6dd60c27d83796b606b2041a6be2299ada092533492f58af38": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ApplicationFrameHost.exe"
+  },
+  "4f2083b1d5df1f11d70fd4b11d0002c02203ab69ea8b876a471f5021096ca32b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TrustedInstaller.exe"
+  },
+  "80164036f0e6d7cf81962bbf62dc2559a4c0d74be9b5324f7519f3f095c6c6e2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TiWorker.exe"
+  },
+  "78fe137b4b78274e455ce678ba2e296ca7c3c6a0e53806bf09e4f8986b64c632": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.12.0.exe"
+  },
+  "c27e3f4e1a9f4e3385906b499086456ab5ef83b1750ef6799e1144f1d0cb40d2": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.12.0.exe"
+  },
+  "fdfad08eadd54a431e431febe60e87b574ce90e5502ed0be2f026a1828120fc6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dllhost.exe"
+  },
+  "fa017eb4ba5cbe2d80e1af22cc4012fecace79b9ab8b280cab3c933b07f4ec13": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python.exe"
+  },
+  "87879ec64c6096e9db82ce338e896c01a2c0c45b68b1e42f34e6363e285b5d41": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskhostw.exe"
+  },
+  "afac7277019cad8ff07496f9ac056575c1ef30f0fe919819200f44bf0e875dc3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AppIDPolicyConverter.exe"
+  },
+  "7d3430438484305851107dc0726000006e596804784117dc6b4e48b4172b6b5b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "raserver.exe"
+  },
+  "c6bdf93f4b2de6dfa1a3a847e7c24ae10edf7f6318653d452cd4381415700ada": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.12.0-amd64.exe"
+  },
+  "8b670ed69431d112c0786dc4bf8e44a0b42b9f635ee4fbd46c49976837686dbc": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.12.0-amd64.exe"
+  },
+  "4051f25f68e7626dcabd0d88823c6352af40cd41bb9a95fd8abb8b8625f0b8b6": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "-"
+  },
+  "e2a18413c8bf95714cd2c7ed24001a375931fcab47bad9376af4bea12f61ec71": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "-"
+  },
+  "2aae14225733764889fe383ee310e2e5f8f2eb46393518b858f2b56126f06246": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "vmcompute.exe"
+  },
+  "196cabed59111b6c4bbf78c84a56846d96cbbc4f06935a4fd4e6432ef0ae4083": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Wmiprvse.exe"
+  },
+  "42ac541168e97dedb9aabd8be335539fc41c682e414b9e8d137b164fb68683b0": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python.exe"
+  },
+  "64f38bd3f92cd86b8727c47e55cfe9232338840321702878ee60acba2b14c4be": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchFilterHost.exe"
+  },
+  "b2afe799584c913532c673f99ade45113bf5a5b605a964ce9fa837f563b6fc21": {
+    "publisher": "voidtools",
+    "original_file_name": "-"
+  },
+  "35cefe4bc4a98ad73dda4444c700aac9f749efde8f9de6a643a57a5b605bd4e7": {
+    "publisher": "voidtools",
+    "original_file_name": "Everything.exe"
+  },
+  "794481dbbc9009a2565726fb5b4a4ab2fe216ff9edbb08951548ee765de9b4a6": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "WinRAR.exe"
+  },
+  "a4ed7c4c337c1068cfc4298b8c5e166a66a6f6697352b1f3df0b9c9b1428f353": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "Uninstall.exe"
+  },
+  "48b44bd3342a68ecbbd40a485930a22e02fdf157b2939ee346c2b123f6d5e99c": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "RarExtInstaller.exe"
+  },
+  "3e60502bd9c2656b1af3721876ce6ab86fcdcdc6ac812b04cb28a18a98b025a7": {
+    "publisher": "Notepad++",
+    "original_file_name": "-"
+  },
+  "d9be711be2bf88096bb91c25df775d90b964264ab25ec49cf04711d8c1f089f6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGSVR32.EXE"
+  },
+  "2be4a27b83830ea07c6671c3557673d509544e5f70fc6b2dc8cc4388b302c1f2": {
+    "publisher": "Krzysztof Kowalczyk",
+    "original_file_name": "-"
+  },
+  "36cc31f0ab65b745f25c7e785df9e72d1c8919d35a1d7bd4ce8050c8c068b13c": {
+    "publisher": "Martin Prikryl",
+    "original_file_name": "WinSCP-6.1.2-Setup.exe                            "
+  },
+  "a670932f6063603a31f9ba484ac5638bcc11618eb679cf8e69bd92178dcd4b0b": {
+    "publisher": "Martin Prikryl",
+    "original_file_name": "winscp.exe"
+  },
+  "72dd2d9247d78fae564056770c53f96acacf6e5129d5666c16cd80c300bf849a": {
+    "publisher": "Tim Kosse",
+    "original_file_name": "FileZilla_3.66.1_win32-setup.exe"
+  },
+  "678652bb50abb92de91a69c05ea018c160fb4be0902ace14b15749246788cb40": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Cmd.Exe"
+  },
+  "d8055b6643651ca5b9ad58c438692a481483657f3f31624cdfa68b92e8394a57": {
+    "publisher": "VideoLAN",
+    "original_file_name": "-"
+  },
+  "80b33a61cd53f82dd7f784310842fb1a8f28909a1f10e7a1abbfcda3794eb759": {
+    "publisher": "VideoLAN",
+    "original_file_name": "vlc.exe"
+  },
+  "3cc43480e276be0500b2af88ba2f7bc5787e569476834809ba8e1e7e4bbec865": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "7zS.sfx.exe"
+  },
+  "63f3bfc5b27210bed723c0a1a8d9d48cd05267a96260a8d20f23f26e1982a924": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "e198a0234e7505b2a3e3b8ed0c74ffb7d34b4aefe4a63bcd56d23a7a5aa21230": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice_installer.exe"
+  },
+  "0a9acfac76af8ed64316909cda9718a7925f140979194ec9fa6a02275467b3c6": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice.exe"
+  },
+  "c54daf4f3e982aa7f065ef9413f29433d5414e02a9063f91b00cf37998a8a456": {
+    "publisher": "Piriform Software Ltd",
+    "original_file_name": "-"
+  },
+  "ee9f94706055735af63117f1e6c80c0a50c72444d6a44f751ae2e33934910b58": {
+    "publisher": "Discord Inc.",
+    "original_file_name": "Setup.exe"
+  },
+  "cc052403135c427daa4402474b345e6f5c6e9b452639e84354c3fb5fbdf9f781": {
+    "publisher": "Discord Inc.",
+    "original_file_name": "Update.exe"
+  },
+  "f9288741d34aa3905d05abf0a8fa9d6edc97889e1f0d272b6a2e385cab3ecbaf": {
+    "publisher": "Discord Inc.",
+    "original_file_name": "Discord.exe"
+  },
+  "90d39f2e2e40129817f2778feb1e315d344f0175ab0d7f4243458876b9805839": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "reg.exe"
+  },
+  "329ef94f77c8cf27eee39428be43eceed1333a0b3d9711623554eaf8f450ddf5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CompPkgSrv.exe"
+  },
+  "9d0a795ed32135e292cc599335f6d3616f2ba5be14a3b60a9fd3e855db7c3b2b": {
+    "publisher": "Skype Software Sarl",
+    "original_file_name": "-"
+  },
+  "bf1f32a3aaa946bb295b182c14482721dfb431e1c4e5622b6f4207f3b5c3d9e0": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskkill.exe"
+  },
+  "47ae6d08c556a1c19cd8d45f0fc4ce81ee7fa3c190107ac0c464cb3899513188": {
+    "publisher": "Skype Software Sarl",
+    "original_file_name": "Skype.exe"
+  },
+  "b9c755a7957c7c2e56fc5eb87b12b39a3b4ada070a065488d415ed7e5be3c7df": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "                                                  "
+  },
+  "5a1d9329c862c908b050896fefa49628d00a914ee2155cefcaa7704bd1a5e2c8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PowerShell.EXE"
+  },
+  "ff5f1b30f739e7a6f0debcc3d8069efef1beedab53f722274d5abf7f104977eb": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "iCACLS.EXE"
+  },
+  "5913e1a6ac0d582a8710ffd723e16486a0e7c56c6122820175c4745c30816b77": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sdbinst.exe"
+  },
+  "0cc6ed21deae928ff8db54e27407eb6ccccfdbb8555129f24d4073e8494380f2": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "Zoom"
+  },
+  "d922d68886b7efdbfdd9e9e447a4b588fc17f09644c08f4cb7afa3be4c5f7c6d": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MpCmdRun.exe"
+  },
+  "0b04ac140b461091888376adb3e5ea025d75c8c79b4632d95fdd7be29e6e58f1": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "CptInstall.exe"
+  },
+  "89ce48f222ec1c6242bff118efff2e711a2696d1bfa5e829332b56bc7a5a7c95": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "CptService.exe"
+  },
+  "fa28f47d0312d27f59ebb46591676098ebe0170d170ba845f55cb06c43799211": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "-"
+  },
+  "14805a08491f0bd96b52abf78f8c09db670000f36afdcaa59526b86b60813af3": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "PDFPreviewHandlerHost.exe"
+  },
+  "f607d462b943c5ad294789d1d4b5bb522cee3b0267f45170ba2e543d086e2613": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "FoxitPDFReader.EXE"
+  },
+  "5b5b3f2fe96b52100ebec5d2613e30bd045c7627ba663736d78c57d27ba2ba0b": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "UpdateService.exe"
+  },
+  "64c9ce6a1b374035bcd6e8cb77bacedb3ffa623be00ca5af8d26359af4eabc1e": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "Foxit Updater.EXE"
+  },
+  "93a813d746606e10d35d34da32667dbb51a57eac32dafecf7a3f0c0557339b60": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGEDIT.EXE"
+  },
+  "2df5dcf77ffbacff12cb39d004ac3bce5643595ff8a9e5e45828bbc7c942969f": {
+    "publisher": "The Apache Software Foundation",
+    "original_file_name": "-"
+  },
+  "b811f2c047a3e828517c234bd4aa4883e1ec591d88fad21289ae68a6915a6665": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "vcredist_x64.exe"
+  },
+  "f0110ab02e8a531e3e7d196c03f907c659e6262c75861dc0c8d05f6a3ccbdd6b": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Install.exe"
+  },
+  "6b3e4c51c6c0e5f68c8a72b497445af3dbf976394cbb62aa23569065c28deeb6": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "vcredist_x86.exe"
+  },
+  "b72056fc3df6f46069294c243fe5006879bf4a9d8eef388369a590ca41745f29": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Install.exe"
+  },
+  "377d83ee6cc5af06e601f94f3c9c443d20ab8cab46246fa296fcf94f88f21beb": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleDriveFSSetup.exe"
+  },
+  "5b59a02be605468e9dc9d8c0b4e3c2ab66b180c654264be7bf98fa4b36c21286": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdateSetup.exe"
+  },
+  "07034876b9ec0b59432b96fedb7e10e332440159f9802faad5f5b99f01885f6b": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "ce6aefaeb210884e01f9fec50cd80fc4ac09330b521fdcecb08c748a5258da91": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DrvInst.EXE"
+  },
+  "0332120ff7835baf46c554113f7d7dc5ebfcf1ffaea38969411f6be53200495e": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleDriveFS.exe"
+  },
+  "fda91063079437a68de6ca4d07275adeaa4e3d8ee328f1ade618c31c59346f81": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "bfedd99ac382f96707ae8ee95664c1ef47c8504ff0933411dcf1a68ea77f8e1d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "a22d81a4a0050fef5e57e3c31c2a45e1eefb6618469ca8cff18d95de4e4cca21": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "DropboxUpdateSetup.exe"
+  },
+  "537b375415bcea1fc597f6e8747d21ad1ed371eb23b1676e67d19f1bc83e85b3": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "-"
+  },
+  "7df0193e62cbee6b4943b8312ecd1fbe1db39e27c1a2ab657ca918af150c1584": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "Dropbox.exe"
+  },
+  "4b280ebc106c820d07c7768d24edd5df8c5c4d5b8b86c87d3899e40e3cb90ff1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "netsh.exe"
+  },
+  "c6c075601bf873605f010efdd86b167873ac03b0d461c196d87df2c79597e989": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNONCE.EXE"
+  },
+  "fa1d64691da3dde41586329bbdbefdbf44d54d4cb7791fbbfcb0558bd76abf26": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "3ce81fa5051c945f70953a70d71be30708d7831b97a5c95070bf9972d6e9fce2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sc.exe"
+  },
+  "4c95bb59380e8037887f65f25042524f78b0f39ac1ce0876235f9c9259cef401": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "dbxsvc.exe"
+  },
+  "0d9c6de8a57443bffe718d3256fdd467b8970124ba65d8accb6f47dc54d46d72": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "-"
+  },
+  "d783ba6567faf10fdff2d0ea3864f6756862d6c733c7f4467283da81aedc3a80": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PowerShell.EXE"
+  },
+  "7e48fddca1227fc511cefa2ee473dc9c7887270c1bb0ecddc4a56f01b6c490e4": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DismHost.exe"
+  },
+  "70272968ff5e1c47883ecb74680cf3a298af7b87ccacb932a57a0198ed69a65e": {
+    "publisher": "Dropbox, Inc",
+    "original_file_name": "goopdate.dll"
+  },
+  "3ea5515a94247dcce2945c81680fd1555a2e4db83cf70432c467c7f4f32b26e0": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchHost.exe"
+  },
+  "3b1dca74f068b1e7dd3c28c82cf344f0f4358604af6582d8867ff761d010296e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "startmenuexperiencehost.exe"
+  },
+  "7b64dc3751fc3fc022cc87ff82b44d1a08f78fa5f3bb4af0ce43ede72888e4b5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mobsync.exe"
+  },
+  "423e0e810a69aaceba0e5670e58aff898cf0ebffab99ccb46ebb3464c3d2facb": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Cmd.Exe"
+  },
+  "afa4cffe7036b87387753b5de373d8e8c3448bbd75283c99a72cf5f904fe1e9a": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "Zoom Installer"
+  },
+  "6d0573f946c00d8f94d68ef4627539ef140cd06369f86762d91dca1d3021e6e7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "OpenWith.exe"
+  },
+  "cf2d5f7c694639daa047d86c9cd361a8c5c08bc4e1e4ce8ae12cf4d6a1ed689f": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "bc947827d7ef2a362fc717339fcf61bf58f18ca31a107e138b23ba44c2f056f9": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "117633c43a5271c0358db9336e42452ecaa19c7e7561767ecc3a1fb3b9bd73ac": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "663d557d391a24ab426dae6720a08f9c450894845e7fa854781b79b38605e096": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ShellExperienceHost.exe"
+  },
+  "1065ae0ef20b23a682b4a33733b80027eb87ca3256d25caccf9483802a9d5046": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "141a53b297c0931d4114244e33c350e8d8b13d9dc97ab64780f947286fc19880": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "601fac0b09e2d159ca60adf444b7a0ad85f5c54069020f87c12f5f8b897325cd": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SystemSettingsBroker.exe"
+  },
+  "63fef76824c51df09ed6fc5b031796fad64435db0e72f1735021b55760360c98": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "windowsdesktop-runtime-5.0.17-win-x86.exe"
+  },
+  "81f8d826d5083326ae0f8aa7c30f445a16196772b2ecbd80dc229a4c7e92b309": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "windowsdesktop-runtime-5.0.17-win-x86.exe"
+  },
+  "925cc68a346cf5692fc1b52f498db32edd278ade3f4331539b7914e23f3af417": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "windowsdesktop-runtime-5.0.17-win-x64.exe"
+  },
+  "ec9d13712d5afc3d83ec6379d9f66db3486f85ba7401cd79c915ea62b8e71c8a": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "windowsdesktop-runtime-5.0.17-win-x64.exe"
+  },
+  "05c354c1e8d06ca9db84041db3f10ec732872179412580235f8a646d32b7959c": {
+    "publisher": ".NET",
+    "original_file_name": "windowsdesktop-runtime-6.0.24-win-x64.exe"
+  },
+  "e89a8ffe9447528ea68734f8dd856d0c121052a8b2e27034454de61f64ef8c05": {
+    "publisher": ".NET",
+    "original_file_name": "windowsdesktop-runtime-6.0.24-win-x64.exe"
+  },
+  "37c2488e0d29e2ade03827dd3d9c4c4563c4506b98ba24bb3ef1981fdd6d765d": {
+    "publisher": "Open Source Developer, Dominik Reichl",
+    "original_file_name": "                                                  "
+  },
+  "0aba3b195d9dbf035676004dc938f46fc6d352f0fac40d35bd8dba13d2a07687": {
+    "publisher": "Open Source Developer, Dominik Reichl",
+    "original_file_name": "ShInstUtil.exe"
+  },
+  "7a1ccefd2afd2725d264f13d5c3373a36cad153c8179a090ad0a5f7b7eab0166": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "ngen.exe"
+  },
+  "f8fabfddb874b8644876c45a3c5f4981453e54ebfa12e390c86edc321ad14824": {
+    "publisher": "Microsoft Dynamic Code Publisher",
+    "original_file_name": "mscorsvw.exe"
+  },
+  "fb1057c20aafd5f89f01254d9d4e1bf748d570dc491aa0f0c084db48882856dd": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "PreSetup.exe"
+  },
+  "7d8afc364d746095e43d6157e80dda547f3bf6c803e53101dadee8ab05cfc13a": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "Avira.OE.Setup.Bundle.exe"
+  },
+  "03f3beb0405effee7ea2277287dae8f353730f41bf92b6612fd294fc950c44c9": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "Avira.OE.Setup.Bundle.exe"
+  },
+  "65a443a0fdee523f7f9aa68db3a318d82e63df0cd3addadd33334e6ac1969389": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "Avira.OE.Setup.Prerequisites"
+  },
+  "c4815ead0abe44972ae918cab9b21289b29cf5d3471fe102c27e1a86601a729c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNDLL32.EXE"
+  },
+  "f0024eb58326ecae6437237c3125ce75be6c621ea4b1303fd5b9dfe96b1dff32": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "schtasks.exe"
+  },
+  "263427fba37638686e339732349151d563a41188fece0f4d0f9a8ec6295e5f48": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "Avira.ServiceHost.exe"
+  },
+  "1c7654cd8c5efb83c9955621ecefd06d2369813fa8a3f7ea3a20bfb52ef39068": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "Avira.Systray.exe"
+  },
+  "49267253b8940aac67dd4802ba86fde5cfafe65fea2890f481dd70e1f51632ed": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "Setup.exe"
+  },
+  "3f004869efc13c8903c653ff185249c84894275d5174677e0db3df732cfbdf86": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.OE.Setup.Bundle.exe"
+  },
+  "12effe9a1c1a15349db2b148ec9b19b0918bd363a52b19e10a2fdffd23a3d5dc": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.OE.Setup.Bundle.exe"
+  },
+  "f109612e7472fbc494ca0f484e4805cce313af27bc9ea9029af9cdb6dfdc4ce3": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.OE.Setup.Prerequisites"
+  },
+  "1edd5fbab4a3b4d3e04cd968c6c6a6a2f2459f6898a504659b53a18e9cced2d8": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "avconfig.exe"
+  },
+  "0d1dbf38246978ba4e1aff72b7f091218d062ccdd1c73bbfd69744e0870c1ac5": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.ServiceHost.exe"
+  },
+  "25eddce026e8525c57b6b158df8408fc7142f7b0c8bff32570bcc8e16d2c904b": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "CheckWindows10Drivers_patchedAndSigned.exe"
+  },
+  "1bf500e73d718d31b843cbb15bc504f464dc16a74f482257d095bfd1165af710": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "drvinstall64.exe"
+  },
+  "7bd330d1c82cb0db63b739db4c58c62385594f3da1dd4684305f61bc9678b2b3": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "InstallELAMCertificateInfoHelper64.exe"
+  },
+  "ad6ed97ac957666a7fd48f14a9aed202a37a3e440538457b8841ba76a2a177bd": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "licmgr.exe"
+  },
+  "d381e4df956c553df1a1cc98905ed4e1c18e03be7c7e815df511177bba498f2e": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "ProtectedService.exe"
+  },
+  "1cf51cca51fc1cfa8bb18aba81f3b0b1d61fff99c9baeeb4c009bae9f0b80d77": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "AviraSecurityCenterAgent.exe"
+  },
+  "90d5bdcc4c8c79b333514a5adf20ba43e85a17783a9273f222bf7fc0646df76e": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.Systray.exe"
+  },
+  "2aa3b80cbce24de34c30992b76dbfa0d4cc53dee22d5bcf67092c271a2f257f5": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "avguard.exe"
+  },
+  "1255736d5929a660dc9a7f34bf2c1082f1d0f7a2eea1f2d765c64458da8d9b1c": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "avshadow64.exe"
+  },
+  "c9daae0cd5bb2f0ba194ebb7e0a98dd708f5181861ff30e8a3b2e729489e2355": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "avmailc7.exe"
+  },
+  "eff05a219135e2ee173d7305f083cfb8f5e6169fc17001396fed6ceeb14ff646": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "ccuac.exe"
+  },
+  "df238709932f038d1340eeddd541d6f45c4bcf8fd999960f49c7095e103f4ff5": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "Fact.exe"
+  },
+  "3b19c9e28310ab19db46c4b4d932d526c469232f5f70d6526bed81fae957b591": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "avgnt.exe"
+  },
+  "e5fd1cca4eb2ea19c94d236d42b77ff9a97046274ba34ae90295548169a1e7e0": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "avcenter.exe"
+  },
+  "6b6d4450307143554c126b3970042876dcec870f8dbaa1ce56b051dd4958589c": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "update.exe"
+  },
+  "d475b511f3411e629fdc63deb82d35524c917e2c96d5d6c7b0175554f1087be1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WerMgr"
+  },
+  "98d37eff504a7adb864131ea4a042aaf4d79c4356960a8ab2fa656cc59aec014": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNDLL32.EXE"
+  },
+  "6599187397806f87f09559e54218cc76f9f10b4792a5288e0f25e1d9df5d72a7": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "SfxInst.exe"
+  },
+  "eb62d8e8850aca87c22b4979ee479cd2dfcf8c7015d4c09e49e971b7f22fa8ab": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "InstCont.exe"
+  },
+  "d91e5bfb0efa48556f7aca5cc965d08e11f73734d967e9d70a551dd93b6ea34d": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "Sbr.exe"
+  },
+  "820f13290d7f59c95b01f4c8cf12994cf20261ce69c1dd52ea4bb35538d26b1d": {
+    "publisher": "Avira Operations GmbH & Co. KG",
+    "original_file_name": "IpmGui.exe"
+  },
+  "47e82825f5d26c8899b113e28d32c8c1f80fc2cf0355863c44545107b116292e": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "SetupInf.exe"
+  },
+  "2cf2c96c665039348676d4a5fe642b3a62e96c82b32ba4b4ba98bb7490676657": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "AvEmUpdate.exe"
+  },
+  "4d33d8c3cd01bd1af202e5b0286eba191271fc8f633a09fbde2249138044d061": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "AvBugReport.exe"
+  },
+  "a4c8160c08e1fee7374f41a5920f1b7d5b19e2df039cb45b4772e59400d434f3": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "RegSvr.exe"
+  },
+  "23f94acb7f8808cd229ea875d82db5c559a74851fb83e756e14e61af72d21ada": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "RegSvr.exe"
+  },
+  "3658d5987586c714577b6f659b1a179cda206081559e36f5a90bc84fba00962c": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "RunDll.exe"
+  },
+  "cf9c722de59b6a7ebba99620e45693f6f9affa8be26a361fb5d6662e539dac3a": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "wsc_proxy.exe"
+  },
+  "b2d74fc21a99ca12c5d71f1b990f3c0b30936a2cf3988836af7fc25b40d2848b": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "overseer.exe"
+  },
+  "941e5ed1f993a5ec4718a6bbf46f2ce8cd8a7b5e7c3e596f835f5ec6883a71f9": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "EngSup.exe"
+  },
+  "27a9c65492f4e0fb10ddc36fd9b612e3a37b0c713895ab0bd06a7b65781a8ed3": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "AvastSvc.exe"
+  },
+  "06fe7d9f31fb9166a50108be5b718752b7bba4fcab676bddc343db4e682c6988": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "aswToolsSvc.exe"
+  },
+  "a7ee46f725b6159c2dc06ea6b2570c2d803bed97b8b11dc9c627bf6c3a8cbee4": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "InstCont.exe"
+  },
+  "f9a867f59f44e960def67c625faefb4ba51225b60a9a09451c0a5c52163f229d": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "AvastUI.exe"
+  },
+  "c09ae2bac37a91a7da5c267f35ddb6d071826627df0db1afc7ad4192be706093": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WPR.exe"
+  },
+  "f0a88da06963bae9623464b923af3bb51e98acf4da92dc42e2002f58c1ac1f77": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "aswOfferTool.exe"
+  },
+  "7802fcb62e20269e14c671d23511b1600e1a952eddcc7282dd87d1d3a0339539": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "pwsh.dll"
+  },
+  "7db1f9c9334d97202ec6084556f53c571853d26257b898889053aeb85a00a3d3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wevtutil.exe"
+  },
+  "b8ec0b5e43c165b1a244691350172843fa06f083cbc0888f9c138cd7107e1dec": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "avira.exe"
+  },
+  "6f603b1450d2d6c70d9670b04c1c12acd82289a64a3136c466d381ba961fd594": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.Spotlight.Bootstrapper.exe"
+  },
+  "7fbac7f635533ed207d3479cb8a4e5e96fefae5c1ddbdd5f52780ce6c3ddc6c2": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "ACSSigned.exe"
+  },
+  "ba70d522883c28b010d2abce78d0dc776e7c2c8b55346551037e303ed8e76062": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "                                                  "
+  },
+  "d95f7071dd1190d66844a778a2434b8f0bb453b975cc6a8620b448b66eb73261": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "iCACLS.EXE"
+  },
+  "eadd509b207ead65c4dcd425a01dc8d096f5b7cd28f41f129e7c6bcb7db7f4cd": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "SfxInst.exe"
+  },
+  "bf713e3e5b7c209b0c1d458e705abc2cf3795997aa6df57e002bfe4e86290c1b": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "OneDriveStandaloneUpdater.exe"
+  },
+  "35512f5aaadbf94d44cb9401a333a1a2b26efe32f0e13dd7426c167ec18209fe": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "EngSup.exe"
+  },
+  "11909093dbefcba9fd5572844d01338f522c69dbcca2a531fc7100a2f533560c": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "InstCont.exe"
+  },
+  "ed879f36efaabf5e44323d99931effd45f277f6ad08f60311ffb161c0d2dd6a6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "UsoClient"
+  },
+  "d46735e39ae8b8fb95f6c55a02c84b6b11ce2cd517394552144daec6abc7c9cf": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "RunDll.exe"
+  },
+  "a747cc1e3dabd095f33c096575e10de9ce57c86fa6bf1527ebf28c1db8d57fd4": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.Spotlight.Bootstrapper.ReportingTool.exe"
+  },
+  "caaf97f37f66bb6a0bd0e714238067cee9e3c06c693b0df2a320a6648d11fa89": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "                                                  "
+  },
+  "4f2b7e65a6dd7c0371654ece39639b28b89b8ca0feb2b62454a3074b5d4fd9b2": {
+    "publisher": "AVG Technologies USA, LLC",
+    "original_file_name": "Sbr.exe"
+  },
+  "613b37387daf3698df4a8baf6e4350473ebc3f23682d368221cd8dea9de2fb63": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "RegAsm.exe"
+  },
+  "637e94578d6d361157bc614fd5fe1dde5b2ed0ba5e7cd02c6c473c85baf9ea11": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "RegAsm.exe"
+  },
+  "96e5bd0a1b98552f2bcb48127b6158616d1d319d72367729ee374139082958de": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.SystemSpeedup.Core.Common.Starter.exe"
+  },
+  "3db2b64cf69fd5b02def7fc6f4d546c818f2900661052b35352982d579ab0f88": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.SystemSpeedup.Maintenance.exe"
+  },
+  "ede1b16bffba4c9173e75828134460e40d6cab91f6747de950fc20ea5ca7dfc3": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "                                                  "
+  },
+  "bda0e8de1c8bc7a5c20cebe0ac245917d2b6c73cee60b9102aaacbc52912b406": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "-"
+  },
+  "99ae30040ecfa2d330999a2941274f1040c78702a37bec84cd7dfda6746b7ff5": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "-"
+  },
+  "983fa6d5c7fc916f7a79878ed72942ae87270004263f8e01bce921463e381fd3": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "Sbr.exe"
+  },
+  "4b9b0b99f1208322374a7dd7c7fa9f49b95f40dbf30a13ac0572fada1738e4ce": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.VpnService.exe"
+  },
+  "fb7439eaf315036521a875b26c602b897ee8a156d21db89fe9331932ef89f229": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Service.exe"
+  },
+  "9c2731fa870e13166a4e88772d9545d44db8341b2c98a3794bf49fd50f173314": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Avira.WebAppHost.exe"
+  },
+  "91ae6ca2c27f9c68c416f588cf1934b4cd99ed4b4ab607cc5ad928c43fb8121e": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "-"
+  },
+  "5a8ce14e5bba665a4d9b9ddb5001edf96cea99b4b170f907ee8cce51933388e6": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "                                                  "
+  },
+  "d9b3874aa63f62699d5ae1ade9959b45860d55233e93a1064d83b63307ea7435": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dllhost.exe"
+  },
+  "729bef61ec88d4c195d3ba78eb138b3d6e00dd43ba3e4b000ff655a95a4ad6d1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "fltMC.exe"
+  },
+  "afbe51517092256504f797f6a5abc02515a09d603e8c046ae31d7d7855568e91": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net.exe"
+  },
+  "1879db2abff726a5438dd1ae48f20ebed736619c27a32526d09f70af7eadd0e5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net1.exe"
+  },
+  "d5477c65ea66b3ecfdecb3e53d0c3580abad2afc10cededed83ae1c676114d86": {
+    "publisher": "Notepad++",
+    "original_file_name": "notepad++.exe"
+  },
+  "a65d9ddd5950232b18882acc563d4db3e49164f424533f34a8b306f91da8f018": {
+    "publisher": "Notepad++",
+    "original_file_name": "gup.exe"
+  },
+  "e4d143ab66916a9e6662c9a156b1aec62fb49c8c215f877624870578031db11e": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "SetupInf.exe"
+  },
+  "a520d4618bd482ead07b23e8ad7c4ad4dc041fd3acfb33aacbeafb11d34c8d09": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "ACSSigned.exe"
+  },
+  "59514d9d5a2795db46a19616efed7ab8261581a964c21f95d391a5330bc98898": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "endpointprotection.exe"
+  },
+  "a08e12cb2f1dba32d1e792cecbc70bbe0a16feeffc4e975e62cf20a46a45692a": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "AvEmUpdate.exe"
+  },
+  "4928a0b55c05c1a56c5f7d1c4b7378d33aa5d5491b6cbbf0c9a64bc8b2ae12f1": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "rtp_setup.exe"
+  },
+  "c808e7df51ae89a4949154392f0e406c8a017374910e2b6fae515fda98723f83": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "SentryProtection.exe"
+  },
+  "4ff77fc65c7811fee5a3c5b0dc4d6fa44fdb64bae60cad3ae931e6d803a6173d": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "firewall.tools.exe"
+  },
+  "4979d5f248b87f1295db7525dba4188631a7560e245c64a4a1f1613def8f4c26": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "RegSvr.exe"
+  },
+  "dcfbc3fcf938873a3a63f1a27753480b435376abaa5e4588d8f24d475d7757e2": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "RegSvr.exe"
+  },
+  "02276c40983fa811b8963844e1afcf1775ff2850eb7f48239b85da13868ed737": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "AvBugReport.exe"
+  },
+  "83dbc0512ed4adf5177d71c2ff660dbdc411355881e0d89d78b90d457306f04a": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "RunDll.exe"
+  },
+  "976a72cc1d6b7588e07ce1d11766ea1d17ea89c9ddf5cf8ba76ff01c1cd45105": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "AvastNM.exe"
+  },
+  "79e53d36a40951ab328e153bac9c1e3adf3330b45899345e645889b9046f06e0": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "wsc_proxy.exe"
+  },
+  "24ad38aea59e2a6eec6a5f9caf4e3ea0ee5fd0d520f21c9294c338a0cf873794": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "overseer.exe"
+  },
+  "fecd1e1ec342abbac7ccf6ee09f726ad1c4bbc780c455cf3a48f7262f5beb20f": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "AvastSvc.exe"
+  },
+  "0fa51cd5542060f640f5aba6bdc442c94f4dad18ed91e3c73a8f33c6a9436a94": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "aswToolsSvc.exe"
+  },
+  "76492f14834a13e6905bb33bc5265ba0a31d606a8e2af344327bd5f7362e61da": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "InstCont.exe"
+  },
+  "26403eef717b17d1a9db969a339384a263446aa9c60fe7d3de47787bcb64d16e": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "AvastUI.exe"
+  },
+  "237a55e379305f879edc1ea7a657c4c5a60e2369957eb6bcf58fa04bb547eddd": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "wsc_agent.exe"
+  },
+  "2379984d03fb7f69338906ada3c066714988a0bdd999f1fad523dc748000f449": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "SentryEye.exe"
+  },
+  "abc4dc9fb57311a16668bf8a6f7d1bcac162b172690762715e2559c3a0837307": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "37a3cf2fd2277c9a19ce41a67fe55d71b5a1f33e93363af9af688e2de3865d33": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "Service.Worker.exe"
+  },
+  "5261494059c3ba41b33f7da139f43bf4e79c3e2e812befc9707302e1da770a10": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "MBSetup.exe"
+  },
+  "5c3ed2a4ce885477ce47a6cef5d5cfa5e652b7e88cc8112891bbc186403a5e30": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "MBAMIService.exe"
+  },
+  "be03c6b6f8f20e647c578297cf7a977aa0f2a80b15de257888a39312eeaed0e8": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "RunDll.exe"
+  },
+  "bd378db86cf35560200ac6c083478184905d0ff6cf04edb796792f3614c3ec9f": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "EngSup.exe"
+  },
+  "8ffd82021f35885627bbf5a0a55a51963e7e37c5a5d636466e244fa64ad94d65": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "MBAMService.exe"
+  },
+  "3e91414a1a005937925e449627d4634e73b1da9dc12d1008b1baa54c77637c44": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "netsh.exe"
+  },
+  "80ecd49939e71a84fc00e74f9aeb310638bb7f95c20e91448da6007422d7493f": {
+    "publisher": "Avira Operations GmbH",
+    "original_file_name": "-"
+  },
+  "9923ccc092ac7e9bac3cf13ddff5302025f08bf86ef81697919d57da872e9f89": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "mbam.exe"
+  },
+  "60e6029bdf3a2d88772bd4ec3aea6b688505e7dfcb76ce371d6942e9de95ce04": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "ig.exe"
+  },
+  "125152f4f1d20bede6bf8742c5335f263b06e0fa3ecfd205fd933a74ccddeff9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Help.Exe"
+  },
+  "b10828ebc04f92ea194c0da69dad45cdeb6f91c8bc0071aae4fa064f55c6240b": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "MBAMwsc.exe"
+  },
+  "43c411fc62eee2a3f04b02c2785daf37d5b26a36171d037855667d8f32c3d142": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net.exe"
+  },
+  "01c74128db86c490325a729af3c74edb29f07cae8335ca3c38d559535603c88c": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "Sbr.exe"
+  },
+  "e692c373c88107b024e5d5481afe9bbbaef062fcd4c36e1fd2ca3fc09ec6b663": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net1.exe"
+  },
+  "2368a4bb4522faec3f6c045a06289919feda4eb939b18f37cafc78983cbd9b3c": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "aswOfferTool.exe"
+  },
+  "1abf9a2c9557e8aa9bf3f4859a2fef18bbf53ded79ce956dcf299b90b9ec9d06": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "-"
+  },
+  "fac0c04712cacc390eb4641e381a262c197316c4a6f7a2f7927157bb149bf02e": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "TeamViewer_Service.exe"
+  },
+  "13e7199acbe7a8de461e0458a9e7b308dc66a10607e787cb6458a1526490636f": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "tv_x64.exe"
+  },
+  "bc54064c2343f8592b5c7a326827a3f4b0ec820e09b9f53c9dc9a2838705f836": {
+    "publisher": "Avast Software s.r.o.",
+    "original_file_name": "EngSup.exe"
+  },
+  "6600f27bb087fca3adbcdfb9ad8c6a626c39f722de1019a9be81729f89dd67b9": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "mbupdatr.exe"
+  },
+  "eb627681cea8ab96c6297d54e58681737aeea3df22cf30be29d0606b84ffc4da": {
+    "publisher": "Malwarebytes Inc.",
+    "original_file_name": "ig.exe"
+  },
+  "a250352c4f3165f550669d71d63c5dc2e8a1a2e7eaf1a37bb8417146affd6e30": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "provtool"
+  },
+  "8bf977faa4c23c1a5cefc082b78d07e5e82c916f60a64c30b8cba8cc6bd47884": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SpeechModelDownload.exe"
+  },
+  "edf1fbb7770d5d8e4daaf40ac72a4fac4cb5983d076cfe413e29786e59123953": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Defrag.EXE"
+  },
+  "4f81c0b9a1b50029f759bbf3c4046ad4ae3d47435b41dfa2abe136b0be8a5877": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "                                                  "
+  },
+  "9f5252c4ea90a216fa4cb04afb8ede0bcad084d03021fc15c589fedf07a777e4": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "vswhere.exe"
+  },
+  "1bd224ee256c8ae3e8b470e7be5bf92b9d946ed1ad763d9d91038f342ab84a5c": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "-"
+  },
+  "411ae446fe37b30c0727888c7fa5e88994a46dafd41aa5b3b06c9e884549afde": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "reg.exe"
+  },
+  "f6d426080de389620112bb98693ca40be4b020a0a507b8678caf1b2f0c958e0c": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "electron.exe"
+  },
+  "9e724c5a8000dd595d6d278fbe85b6f043f35cb1acc77d71f5849975064d293f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsl.exe"
+  },
+  "af4a26a5e87bf5a673f1bf98dee4514c7a2da007428a1f79169f2a4a106b1120": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "-"
+  },
+  "29fe63e7ac1aeb1937759261b7d7d439f3352626cbfc4009158696f53363e5a2": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "vsce-sign.dll"
+  },
+  "ade557dd65848c5cf6565913cf6e01cf5c9a8033f0d784c4d6932394958d743e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "where.exe"
+  },
+  "35bd4e71b67655192a2b5159e7a7303d8332cd81df2842bf2679d92adbf57e25": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Procexp.exe"
+  },
+  "829af8e562511e1d75f8f88ba1a8624f600f65ee26e91023c05704289f520e4c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "GetMac.exe"
+  },
+  "48e97175e4ad55e4c426068823cd6409d99397a5ac4aa9c6a2d3072004000ab2": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "cpptools.exe"
+  },
+  "75f4aed9bf21d8f9b2b1a2ddbc1f2c7e4e0aef8b3b94bd5eda02d9d84c34f33f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskkill.exe"
+  },
+  "96213336f9e4a0fc39ff830bc9d8d8d1fe83e54afce8cfde74196f2b38144944": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "pwsh.dll"
+  },
+  "a1b8c40f6da56961081dfee34a252fc667d22c7a22f30269d51f3f409111e787": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Process Monitor"
+  },
+  "8be8bbdc88ab013737b9a9d86cccdbe6bd176fb2d83e53a33c909a87697e48b2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "-"
+  },
+  "52abf974e8692e461083b989793a7d1b8e9bd4cc92514232afac65f74a280abf": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AppHostNameRegistrationVerifier.exe"
+  },
+  "858e47cc99801e8df7aa92309d8183d04d9f82f0bfff23776107bd96678672b4": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msteams.exe"
+  },
+  "0f56f293676ad882c9e1080773334a791d0de55d2f377019b4c543777f40939e": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msteamsupdate.exe"
+  },
+  "ddb206edaa68ec4ad3ec347a2e78ef8631644a823bc745f9c75cef268ebbc2e2": {
+    "publisher": "Spotify AB",
+    "original_file_name": "SpotifyMigrator.exe"
+  },
+  "47c4a6d36d5a8c9b73455fdbdb59471af2b8999e5013015db44cf744a464bd28": {
+    "publisher": "Spotify AB",
+    "original_file_name": "Spotify.exe"
+  },
+  "af2c492af5bdd9f6bb5fd0973e70c9a6a31a6258f271ea6cb3424e501008124f": {
+    "publisher": "Open Source Developer, Dominik Reichl",
+    "original_file_name": "KeePass.exe"
+  },
+  "2aea2888165721ac0f93217cd73a944c1849ab5aa682917bf4d6f80010adff8e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SystemSettings.exe"
+  },
+  "7f7862a9700cb89c3e719dea1918b9f03bc8cacd9dcfa7af468d5ba7dec6faea": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINHLP32.EXE"
+  },
+  "87d2d2264faddb224b100fe7751063c69460b781e32d5140d216dd9d4f42d1c2": {
+    "publisher": "Zoom Video Communications, Inc.",
+    "original_file_name": "Zoom"
+  },
+  "e6734dacdc622f956ab3c5003a84c21bb33c527d5f483824130143709b0189bb": {
+    "publisher": "Eclipse.org Foundation, Inc.",
+    "original_file_name": "-"
+  },
+  "9cfe5f04f873f5de99b9d719d661d2e9af5ca22ec980a17377655a3ffe5dc4c5": {
+    "publisher": "Simon Tatham",
+    "original_file_name": "PuTTY"
+  },
+  "a7814203d7a5124fda5c48e02c2856694d584f458f00bb695d63b61d9c3f9005": {
+    "publisher": "win.rar GmbH",
+    "original_file_name": "WinRAR.exe"
+  },
+  "60e9ea48548049580f69593fde21c1b367131469a4e5f078ef8da7dbc81058c8": {
+    "publisher": "Eclipse.org Foundation, Inc.",
+    "original_file_name": "javaw.exe"
+  },
+  "7bd25a8599ca6e6155fc5df0bade96adc62584bbc42b0653492089214e3ea54b": {
+    "publisher": "Amazon.com Services LLC",
+    "original_file_name": "javaw.exe"
+  },
+  "2c8f86ec101a77f69fce50fa2d9cba028d3eae3745a4593772d140fe90085112": {
+    "publisher": "The Document Foundation",
+    "original_file_name": "soffice.exe"
+  },
+  "74e70a022c445d88833113fae95eecafcc08df080695495e7775d8b958892800": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "pingsender.exe"
+  },
+  "a4991ae96f5ad6f9b45db8e1eb9aaefe3c247a75326024a8e24bae70e02103e8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsqmcons.exe"
+  },
+  "b925ac56deef971ad6f83aed9eb8328568002c2b033917b70debc7f12e2e3553": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CONHOST.EXE"
+  },
+  "7f3f5e8b95921862a001155c3c580c4612e089f36a2a53ca992af707014f2d86": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedge.exe"
+  },
+  "054355c415f5686da598011065e6fdf6bed35c5fdda81bc5bf22b9d093cc30e2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "iCACLS.EXE"
+  },
+  "0fa66b69bf46300473fd37147fd0fe9d618d0f8d33a6987cdd65bcbd3a68e87e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dllhost.exe"
+  },
+  "ecab41955bba91c390e395dc41a18767e07f39cabbace76f50075c79932f9d09": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "electron.exe"
+  },
+  "eb71ea69dd19f728ab9240565e8c7efb59821e19e3788e289301e1e74940c208": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Cmd.Exe"
+  },
+  "ef6dddadfa1595726355cd9e560efba0346676355fb813d4a8d3b52fb31c5a4d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsl.exe"
+  },
+  "daacfc5b2ac02e2d1e6bdd0a7b219c7cf4933710ca65a2b94bbb653bc2f92b6e": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "-"
+  },
+  "1792731e030b7fe35a7eb21c9f907eae6e4ac381de918003f2709185c4ce0a5a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Wmiprvse.exe"
+  },
+  "31780ff2aaf7bc71f755ba0e4fef1d61b060d1d2741eafb33cbab44d889595a0": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "svchost.exe"
+  },
+  "ceef0fafdb1ea06a4d6d15dc63b9c03e3661bfe4818ab7ad92ecc2c328fd5964": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ApplicationFrameHost.exe"
+  },
+  "5944eab23fc4c9737819301e322eb71ab1dbcb63612e08b8720161031e29c578": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SystemSettings.exe"
+  },
+  "de24129b00df26346aab4867b71b1e9a992dfc924e0b9c9fb608c3e8487c7d29": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MoUSOCoreWorker.exe"
+  },
+  "f32e6b2abba41a527868c797311e60784149600a945d0f8ed462b613e563a9f4": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sppsvc.exe"
+  },
+  "b864b5af5f77f4a5d0fe8e22b240c34691d49815bc7fe3b7fac7e1c959cbe528": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TrustedInstaller.exe"
+  },
+  "50f03cb227d498cadb7ae8b91965ec7b2c69fc755017aae0fdbed6752823b899": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wuauclt.exe"
+  },
+  "7b9845f9ac9dd11ccfc21fe03cddfcc0b0b11b7a4051d35f9ae7205eb7ef64b6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TiWorker.exe"
+  },
+  "2080a1ee7ce0ed0ebc73feb193c7fe52186e4b7cbfdf8a2dab1d2111ed05187a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Configure-SMRemoting.EXE"
+  },
+  "38af0b59ce7c1adec1d624203afbd6db3df9aface7d629626c71694f7e9c06c7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "VSSVC.EXE"
+  },
+  "046356795ddc421f8f73d0a56dd0f32d360c9fa83ca75f5caed065d5df0c5f2a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mrtstub.exe"
+  },
+  "aed9c922fd6bf7a21fdd96dfe6c16280c267a5309950fd92f2b6df6a743af8cd": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DismHost.exe"
+  },
+  "739cfa4c2907f71f06240c523a6c63bbeed740745ed689221f5853d78265f5ab": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mrt.exe"
+  },
+  "3d81a903716945030f2a24e4d5f7aa83524138ec6915bbd622fef25cc681b887": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WmiApSrv.exe"
+  },
+  "08b8d458cb717d88425f365482884441c7fcd09f96c62e38f760fab667449138": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskhostw.exe"
+  },
+  "749eb43e66f10efdfd4e33fabd767f15003eceb5e1c64aa9d57b0ceacafefa05": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsmprovhost.exe"
+  },
+  "4e36b897537a23ea3de3b3a4e6439dca827e3bed8a8c8964c8ec0208dd4e025d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SpeechModelDownload.exe"
+  },
+  "0ba11c948e7f6d2d35cf15874450dc739c9fa43f8b0843d67ecca3979f4380bd": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DeviceCensus.exe"
+  },
+  "cabe8ff476f814df398735ad3ad993884ad100c9aa4c153b4bacb7ef9fb555f9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "logonui.exe"
+  },
+  "0bb68e54629555fb9f70fb8d7b95fe1a5f987eeeef57de0a2671eeb14063ced1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNDLL32.EXE"
+  },
+  "d678207385443e0fdf77c2750769cb7b1e2169bf948dcc2579a437d84c944aca": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "poqexec.exe"
+  },
+  "bef9dbed290af17cf3f30cc43fc0a94cdadc540f171c25df1363b2e852d0a042": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "msedgeupdate.dll"
+  },
+  "d94c6656d377bb43a5cca307fc46f5de2b259e8884acedddf0b07f45425f457e": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "smss.exe"
+  },
+  "25ed9d247d1849b6b9b403c93c3966c180e645726d0edc706c94f56450eb7fd2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AutoChk.Exe"
+  },
+  "50cbdbce85014f1042f99d5acdaad88ff268317a605bc3700b2487edd0f2ef0e": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "CSRSS.Exe"
+  },
+  "6ec986696ebb09378726d4997c1c5e9ae815898e99b49a1446bf4fd9b7317a47": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "WinInit.exe"
+  },
+  "a19fc105878ea30d9c0ffcc23074b250ec816e1340f805eeb2249089dcf153b9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINLOGON.EXE"
+  },
+  "711f6ac28ccf2b6d3976bd4529a55ec38ac8c8e6f2376f5b2dcb41a091e28cc2": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "services.exe"
+  },
+  "59604f5dcc2b0c2cba24d549d822553d8db765383010b58aa03a4f645baaa1c2": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "lsass.exe"
+  },
+  "7783c67ed771fcb500f3f58cf19d5e876b7698a4584b402739c79dab260008b7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "fontdrvhost.exe"
+  },
+  "644a42249d70082aa3d5e132cffa213c30547a02cf89ed688a3c4550c496109d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dwm.exe"
+  },
+  "67cab3e7451698160556a2211632cb3272e14ebaf641b7a644a7821b88c45bca": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "upfc.exe"
+  },
+  "9f87b187e556d8f29bb394fd5597c4984825aa23d766ed3f6e19b3504b432340": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "spoolsv.exe"
+  },
+  "197122a0c8ce34bd6eaa6095f1ebaa61ab044c4c0dc55930c17962a700abbb02": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dns.exe"
+  },
+  "118e5d7fec1d2da038f1359ac0720efaae9959ad221cf7b7fbd434058b24205a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "snmp.exe"
+  },
+  "e2d4322d74667727ed3617113846ab3fc55bff0bf933eb133baf0dc01f8bc4b1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "INETINFO.EXE"
+  },
+  "fdd374df8a9ebed2376b6e7f21690f31f5a162a0b052efe2b5db8cb8fe67c9f3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DXGIAdapterCache.exe"
+  },
+  "853f4e9495f6d102fa4e5e8f298a06c6f70de6a7e3e644320de75f8fc824b87c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WerMgr"
+  },
+  "6b388c39bdf2f7827b7b2287db82c9fd62e42a588f85a0bbe97ceedf4a452fc4": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "-"
+  },
+  "5b39d0dfbb33c6c19917233939939e846e73fdd73414acbc936e969b6023eea5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "unsecapp.dll"
+  },
+  "4d3ae571698c2a50998fa4072cfedbad1d6f1d08b4457d37ffa89594d3a98a85": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wevtutil.exe"
+  },
+  "f0f0d7c1e0cd3004ce00695c42e0a6e125efc3ac48d4e552a8546ded4e8a5104": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "snmp.exe"
+  },
+  "bf7b9a751380220242820009d8c266076dc4b2eec6bd33db4a958bca10da2fde": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Logman.exe"
+  },
+  "2bf663ea493cdc21ad33aebd8da40cc5d2afa55e24f9e1bbf3d73e99dcadf693": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sc.exe"
+  },
+  "de85261daf12e338725994ff1d4f3399cb2bcabef3960b55b842ea85fc318132": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ipconfig.exe"
+  },
+  "1fd1ff3cb06895ad98a1fa130ed6a8161448f44ad0fb55893016f8465398dc45": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "route.exe"
+  },
+  "b57760c318557e8a0cf207101d6dd4b52c5029996a238ad083bc97dd38c48b34": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "arp.exe"
+  },
+  "10b76dde2c127eb147baab9acfa28ce0b453a2f2cc6b731183187990876339fc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "netstat.exe"
+  },
+  "a3da4b8f55d5a248ddc971b45cc3fffc00a1cfaa1e434e897212c39e28469feb": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "iissetup.exe"
+  },
+  "cc42dc58c7d76405154257f9162b7d99d6a62a1142c90fa3ba1c8900388d27e9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "appcmd.exe"
+  },
+  "9f68f5fc21270a06bb934b5f3fa5aee2068a56a1260d4e7e4b48f2dca501b8c9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGSVR32.EXE"
+  },
+  "bffed12ecbf2f5cf86e1c9759d27b09e2188ef0441c888a702c27ff8adee4608": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "iissetup.exe"
+  },
+  "7e4dcadc6f0ccbc1bb4213e1813f0c820191022034f02f372b4989a579a4d07a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGSVR32.EXE"
+  },
+  "c6a168c81654f5901e864c8fd61fa54f084cd8b2e0a8ac1b83eacf9eb4484f75": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "reg.exe"
+  },
+  "29d5ae36da3b5456e2ad806092d0e5ea20f1689901eedf52bd18c9c2af97ce42": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "aspnetca.exe"
+  },
+  "9e097402f7221c6b9efe63a875be4162cac63d573fedb0a39748eb0f437702a5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "raserver.exe"
+  },
+  "46002703bd60b489471fb2322a26beeed075a601e2d0058dd907d010dca48a91": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "smtpsetup.exe"
+  },
+  "2bcc31c825c007326e653c17d76d04a94d1a5fc1f2bfdfaa1a55dbd21395af64": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "aspnetca.exe"
+  },
+  "35df8aaea8a8c1f16531f476688e4a371473717df414c6cee44258d7a5f910ea": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "bitsiissetup.exe"
+  },
+  "3783fdc9ac0a62473a05d38ebbbda1a26fed481eb8e9aff4ca50a7e88b561624": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WSManHTTPConfig.exe"
+  },
+  "70fa1b30d2dbc9130d205620e5a57c3dea82ae403099d745a5dc685ed4aec567": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "ngen.exe"
+  },
+  "f47f1f9c877d887873c1069f3091357f38c5f5a4bee45b0588d41379c7679d94": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "ngen.exe"
+  },
+  "8d49b8a988ec51d5241e8dd5054a85999de671ff2e7cf75bc61e280057d2d23b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "bevtcol.exe"
+  },
+  "ee84158da9a863daa633092f691761952de7888af01fd8020761cfd232e3bc88": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MSDTC.EXE"
+  },
+  "fade7cfc7fa4cfc596f3a5cabdb7254285ca4459c9efe619ad38debe09cce921": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WUDFHost.exe"
+  },
+  "296b9389f495b34b5d4244ab64c4d4625b67234818d1424128f94a4552adec0c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "pcaui.exe"
+  },
+  "c31798a1bd47abd1d3ea6344f535bddeb2c1ab5fead49ccf5cfc3f1c7fb35c17": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TSThemeS.exe"
+  },
+  "d6d69250419dc0d4e422265402572457ed48e8e62a6dc3407350fb5424fc98da": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "rdpclip.exe"
+  },
+  "98b93560ef621b0943d66057aec90b90d47b007a03cfe6b11acf88d6aea67ecd": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sihost.exe"
+  },
+  "9ed256b0062c26f2d88e1918ce75e5a69694e2093ebc5e3c33fd13e9851ca89e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ServerManagerLauncher.exe"
+  },
+  "9b86fb0aab9a664fe9c555860ff9ead4a9153e3de5c7f325efd70e2803c22a45": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "FClip.exe"
+  },
+  "2d0ba4fd142dd53f0cd1efbd3f09f2514df8f541ed4df27fdbc25073a8f3240e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CTFMON.EXE"
+  },
+  "e632cb9297fed2b1e22729a53258f6cefc3d98a44ef759b7966d90ca8ab82335": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "USERINIT.EXE"
+  },
+  "079935e23a762f2e078bafa44c3bed10f1e565a16784039330f133de82410802": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "76c910fb7a9da705599697a634a12a8b383e339bcf581bd1b39190743ea896a3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "servermanager.dll"
+  },
+  "877b55a15f087175c3784b905ae11a91ba4fcf5066f99bf758386780ac9faf88": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wmicookr.dll"
+  },
+  "2492bf020877275d0ebd0c2f3b01c956e3dbcfc739e85410ac0304c1796053c8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TextInputHost.exe"
+  },
+  "64beeb8e8d9ea770e9edbe3f9478cdfd68a3130710cbef6429a202b45b63312a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "-"
+  },
+  "91932960c0ed923cc0204b3661b4807bbdc314c6652ea7e6016d96ce36c5d765": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RuntimeBroker.exe"
+  },
+  "b0a7de8ebb79a793dfcede37000d6ee614fbbd31ec0241bba58604350e37168f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchApp.exe"
+  },
+  "56e793491c11180876932d27b40edff046978656035172b672ed32b057fae88d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "smartscreen.exe"
+  },
+  "07695cbfee98986cb222c7eadda3a246643a9f8290338bd77c65fe2eda97ca39": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mobsync.exe"
+  },
+  "7fd314376ca1659c3fc4a62e2a9229e480a0a162a58fba118dbcd141ab7b79a7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SecurityHealthSystray.exe"
+  },
+  "4ba6cf9e89ccb629fd2aa42e6e6a3e9dc0e746f734e96c69a347676079d62d50": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CompPkgSrv.exe"
+  },
+  "fa9d927b9878594bb2a0abd53e5bdc0a7e8d4aedf7923f1ad4b81ad3bb62c81c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "consent.exe"
+  },
+  "15630a8878b557aff2b31fa6e6afd43f6258574ed544c96ee96d0c7b10c15c0c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "backgroundTaskHost.exe"
+  },
+  "60e3c4f341ad8575cbc9c86d9041786d9b3b116c1cfa418283fc46bf15302d62": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WLRMNDR.EXE"
+  },
+  "ea3be132739e02a4c5b83014085daa3e1266cdd3f6bcd8f506ab434f37f0f85d": {
+    "publisher": "VMware, Inc.",
+    "original_file_name": "setup.exe"
+  },
+  "1e3a960bb4280ff2ee115d30d2a7ee9e2d55b8abd8774ff5e2438175e6fb1264": {
+    "publisher": "Secure By Design Inc.",
+    "original_file_name": "-"
+  },
+  "86d42c2c270f29b92d645972fd76df01ac2a4f5ebd6737b6cd3eaa91e1cee060": {
+    "publisher": "Secure By Design Inc.",
+    "original_file_name": "-"
+  },
+  "88b94e72783fdb44799422899d7c375fa71bdb4fbf01d96fd33eac4f61feb5d2": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "7zS.sfx.exe"
+  },
+  "c388d1efe06d6ed58f322766920a83f5657fd7e0b9b942c3e640da338ef93f87": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "07bbba412167a32d5957bb33b5f84326913de062253b250672cfe2c3ff0a8c58": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice_installer.exe"
+  },
+  "f11c146c8cd9af5a5fba34a8b3c0e8dbc254ffced67a29e32c2e4b51dd156cfd": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice.exe"
+  },
+  "e9e3db310e76c28ba57ab2f0ee449d0f98cdb20e8c9032d65e822563c21f368d": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "default-browser-agent.exe"
+  },
+  "d60eb25ced02e07dd11205fda8cce83f279593f261e4102c18106e4586d422dc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msiexec.exe"
+  },
+  "27b9f32ce3d0141655602ad43e70b5c8820847271f419c0dc634ab43d04dc441": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msiexec.exe"
+  },
+  "31e6a056eb1e722d8ec8c7e152e6a410b12d6055140bc38ffa1ccbd56ad4e623": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "tasklist.exe"
+  },
+  "940cbec6750076f2a191cbc8da96aae1905f7d9709b48c839bbd52884eff1a45": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "FINDSTR.EXE"
+  },
+  "9a4b728a0b652056cbd312dd917adc08c72c89b6f666472f4e3d59a1b8039d89": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "55f4339688f1e72f5da0819abaa1d1f0630f39c496ec1ea0ad8e3458c8df6b02": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "b1a32c71a6b7d5978904fb223763263ea5a7eb23b2c44a0d60e90d234ad99178": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "VC_redist.x64.exe"
+  },
+  "68ae62ac88f4974b09729f6b78cea6e1c478af8a93341a3b4e4b03fd723e828b": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "VC_redist.x64.exe"
+  },
+  "510d0fac36009e43f17643c9e4c9fd2a5b36b85f5de257edb00190235f957e2c": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "9b120300fca2f86a3a1893a3bb241a2df4f494664e42362850dfc07c1a4d31b9": {
+    "publisher": "Google LLC",
+    "original_file_name": "-"
+  },
+  "fc8fc2dbe54a1d2707c01de15b2661c201d8eed8f4aa5412024d643e80ebd327": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "d7a59d6afebee0efe5f6cbb2aff8e6bdad667ebd1ef2e54a24360bdcf26e37fd": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "4760a816d04e31d8424c1b79cd0e5d596655b9fb43e05c3130d1e322c59793e0": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "490746ea49a2bd34ac4d297f3506cc122835812a4533f9247b7210eea28217f5": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "f540747022e0d67722989765b5db268707e4e71538ae0764110eec7b8d9aeef6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net.exe"
+  },
+  "cb320dfcd6b635bd13ad840fd271e134cc5318339487894fa90e7101195fae23": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net1.exe"
+  },
+  "7b93708384700565b394978e706171c1354be23628884c1194759eaf5f1b422d": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "dd633964e6dc98a822083ef51bb37206941bcde179e19a40df933eddc73649a2": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "eee13d00b534c1cdc72427d8a73a88755889f03d87936ce058b7644bf9500408": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ShellExperienceHost.exe"
+  },
+  "f9093d80691097eb7a23da09045fcb12d1543a22a5b84e1eb29b1730fb76040c": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.10.7-amd64.exe"
+  },
+  "04b8a685acb76005492a79abaf722e830db89c3ac4ab0d2e571869f5f9a4cb63": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python-3.10.7-amd64.exe"
+  },
+  "4aeccd3de9b9b591b66f3ccb97dbdd7d6f22175ff734425d45ea7dac6be0887b": {
+    "publisher": "Python Software Foundation",
+    "original_file_name": "python.exe"
+  },
+  "b641da481ab58b0e1c8a1d2c372700455a9bbf9243b3548f29d39538aaa45c0d": {
+    "publisher": "voidtools",
+    "original_file_name": "-"
+  },
+  "abe3368fdc8e1c2bdca68d98d4a884bd0004b13eac71b104aba450f5ec170fee": {
+    "publisher": "voidtools",
+    "original_file_name": "Everything.exe"
+  },
+  "2de650c8fdec5d7aa871692189f183a48be057472218452586248b8a757c5913": {
+    "publisher": "Irfan Skiljan",
+    "original_file_name": "iview460_setup.exe"
+  },
+  "71c8beb31074c53a59927f1874f0cce19bed8fd3be9edd93164511eb717c581c": {
+    "publisher": "Notepad++",
+    "original_file_name": "-"
+  },
+  "aa79391c7db478fbb969875da39ce09e3e8124b869acc3178f5b6a3b4e10d5ce": {
+    "publisher": "Krzysztof Kowalczyk",
+    "original_file_name": "-"
+  },
+  "6bae480b8853de60b88e51ccc6b8b6fc2eca80cc26d40019e99ebdbd70a8785a": {
+    "publisher": "Martin Prikryl",
+    "original_file_name": "WinSCP-5.21.3-Setup.exe                           "
+  },
+  "927b3b2f94d154137ac3e81c768449785fcf719052ac6ed3db926f15ce4c5028": {
+    "publisher": "Martin Prikryl",
+    "original_file_name": "winscp.exe"
+  },
+  "73b39837d904daf1f00ade4c19d9e5b4342c9cc46f4d41df19b86b988a09f30d": {
+    "publisher": "Tim Kosse",
+    "original_file_name": "FileZilla_3.60.2_win32-setup.exe"
+  },
+  "d5fe7308299a6dad449da6024fdf9b47ce56c4508ca38a0ef3dae591c2b2270e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "NOTEPAD.EXE"
+  },
+  "df6f4577952c2289b90e1ae7e48aa88e2d2c3659dd423a63f137fca18a91825b": {
+    "publisher": "RealVNC Ltd",
+    "original_file_name": "vncserver.exe"
+  },
+  "9e3b30c39f736f81814a16aa846a01104b1949a8378f14a4b51989ef9fdf122e": {
+    "publisher": "RealVNC Ltd",
+    "original_file_name": "printerinst.exe"
+  },
+  "168dbb6ea90ef4a5fb1f425b7ff734dfd21febe9413cd8440d68eae2fbce5fef": {
+    "publisher": "RealVNC Ltd",
+    "original_file_name": "vncagent.exe"
+  },
+  "d32cc71c07348c1bc608a3611a28a197e71332fb3f872a2101c5763503562c06": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "-"
+  },
+  "6bc9c1400f2c644904d352e10f6a1bcfe7d0b564a9036e975865de2a26c84aba": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "PDFPreviewHandlerHost.exe"
+  },
+  "193b40877b5f743d548cd76e9171db7c4ac465f1c40a37720d6c38e42be0a39c": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "FoxitPDFReader.EXE"
+  },
+  "89780ae327b50c9f1cc444c34389440446d0ab4a38a3d1010f230f243bb0c604": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "UpdateService.exe"
+  },
+  "267ada34b5877d73b72912ec84a593e77c262f4e3403e9c5424a22b0b586a717": {
+    "publisher": "MariaDB Corporation Ab",
+    "original_file_name": "-"
+  },
+  "059328b9dbcdc02d0348c4534dda6c1deb09c49d9dd107b5cdc94932375dcfef": {
+    "publisher": "FOXIT SOFTWARE INC.",
+    "original_file_name": "Foxit Updater.EXE"
+  },
+  "7eafbd12c5e2ba1172b225655dbefd7a6081fbf803d553be0ed5990ef5331973": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "FIND.EXE"
+  },
+  "c94dcb40543cb405474597c7e7c9d8ef558b1422797752625db9ca4faf53689c": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "5df635fd14558c0a25ceecd2ad51fbc0d129a8fe681d36ecc9e7254ae0e0a40e": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdate.exe"
+  },
+  "9e4489a37949e9c0fb92111fdc88386043c4b26267a8e51cc0aa5ecb6ebc79e0": {
+    "publisher": "Google LLC",
+    "original_file_name": "GoogleUpdateSetup.exe"
+  },
+  "949524a22555305b1de6ecd8d69a21466e7b4f6354f31b951a1a3ddd6e72e042": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net.exe"
+  },
+  "ee0d292c8f6b12a6dee70e0f3f257a6cb1c90bffdf2453cd1b3e059122c7a7c5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "net1.exe"
+  },
+  "83086c9ca23d29ef5cbd004eb0c91bc7e74d42bcceebaf2d76d11d20f940aed0": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "-"
+  },
+  "29efe699baa813ba4246f6dd8d82519e0230ec3f37debceef43e1a3890734296": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "schtasks.exe"
+  },
+  "b1c337ad2d08f7ef96f08774645b71c11e9c772a60907ec8537abfa291a082b5": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "TeamViewer_Service.exe"
+  },
+  "52ccda7496320582cbff6a33e9ff268d0d3c13e1d6bece0fc16ccf75322f1e6b": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "TeamViewer.exe"
+  },
+  "5c951628f1b237f6b6b4904087214c08b7e136ca896d66abd98788eadb1cd1c9": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "tv_w32.exe"
+  },
+  "83e870003f8a99593c99ce0b45f928e7fe5bdc2d8d9a03cd863b3af02fb258e9": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "tv_x64.exe"
+  },
+  "b63d292e6e110022987e09cc03e34651dfa4d6518442d986332e4aaf4034ff4b": {
+    "publisher": "TeamViewer Germany GmbH",
+    "original_file_name": "TeamViewer_Desktop.exe"
+  },
+  "9c4162b129c1750776065a772268ef1292b7cdf51db6b008efbab44d5a12f7a2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "w3wp.exe"
+  },
+  "f9b78911386a6aeb3582447593a218471f40ab780cab2682f927da1ec00034e2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Cmd.Exe"
+  },
+  "d4626ecc045eeee416552d01f5528bce4fa4423ea03d84cc8ad8c94f9dd8e433": {
+    "publisher": "The Document Foundation",
+    "original_file_name": "sbase.exe"
+  },
+  "fc638db3241f0fddce4017079a050f3e88a1a9d410b85cc7175e1d7bb7c1c4a5": {
+    "publisher": "The Document Foundation",
+    "original_file_name": "soffice.exe"
+  },
+  "2ba5520a2c2084a42c50f0b9b1a204e5af6e97c1324f4323ce9cec255d5a2d5a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINHLP32.EXE"
+  },
+  "95e8ccc251f7f4021e30d2d50930cca9dae84753b36e1a789037ee9be61dfee7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "OpenWith.exe"
+  },
+  "961ef417d04570f25a72509b52c72c0bcc8b6bb31e304072d5749f0d380f3ac9": {
+    "publisher": "The Document Foundation",
+    "original_file_name": "scalc.exe"
+  },
+  "9ba01237719abb00128cc369d5bea68e6eb6afcaa47c4316eed174615b90e2b6": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "firefox.exe"
+  },
+  "17caaf79f3a3e2797b831a2e9ac0440149bf250ad9f7ef889b702db57946f99b": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "pingsender.exe"
+  },
+  "2cd67b178d3496d4949e7c2c1095d198aa2e4d7b71087fafb4bf78cbcbf78c60": {
+    "publisher": "RealVNC Ltd",
+    "original_file_name": "vncguihelper.exe"
+  },
+  "70dd2a50f240a83e3c0e49928a151ffaaf8766a12a1cf3c9ec3bf07c71dad0de": {
+    "publisher": "Tim Kosse",
+    "original_file_name": "filezilla.exe"
+  },
+  "ced3824fc5118f5380ea95efcad7187ec467604fd34d4fbd0ce54c8dadc331f2": {
+    "publisher": "Notepad++",
+    "original_file_name": "notepad++.exe"
+  },
+  "680974675ea82fd1a1e192bacda862d4c15172e6873627a9120f7735b67b5261": {
+    "publisher": "Notepad++",
+    "original_file_name": "gup.exe"
+  },
+  "fefa20515f029068f60f42688e6d9af61a7b0ac36bea623a146094731b834742": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "NGenTask.exe"
+  },
+  "bda9854320005138f08f8968d2c07fddbb3546e8622c9d349ac847b36cce9ab6": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "NGenTask.exe"
+  },
+  "3601b83f9c0c60c81bef60cfb38699ccecbf4a82f917b59a4635bfe9c84829bd": {
+    "publisher": "Microsoft Dynamic Code Publisher",
+    "original_file_name": "mscorsvw.exe"
+  },
+  "42cc190b94e1fb0575cf637bb8aa3904ca143c79b1619d4e9a9f1d74708d7e3f": {
+    "publisher": "Microsoft Dynamic Code Publisher",
+    "original_file_name": "mscorsvw.exe"
+  },
+  "d0a00181de163aad0671db322d78fa0d04769e2de637c598b18ad691cfc2e3d3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "80ca1322d87b2c812f021d3902989c0586f1aeab44c42c3e1485562d34aa59d2": {
+    "publisher": ".NET",
+    "original_file_name": ".NET Host"
+  },
+  "019b8d040167a548130a409fe1a3dc9286e96efda74b88f166ecca08e4ffadeb": {
+    "publisher": "Simon Tatham",
+    "original_file_name": "PuTTY"
+  },
+  "c00c540f84aac4bfeef5545973c12198e1935203753d493d0f7ab424361e107b": {
+    "publisher": "Irfan Skiljan",
+    "original_file_name": "i_view32.exe"
+  },
+  "ae0e702a752d967d578f3bf05cabb3f8c55c4796e895fd0e578670004fd21d24": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "c2c2a68f7e00f6c650e1b8be7770da1080c4209938ef5365c9785f6e0d610421": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "74f706f0712479cfa8e99242b6cbcaf2c92c5ff7091bd2a4145b66ac3db35490": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "4fae8cf087262eafc5c127b49102bcf63c5051578628d73a57ce35cd40b1d868": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "a6eee10c4d36bb55bf6ef6e62edfcacb27ed672232b292f0d569c6fca29e1695": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "95c873d8ff989ab72a110d851e632b9525da903449f5feaf0f8ce1a9eb7c4953": {
+    "publisher": "Google LLC",
+    "original_file_name": "elevation_service.exe"
+  },
+  "23085b1bbb7d7b175ee9c4fc9db4e7dd8981a3f5246cd864ab178c53c0612758": {
+    "publisher": "Google LLC",
+    "original_file_name": "goopdate.dll"
+  },
+  "82aa3fd6a25cda9e16689cfadea175091be010cecae537e517f392e0bef5ba0f": {
+    "publisher": "Google LLC",
+    "original_file_name": "goopdate.dll"
+  },
+  "1308cda75e71b3c74a9313427fb6a4075dd484ac9b5ae9d7dc53b5373c09b85f": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "11b36d7b8d468609213434b3a79463ae2edbf8dca10117119e366c9a24e148e8": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "8e2853f60e989b5b0aaa6a74673310d0334d8ad791e5701917a356ec2941380f": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "1f1d3b7d40a4ba6a3ff06ba511da64f4fc2848ede2a66f3e155ca1fa485d0b55": {
+    "publisher": "Opera Norway AS",
+    "original_file_name": "-"
+  },
+  "39fdca8f94f2f8653d7e5054eb3878e8b0e9a36cd8817609c68361dab52d9173": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ATBroker.exe"
+  },
+  "b43e2b2ee125966e831c21eccb5622060749d73832361bd92dd3db22225f7cbd": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sethc.exe"
+  },
+  "bab2270e6e3d9035ebe2eab290395784ca2a8ae625896c9750868e733fb006a1": {
+    "publisher": "Nextron Systems GmbH",
+    "original_file_name": "-"
+  },
+  "c4e4c5b846434fe55d259302735e088b6307452d96c92b13c2fe8dbd4b81418a": {
+    "publisher": "Nextron Systems GmbH",
+    "original_file_name": "aurora-agent-64.exe"
+  },
+  "f1785b7f90d89ca9873d8901f6fe84be8710be3a75a123cf50af659d11cf1382": {
+    "publisher": "Nextron Systems GmbH",
+    "original_file_name": "-"
+  },
+  "fa7684303f7870055f9ac08e5068fba3827b6a9676e3e43b318b9c113cd3c937": {
+    "publisher": "Nextron Systems GmbH",
+    "original_file_name": "thor64.exe"
+  },
+  "be8b2979bbdb17bc63feb181b8a63333e4726d6b626f2cec07ebcff8c68b4b42": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SystemSettingsBroker.exe"
+  },
+  "1c84c8632c5269f24876ed9f49fa810b49f77e1e92e8918fc164c34b020f9a94": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PowerShell.EXE"
+  },
+  "b6920f058d15ee44afc54625e67aaf206ca791b4fe4babd53e0bb209da256c3c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "powershell_ise.EXE"
+  },
+  "7482890b1875bdcec826f3385eac7dcdc38f17358a13b1b8c790bdb895ff5054": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "netsh.exe"
+  },
+  "5163572c31a81234588db464b41adc65283a5b931db8669554ba64c01992ec51": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PickerHost.exe"
+  },
+  "84a037fd01ddb4bf9687a741e900d43c49d28f0e77dd64a55dcbe553f48cfe22": {
+    "publisher": "Eclipse.org Foundation, Inc.",
+    "original_file_name": "klist.exe"
+  },
+  "48b38cd0d03d87c976b52913dcbe3b2b4f48dbcd74a0825dfcb960b975406536": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AT.EXE"
+  },
+  "1ab1390eeeb69e7f3975225a9759dbd6621ee858fbd31098c8eb5adf810f9407": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "UsoClient"
+  },
+  "a68ca9db82f71785b2458440ae90d7cb9d1fb932f482ede86691671cdcfbe68f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsqmcons.exe"
+  },
+  "77358157efbf4572c2d7f17a1a264990843307f802d20bad4fb2442245d65f0b": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Procexp.exe"
+  },
+  "b2b116e28b7f0a6d0fb24aba1a489938030d4988427a5584d869fe09701493c6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Taskmgr.exe"
+  },
+  "d5ca7ea08c007478baddd255130c7f347c7ba606a9bda2f33052a3e5ed6f4cc9": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "AM_Delta_Patch_1.375.566.0.exe"
+  },
+  "817a23d1b328bc2f273f667f18d72a503f413546126583b9f171d6ed12848c1f": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "UpdatePlatform.exe"
+  },
+  "1cd644b750884906b707419c8f40598c04f1402e4e93cbf4a33f3254846dc870": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MpCmdRun.exe"
+  },
+  "050dd270da9d2950cc32095cb0e88b1257db83a124b4d4b3b2a2719ef41a94ff": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mofcomp.exe"
+  },
+  "81e9649b317de9243bf7f34e436e86159ba267d86349fa47efdb71dde2fc7bc5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskkill.exe"
+  },
+  "2814af9ff1177c060ca83525308bb17cec749da719a0287aaf87d85bb5747b95": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MsMpEng.exe"
+  },
+  "4b0903cfdc6b57f2d8016b0affe7a49e0750f18a4a5a3de5d1ca31a1def95d9d": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "NisSrv.exe"
+  },
+  "749fa9ac3b7dd44938983fd04e01870181e88d5bb65cb1322bf4867a7c23b453": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MpCmdRun.exe"
+  },
+  "c01828591e8e242ccec33d23062729c3d4cb01734be1d9d5f6587ff33c6ec957": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINLOGON.EXE"
+  },
+  "3a5c6719ef2e4df699cd27f8dff09b51dbeae395701b18c2b7f990f829e6ca6a": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "lsass.exe"
+  },
+  "e71ef26a365789fc775344b11b92662b61f95c34da481c26ed9bfd96802d2356": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "fontdrvhost.exe"
+  },
+  "d6d8a7568017877ad945fec1f50de363c7ec29c1b52778033623ed8d0d4c83f3": {
+    "publisher": "Oracle Corporation",
+    "original_file_name": "VBoxService.exe"
+  },
+  "e4c3eb66ecb2e946924031191d761a59debe940be7f019fed78c8b558d67ee47": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TiWorker.exe"
+  },
+  "a0192daa06fb79975168addef27770fff179ff6ef34c4d88bc22b2ad3078694a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "spoolsv.exe"
+  },
+  "e417b00fd6bacd0bc4bd45467dd21cd56abdf30686e8aadad3b81cd21609c79f": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MsMpEng.exe"
+  },
+  "7e3b1ea8aacff1ba44acd99110e66364152ca91510be86ed5825fc8e98087594": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wlms.exe"
+  },
+  "1d7660f59630becab153340868f122cf838bf9b552306284b428fa3cf31e6e95": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "iissetup.exe"
+  },
+  "6b481d656414c50d8bd0bedcd615aeaf2f5f68576cb6732a9548e0da87729733": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CONHOST.EXE"
+  },
+  "2bfce8f56e3270de28e13ff0c001fd8169223aaa21e12ddf68448e72f697fc48": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wevtutil.exe"
+  },
+  "47c9686bdff1cc6573fc4bd0be49b734f5105a01b78b3938819bd4e0cef90d6d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sppsvc.exe"
+  },
+  "ecf20772859e08949b2416318594c200de521ca041417e5c5c9bfce4d64b5885": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "-"
+  },
+  "f447ae2e838d4de71ca4baba321fea67dabb38aa4321efac81f3ff03cf55fe0a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskhostw.exe"
+  },
+  "d568d1c238424226ec0b87e726a6bb4789997bb1466ee7ec93eb0cc196f2e41c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "unsecapp.dll"
+  },
+  "252a57dc075bfe5d9c6351d582f8bc94ab2d4d916225357bb2daf8849c11e837": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WerMgr"
+  },
+  "a923af831d5d52e4ee189c46387a60ce8afa516721b4c41e7c4aa6ec5b1325aa": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "NisSrv.exe"
+  },
+  "41cb599692285f297f8c3e65c1055f9eeb16a1f849904dcec58bd1f8e545bd88": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wmicookr.dll"
+  },
+  "f4e3b06dff2b91150fbe3e06329caf45674dc505495fc96f32bebf6fae08df6e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MoUSOCoreWorker.exe"
+  },
+  "924f9ac482b2f9d2790d6e89a8b479e245299feebde45d3c96686608e835b96c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "VSSVC.EXE"
+  },
+  "c2f76be5a47688e4f0d246cfa7c1534c1a60236e7c12df21ae514b907d9b445e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TiWorker.exe"
+  },
+  "9dc1d7a5dace5f8daa34dd6fd606ec252cc17f7277a84016bd1f3e9f691a1097": {
+    "publisher": "Microsoft Windows Publisher",
+    "original_file_name": "MpCmdRun.exe"
+  },
+  "dbb2c79538fb04d83cf1da06f783a49c783b0703d54e01b8768c44183c2d1a5c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wuauclt.exe"
+  },
+  "b3cc72119a817c10843d4c4daad3e517b5ed698e10c2d88dd0c0487dff47fc65": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "AM_Delta_Patch_1.361.1286.0.exe"
+  },
+  "3c53dfa15ae5764e9ba76212c41f28b7bc2d607c2f4c51bae361e24f44664ebc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mpnotify.exe"
+  },
+  "d5c64ce03c5b0b7924cc882ce30bfef024452460267bc72b9d58b29bb6cbfed8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "USERINIT.EXE"
+  },
+  "a3c36c8481af88a925bff1bb0283c028b531e1dc1167d279186a046091bf37ce": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "63c059ff31fdab46bae3ec03cf8625f843fc6f39ebf7cd6b0303eac46a11dd03": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "IE4UINIT.EXE"
+  },
+  "df07b0355cf4a0498c287be7023d9063a0271fe158a263e27cf22ac0e7fdf84e": {
+    "publisher": "Oracle Corporation",
+    "original_file_name": "-"
+  },
+  "b2f18481cdf8d1876b775c52ad43cf7090928bee404c5d7c3aae3330c569952f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MusNotification.exe"
+  },
+  "a68541a0404797b6b81d6ecbd20dc846694a58610eb4818ebcc4f67377e05883": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MusNotificationUx.exe"
+  },
+  "585f531a76b897d0f480de1060fa962a132190524479aa2de624e6d33fca0391": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "Microsoft.Workflow.Compiler.exe"
+  },
+  "861e3dd5fbd6ccccd0e3ea6187d13f3e4bc42faa171043238b46717fd24165a6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "unsecapp.dll"
+  },
+  "91722232861e35712b4c515247b23a942b908909118f1708dd97fd6cf37cc2fa": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CONHOST.EXE"
+  },
+  "80ef843fa78c33b511394a9c7535a9cbace1deb2270e86ee4ad2faffa5b1e7d2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EXPLORER.EXE"
+  },
+  "f7ad4b09afb301ce46df695b22114331a57d52e6d4163ff74787bf68ccf44c78": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dllhost.exe"
+  },
+  "edb5ba42c85edbf30f8d9ba3da6b32093d5804ff9e27c3a6aff35ab7049f516f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mmc.exe"
+  },
+  "33bfaa84e7543c9504b16113e0e0b16faf3f117fc92fe4017f682e8e7d13b4fd": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "consent.exe"
+  },
+  "867b8cbe2831f1782e1a77a6b5c71bdbcaee69e363d15691df3f9006abbd2f99": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DFDWiz.exe"
+  },
+  "4c5067de02f638821689d87701135ff8e8799ec01029241003d2ae4654ab05d3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dccw.exe"
+  },
+  "73e9126da3054802f806bb1529cbc0676893cda8ce1f87ad1d0439c03a78c0c6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "lpksetup.exe"
+  },
+  "636990ae49c55189b7ef69c419787440b57ec0bad98a9c280e1028f741bb222e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mctadmin.exe"
+  },
+  "cf57b8936579cb16103772f6081ea79e6d6acfd671f53606af1453e295675bf1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RelPost.exe"
+  },
+  "0ed49ca80d2a71a7be4905a8a1042f25b0bd4f87da9c63dd8bb4949e18b51cf6": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MSPAINT.EXE"
+  },
+  "81a2f4bbbbe4b66550cfe38465283331494d7c6e8884c97f4c94638cccf796aa": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "p2phost.exe"
+  },
+  "4fc1f638c8e7995c7717c36bc3a8d8930294b7fdd91f2a55e134a2a16631b56c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msra.exe"
+  },
+  "6f6bbeee2459926bf072b4ebdb831990236f04741031602ae4aac05d34f3f7f3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RdrLeakDiag.exe"
+  },
+  "6075e8add4136ac6497c1fe9cc937e6652fad5024aed1cf901ce107078955c4f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "StikyNot.exe"
+  },
+  "241190f7005956f6ce2b4ebb6125ea46c43383bafa7ca0459f88ee87447b3266": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "lsm.exe"
+  },
+  "9c57dc2a9811985b17f0517e9a5622df7e63134a66342bc0dcea1a5a9ba51d1c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "tzutil.exe"
+  },
+  "08bace187a0225e10677de9aa6738a7118be3e5cad6dc45fb8d3366a61bb343c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WerFault.exe"
+  },
+  "63bd48ec89fd4a16c0002b1b204731147702d2ee43049b5f3f3e15021aaaae5a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sdclt.exe"
+  },
+  "6008c9a63a09995cbf361f5cd80eeafde92a1b758343d2c9b430971b93ee4c04": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WinSAT.exe"
+  },
+  "cb6e375722ad98184d3473d6645cfc73e0040da04377da23aa1da3fa0671fa68": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINLOGON.EXE"
+  },
+  "d3d4cd5622bf194a26a5639e09f02b2768a7897a168f2dfdbbb4b56d2de183f8": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WORDPAD.EXE"
+  },
+  "1ba925e5acc00423366ab9224ad3151520a7585a1a1d8453dbc5d5a6b1c8e548": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "OOBELDR.EXE"
+  },
+  "6099e76ff6fba002eba2ba7be4e3238d91332e077524d1dd402e0c9ada22e852": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sppsvc.exe"
+  },
+  "f6b4d18fa0d3c4958711ac0d476c21a6fdf2897f989a0ad290b43f463dd8b5b0": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WinInit.exe"
+  },
+  "7a8aabd97d067fc3ceb25fa5b71d4f938adf78b542f7416ebfb6e6a7d607e685": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sysprep.EXE"
+  },
+  "9aa404f17177feb43a9ea1a86061b452e7c4a93c873e61b68269047519cd433e": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WMPNetwk.exe"
+  },
+  "65b029802a1cd52e21032cadd0e7c92eeb7d4c475fe892770aeac75c01c4c977": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msdt.exe"
+  },
+  "0daaa2e1005a1a31e08075c2321097bd114782f7aa294648dc5f53dd7dbe68ff": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WMPDMC.exe"
+  },
+  "d7bc4ed605b32274b45328fd9914fb0e7b90d869a38f0e6f94fb1bf4e9e2b407": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "services.exe"
+  },
+  "20f7530727ff461de43af16a42d60f12cd5c79a808e8dbeb8ab98159bd325ece": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CALC.EXE"
+  },
+  "224a4ddaced29c212b9dbfc48abac8efafd9b121d1292563bb008d9be3240372": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wsqmcons.exe"
+  },
+  "55d5064c6e98e9ad0cdb1bd5ef0d5e7c15096ddc967366e034473e84a5fefc67": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wusa.exe"
+  },
+  "630622d33354c1480b3d43338e6124287f01591927d1ea602dac7e3a6aa7b0c2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DXPServer.EXE"
+  },
+  "8162f06721e7b994933639d45beef34643db36c25ae9dd8593991f45d5c2dfcc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchIndexer.exe"
+  },
+  "8fad4567065ae8730a9c78c599c21a5e556c2dbb1da6ac36664dcabd6be3e522": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "setup_wm.exe"
+  },
+  "593a37a589cc3827b19860ff1a9044eed50fededcadba75fb13d97d611c82f2b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "osk.exe"
+  },
+  "1a4bc2d8dfbdc37af85c73dee76a6ee901eba188d43856bd2ffa96b79a126f73": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "sidebar.EXE"
+  },
+  "eff115022ca2fcecc2049753a336af995a67724cb1a1282e52beb857dfcb003c": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "InputPersonalization.exe"
+  },
+  "55b54ed1be076d2871b08dd3dea47216cbbd33b6daa319fc139feb45e0de7abc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WISPTIS.EXE"
+  },
+  "dd02fb1b3f5bd5b7df6f63a81a1d32eb0b88155fd3efae25f05dcab649a2c7dc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mip.exe"
+  },
+  "e3b353e3802e3115a5c9f98c6158113a713ed6c1ce8eb3427d13727a31847b39": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "EhStorAuthn.exe"
+  },
+  "778228be94a4e72994d9ef4803f0f36195b0a4ec783ceaae2253a225f96b13e5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PrintBrmEng.exe"
+  },
+  "27b5f558b1fcb32bb0f8992dc4bbd4e989ac5da4055a3e6b5bf98a68efabfa7d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Narrator.exe"
+  },
+  "2a115ddfdc0185082e9717b05c44cbe2ec65a33cb6dd46636b3da5059877e958": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "LocationNotifications.exe"
+  },
+  "a8a2a5e0ef31eb805c19885eac82023b7997b43f5694ac375290294431967855": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "CTTUNE.EXE"
+  },
+  "526f07768471f4457cbeab7093af0b0242044c89a80a347db47f44ebadeea68d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "dwm.exe"
+  },
+  "3f0dc2cdad5a2cda7fe6825115382d139da1fde05f130bde9c08a497f31427be": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ScreenMagnifier.exe"
+  },
+  "7b3876d3ec09bdd06e1153ce460c534fa8483da6457f21d43eb6e525703bd261": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskmgr.exe"
+  },
+  "d44176d2cb12f7a77e05f9c43459f81a6099312ede8678c43a5b930f99287138": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DisplaySwitch.exe"
+  },
+  "99d008863921a783a9d296758b264dc51eb464f46289caeeec7b05cffd8369d4": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Setupcl.EXE"
+  },
+  "97bb76c40fe46a084d9a2cc6032afb91a3bc820d7f301e155b3f81d39cac662b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MdSched.exe"
+  },
+  "1a1ca41347cfc01c812086d1179af0a4c9298097ce2f092f97a7b078eb3d6cdb": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WinDeploy.exe"
+  },
+  "27a7c22eece9b3b241691333f3e3a5ee5ad59d64d517469b58cbb1201cc59cdc": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AUDIT.EXE"
+  },
+  "8a27d7f76f0155a5d197d7fb65cad3332b11cb8ea9e9e43b7d11cf71a7d3dcdf": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ocsetup.exe"
+  },
+  "f5b89e157b0cc7ec562f92ce63597c246ee26938e144b27fa9c9ef457802e19b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SETUPUGC.EXE"
+  },
+  "9de8ce4fcf528f759830665aab2b5edca1aea4afa24f6088b21ca4a824763b77": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MBLCTR.EXE"
+  },
+  "39d3630e623da25b8444b6d3aaab16b98e7e289c5619e19a85d47b74c71449f3": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "mscorsvw.exe"
+  },
+  "121118a0f5e0e8c933efd28c9901e54e42792619a8a3a6d11e1f0025a7324bc2": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "svchost.exe"
+  },
+  "0ec6d49818be7731c55cb629aef43a7794fb5abef9ff83812470fe21a6213cdd": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchFilterHost.exe"
+  },
+  "6c05e11399b7e3c8ed31bae72014cf249c144a8f4a2c54a758eb2e6fad47aec7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "PowerShell.EXE"
+  },
+  "be4838f4db23d56cf75730dd36451c5f0f2aca36b8a74844e7675dc5d5ad0c58": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wmicookr.dll"
+  },
+  "deef2c11b3c77ff879ce51c48b33918d213477c084ff81ac6a4bf72cb1dc6325": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "logonui.exe"
+  },
+  "4bfbddc459bc5b068731efb57e138ddbecf8cb0e1ad559c9e43f419b80fdb42d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "mstsc.exe"
+  },
+  "60ced2cca4ad14c9734d4026ef665069de7284a7748f7bdedc84eb9bd81bd8d7": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "colorcpl.exe"
+  },
+  "3ff3940078c8cee44e40083f71f9e2093d266cf3b3fcd9125e253403bfac2a79": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SnippingTool.exe"
+  },
+  "803fec390890fded06a630053d05e9e4be92c56a296ed627df940daafe4d4131": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DVDMaker"
+  },
+  "0315a8c76a2f34c20c7276b2b862513436d175d103c68ce07944bb695b9be3b5": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Journal.exe"
+  },
+  "43907909f307fada0a748ace0363aa82768bad3f9107b0dc524ed2bd4205360a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Wmiprvse.exe"
+  },
+  "21b7d150da2b0c2613c2c0de60b296f3aff88ea9e70fd692c757b3a84db2cf07": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "xpsrchvw.exe"
+  },
+  "8217fa0de986e9041c030cd8d504f706e8d9de10ed205a2619ff62461edc1441": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "SearchProtocolHost.exe"
+  },
+  "71bab5fef3e2ecc308503937021f81096c066cb3505f601fc17cef7e3d4f60ca": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "taskhost.exe"
+  },
+  "f2d60c0f8688f3036bdc48c37f93b204bed596b8707a5f96c9bc69e8cb6efeab": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "powershell_ise.EXE"
+  },
+  "dbed26852b99b362152da9cd4f31a1883ef6f9b496f3cf3772a197ba72db61da": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "PresentationFontCache.exe"
+  },
+  "1cbbc8ae8152a055e2d1ef5b9ed9b6a4d0fd8080ed1256845376af66f993ebca": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WerMgr"
+  },
+  "1550fa7b31a98d65e3d6ade58f24732de750c5b04421e5b73bf89d746c438922": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "MpCmdRun.exe"
+  },
+  "ada01ec9605b8ae63d4ff77d906dc55bf3cdd1984520c359bc4adb0ca715fc44": {
+    "publisher": "Secure By Design Inc.",
+    "original_file_name": "-"
+  },
+  "447caad5589aa499eee49fba2cb53210359db76aff1df2f0bd4d92a397037c1d": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "TrustedInstaller.exe"
+  },
+  "858c5b92fb0609f772fa8222808f214ae29003223255099d3ba853ce7f697d42": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "PCIClearStaleCache.exe"
+  },
+  "5ad3c37e6f2b9db3ee8b5aeedc474645de90c66e3d95f8620c48102f1eba4124": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "RUNDLL32.EXE"
+  },
+  "0ffc8c8870637948dc0b93020bdf520e9665df72cb437dd8244d6a7400b45187": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ehshell.exe"
+  },
+  "04c66a2139e7e531da18bb4f240798b1b69c2b240c39ba9ff102e5a9ef8a79ba": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "IEXPLORE.EXE"
+  },
+  "c4232ddd4d37b9c0884bd44d8476578c54d7f98d58945728e425736a6a07e102": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "NOTEPAD.EXE"
+  },
+  "00587298c217f79468d7dc30fc3bc80b74e940c9e343658cbbb5899a9e4f4645": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wmplayer.exe"
+  },
+  "c301cf886d38ccc85ba9c85a97003a31527d6fc36945bfbb48c5bded60778466": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "audioadg.exe"
+  },
+  "2d0d954f202bc98a9bd51ed654456fc99b2af3f9866acf2464875f49c572373b": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "7zS.sfx.exe"
+  },
+  "8ae041d267a77caf4573c698d39f22681deac7fa8f78e29dd6197c07bd231181": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "setup-stub.exe"
+  },
+  "6c4414dd493012c26209593a488f5a9992c016455967bc3d5d6e2de10352168f": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "7zS.sfx.exe"
+  },
+  "5e0a2e622198b63aa5cdf73cc33afdb530cbc086513af74a4ab2f4f5a6c3e14f": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "setup.exe"
+  },
+  "90f3a93d537b61463441051f7af9c455ac6b76a60433edbde54b290a37248e8d": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice_installer.exe"
+  },
+  "8275ed05d83a04aaa0854a530535e0c904760ac44e17d80f5abbe5dcd3cc180c": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "maintenanceservice.exe"
+  },
+  "dd5114cab6942663d1c37ab1b963cdc4a300e8e8f027feed944d10f3f9b0d2d1": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "firefox.exe"
+  },
+  "27c145697ac7f3e10045e0aa41a14a6133af4a36071b489fe3ed85b0c2339982": {
+    "publisher": "Mozilla Corporation",
+    "original_file_name": "default-browser-agent.exe"
+  },
+  "8f19642b0862fef8bcb61b060ffbedf52e7af75e5281ec621cafd47579766a6f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "IE4UINIT.EXE"
+  },
+  "8d9b37c5b10183ffeb07a072ad08002dd9a2ed6123eab68fbd74ba0db0a38976": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "unregmp2.exe"
+  },
+  "c0e588a317dfacd746e0ce3158e4b233071e69e5779b10e159d67d5014b3e05a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ClientConsole.EXE"
+  },
+  "09daba9c408eef2177e49a41e9154f9eaee8ed50c9060268572c33457fec4e5b": {
+    "publisher": "Oracle Corporation",
+    "original_file_name": "VBoxWindowsAdditions.exe"
+  },
+  "238df407921aaf695e9b4c604f5f16ec4de8eec1da68618cb876e9ff2671e071": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "HH.exe"
+  },
+  "4599f5d504c127f7e2ee391f06725461b9b761492c72ac2eb98f2429f04ef5c1": {
+    "publisher": "VideoLAN",
+    "original_file_name": "-"
+  },
+  "8feae462c5df99da274b11eba9e16169fe81f0e7225e894dcdb7a87aeb5ee4f4": {
+    "publisher": "VideoLAN",
+    "original_file_name": "vlc.exe"
+  },
+  "f7372cfa4a90cc5df778cf647dcb22ac8bdfd738d9374628615f580658851c0a": {
+    "publisher": "VideoLAN",
+    "original_file_name": "vlc.exe"
+  },
+  "5b7e0b9218cd07d380d894b773a4a835fad01ea7b5c7bd49b6d48b31415626a7": {
+    "publisher": "Notepad++",
+    "original_file_name": "-"
+  },
+  "1359527dc8e310ec9a8343a922fc4f43312aa29f4d088437e21c79e2bdeadcb8": {
+    "publisher": "Notepad++",
+    "original_file_name": "notepad++.exe"
+  },
+  "890c1734ed1ef6b2422a9b21d6205cf91e014add8a7f41aa5a294fcf60631a7b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "REGSVR32.EXE"
+  },
+  "5352fd9432669f0486a9961266c2331d2b26199704edd9d0fcb589be704ba7c1": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WindowsAnytimeUpgradeUI.exe"
+  },
+  "e5bbbf34414426f63e6cd1354c306405e54bf31279829c7542dccfb7d85af0ec": {
+    "publisher": "Notepad++",
+    "original_file_name": "gup.exe"
+  },
+  "da986c4c25eccc3741e4c6a8f21e1e602f768a3834438d3fa42e0c950e529330": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msiexec.exe"
+  },
+  "7cd6637be0a08e3b0f9991d79751dca8aec9224b83301821daa29c9f42b7a9e3": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "VSSVC.EXE"
+  },
+  "3493630ee740508d0db760a7648470f2987752d9b205ccca805a66c3524e2b58": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "DrvInst.EXE"
+  },
+  "ac9c802a1addb823aa9a860ca7161c33956b8b5651744ac5e7c3dc4a81008e9a": {
+    "publisher": "Microsoft Corporation",
+    "original_file_name": "ngen.exe"
+  },
+  "8deab32f7297bcbc22caa7baeb2ddb6bf36e73d9a7f68b6737c1e4c75e213cb9": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "Cmd.Exe"
+  },
+  "8d39ac4c416cae32a6787326d2cae0b0cd075915b75229572fa5d90fbb3dfe52": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "WINHLP32.EXE"
+  },
+  "f7ccfd8c1f93a69449b11f5908e43467465b76b58959bc0debb0abe2034f55b6": {
+    "publisher": "Irfan Skiljan",
+    "original_file_name": "iv_uninstall.exe"
+  },
+  "31bcfe6edfb0477fae3bf240fdae36577a559232e0dcc96e34728499e146e310": {
+    "publisher": "Evernote Corporation",
+    "original_file_name": "-"
+  },
+  "d2908c79e9cc5e958514515ea0316fc8311ee6fafa01c4277d38ac8491036171": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "AudioRecorder"
+  },
+  "af84283e638cc95c7f769760c201867caf75a4f326e5b3951efe3d0795b99e56": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "lhdfrgui.exe"
+  },
+  "6ced775c870280f3da586d6f0ee471f0bcc5f49dfe763232cdcef93a0eb0a71b": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msinfo.dll"
+  },
+  "f1d93370e0a19dc28c218f44114667857b43d78e2912db204b2848914945e91a": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "rstrui.exe"
+  },
+  "cf481be448581c14e538e7955936fbc7895ea81b39d166db587322cbed57e487": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "ShapeCollector.exe"
+  },
+  "48c3a55ecb4f0319ae06d04b2beec4a1b942c45f527c26fd46ae9c35a8945945": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "msconfig.EXE"
+  },
+  "1b4e34a58ecc1156922fff38d5597c2f5d3076e4156f2a08f87af43a59beb65f": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "recdisc.exe"
+  },
+  "79237a3cc19109242f4392801ee34aeb6f61751ab52bf35eb3fe6199b6180b82": {
+    "publisher": "Evernote Corporation",
+    "original_file_name": "-"
+  },
+  "132aa270790f56a7524cab968927ed5e1d91b9a26d4badcb24e450e7decc5f81": {
+    "publisher": "Microsoft Windows",
+    "original_file_name": "wmic.exe"
+  },
+  "440dfe6a3347311e04f5b2db91201a077eb2c77edb6fd6574d1710499839ee5d": {
+    "publisher": "Jernej Simon\u010di\u010d",
+    "original_file_name": "gimp-2.10.exe"
+  },
+  "8cfb55087fa8e4c1e7bcc580d767cf2c884c1b8c890ad240c1e7009810af6736": {
+    "original_file_name": "WINWORD.EXE",
+    "publisher": "Microsoft Corporation"
+  },
+  "7fd401c318f9ea9c9937379313bfc10485b97151980600530447a24e6c5d988e": {
+    "original_file_name": "WINWORD.EXE",
+    "publisher": "Microsoft Corporation"
+  },
+  "1e14d29951fe0075d23831c5c5007534ad4f06596e247102ff0d086ceff1bfe4": {
+    "original_file_name": "OUTLOOK.EXE",
+    "publisher": "Microsoft Corporation"
+  },
+  "64dcb87034889545ce6eeb8258a6a89a710ae042397687e1427a728ad2a00ecc": {
+    "original_file_name": "OUTLOOK.EXE",
+    "publisher": "Microsoft Corporation"
+  },
+  "a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b4": {
+    "original_file_name": "EXCEL.EXE",
+    "publisher": "Microsoft Corporation"
+  },
+  "f0e1d2c3b4a5968778695a4b3c2d1e0f0e1d2c3b4a5968778695a4b3c2d1e0f0": {
+    "original_file_name": "POWERPNT.EXE",
+    "publisher": "Microsoft Corporation"
+  }
+}

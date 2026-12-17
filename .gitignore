@@ -1,26 +1,68 @@
+# ==============================================================================
+# Python, Virtual Environments & Test Caches
+# ==============================================================================
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
 .pytest_cache/
 .venv/
+venv/
+env/
+
+# ==============================================================================
+# OS, IDE & Office Temporary Files
+# ==============================================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# ==============================================================================
+# Local Working Files, Thesis Drafts, References & Generated Outputs
+# ==============================================================================
 tmp/
 artifacts/
 reports/
+output/
+docs/references/
+docs/*.docx
+
+# ==============================================================================
+# Legacy, Experimental & Report-Only Plotting Scripts
+# ==============================================================================
+scripts/build_enterprise_hybrid_dataset.py
+scripts/run_all_evaluations.py
+scripts/plot_table12_figures.py
+scripts/plot_correlation_heatmaps.py
+scripts/plot_test_distribution.py
+
+# ==============================================================================
+# Trained Model Artifacts
+# ==============================================================================
 models/*
 !models/.gitkeep
+
+# ==============================================================================
+# Raw/Processed Datasets & Heavy External Catalog Caches
+# ==============================================================================
+*.part
+
 data/raw/*
 !data/raw/.gitkeep
-!data/raw/manifest.json
+!data/raw/README.md
+
 data/processed/*
 !data/processed/README.md
-!data/processed/train/
-data/processed/train/*
-!data/processed/train/baseline_readiness.json
-!data/processed/test/
-data/processed/test/*
-!data/processed/test/test_botsv2.csv
-!data/processed/test/test_botsv2.jsonl
-!data/processed/benchmarks/
-*.part
+
+data/test/*
+!data/test/README.md
+
 data/external/raw/
 data/external/xcyclopedia.json
-*.egg-info/
+data/external/winbindex.json.gz
+data/external/hashlookup.json
+data/external/echotrail.json

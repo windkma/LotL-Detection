@@ -1,14 +1,14 @@
 """Training-only corpus statistics, reference metadata, and path embeddings.
 
-All fitted state is frozen at prediction time. Hash-based signature enrichment
+All fitted state is frozen at prediction time. Hash-based file identity enrichment
 uses exact SHA256 matches; executable names and PE CompanyName are not a trust
 source. Reference imports are passive and never launch downloaded executables.
 """
 
 from __future__ import annotations
 
-import hashlib
 import json
+import gzip
 import ntpath
 import re
 import tempfile
@@ -19,14 +19,21 @@ from typing import Any, Iterable
 
 import numpy as np
 
-from .data_loader import ProcessPair, ProcessRecord, boolean, key, text
+from .data_loader import ProcessPair, ProcessRecord, key, text
+from .knowledge_base import record_info, update_cache, microsoft_publisher
+from .echotrail import record_info as echotrail_info, update_cache as update_echotrail
 
 
 def split_command_line(command: str) -> list[str]:
-    """Tokenize Windows quoting/backslash rules without POSIX path mangling.
+    """Phân tách chuỗi dòng lệnh Windows thành các token theo chuẩn Win32 API (CommandLineToArgvW).
 
-    This implements argument boundary handling, not cmd/PowerShell evaluation.
-    Shell metacharacters and environment variables remain literal evidence.
+    Tại sao cần hàm này thay vì dùng shlex.split() của Python chuẩn?
+    - `shlex.split()` tuân theo quy tắc POSIX (Linux/Unix), sẽ tự động nuốt mất dấu gạch chéo ngược `\`
+      trong đường dẫn tệp Windows (ví dụ: `C:\\Windows\\System32` bị biến thành `C:WindowsSystem32`).
+    - Quy tắc trích dẫn và escape của Windows CRT:
+      + Dãy gồm 2n dấu `\` đứng trước dấu `"`: tạo ra n dấu `\` và dấu `"` đóng vai trò đóng/mở khối nháy kép.
+      + Dãy gồm 2n + 1 dấu `\` đứng trước dấu `"`: tạo ra n dấu `\` và 1 ký tự dấu nháy kép thuần túy (`"`).
+      + Hai dấu nháy kép liên tiếp `""` trong một chuỗi đang được trích dẫn: tạo ra một dấu nháy kép `"` thuần túy.
     """
     tokens: list[str] = []
     index, length = 0, len(command)
@@ -71,18 +78,25 @@ def split_command_line(command: str) -> list[str]:
 
 
 def normalize_argument(argument: str) -> str:
-    """Compare switch names case-insensitively, excluding attached switch values."""
+    """Chuẩn hóa tên tham số/switch về chữ thường và cắt bỏ giá trị gán đính kèm (: hoặc =).
+    Ví dụ: `/out:C:\\test.txt` -> `/out`, `-EncodedCommand=xyz` -> `-encodedcommand`.
+    """
     return re.split(r"[:=]", argument.lower(), maxsplit=1)[0]
 
 
 def arguments(command: str) -> set[str]:
-    """Return unique /switch, -switch or --switch names, excluding UNC paths."""
+    """Trích xuất tập hợp các tham số switch độc nhất (/switch, -switch, --switch).
+    Loại trừ đường dẫn chia sẻ mạng UNC (bắt đầu bằng // hoặc \\) để không nhận nhầm thành switch.
+    """
     return {normalize_argument(token) for token in split_command_line(command)[1:]
             if re.match(r"^(?:/(?!/)|--?)[a-zA-Z?][a-zA-Z0-9_?-]*(?::|=|$)", token)}
 
 
 def character_counts(command: str) -> np.ndarray:
-    """Partition Unicode characters into upper/lower/digit/space/special classes."""
+    """Đếm số lượng ký tự trong chuỗi câu lệnh theo 5 nhóm phân loại:
+    [0: Chữ hoa, 1: Chữ thường, 2: Chữ số, 3: Khoảng trắng, 4: Ký tự đặc biệt].
+    Phục vụ cho kiểm định Chi-Square goodness-of-fit trong đặc trưng F7.
+    """
     counts = np.zeros(5, dtype=np.float64)
     for char in command:
         index = 0 if char.isupper() else 1 if char.islower() else 2 if char.isdigit() else 3 if char.isspace() else 4
@@ -91,20 +105,16 @@ def character_counts(command: str) -> np.ndarray:
 
 
 class ReferenceDatabase:
-    """Load normalized documentation, Filesec extensions, LOTS domains and hashes.
-
-    documentation.json maps binary basenames to {arguments: [...], source: URL}.
-    signatures.json maps SHA256 to {signer, signature_valid, original_file_name}.
-    xcyclopedia.json may contain the upstream JSON array or hash-keyed object;
-    its captured stdout/stderr is used to discover documented switches. Help
-    capture is necessarily incomplete and is documented as an approximation.
-    """
+    """Load command documentation and exact-hash file identity catalogs."""
 
     def __init__(self, directory: str | Path | None = None) -> None:
         self.documentation: dict[str, set[str]] = {}
         self.suspicious_extensions: set[str] = set()
         self.lots_domains: set[str] = set()
-        self.signatures: dict[str, dict[str, Any]] = {}
+        self.binary_metadata: dict[str, dict[str, Any]] = {}
+        self.winbindex: dict[str, dict[str, Any]] = {}
+        self.hashlookup: dict[str, dict[str, Any]] = {}
+        self.echotrail: dict[str, dict[str, Any]] = {}
         self.directory = str(directory) if directory is not None else ""
         if directory is not None:
             self.load(Path(directory))
@@ -128,9 +138,78 @@ class ReferenceDatabase:
         upstream = directory / "xcyclopedia.json"
         if upstream.exists():
             self.import_xcyclopedia(json.loads(upstream.read_text(encoding="utf-8-sig")))
-        signatures = directory / "signatures.json"
-        if signatures.exists():
-            self.signatures.update({digest.lower(): entry for digest, entry in json.loads(signatures.read_text(encoding="utf-8")).items() if re.fullmatch(r"[0-9a-fA-F]{64}", digest)})
+        metadata = directory / "binary_metadata.json"
+        if metadata.exists():
+            self.binary_metadata.update({digest.lower(): entry for digest, entry in json.loads(metadata.read_text(encoding="utf-8")).items() if re.fullmatch(r"[0-9a-fA-F]{64}", digest)})
+        windows_index = directory / "winbindex.json.gz"
+        if windows_index.exists():
+            with gzip.open(windows_index, "rt", encoding="utf-8") as stream:
+                self.winbindex = json.load(stream)
+        hash_cache = directory / "hashlookup.json"
+        if hash_cache.exists():
+            self._import_hashlookup(json.loads(hash_cache.read_text(encoding="utf-8")))
+        echo_cache = directory / "echotrail.json"
+        if echo_cache.exists():
+            self._import_echotrail(json.loads(echo_cache.read_text(encoding="utf-8")))
+
+    def _import_echotrail(self, cache):
+        self.echotrail = {}
+        for digest, record in cache.items():
+            if record is not None:
+                echotrail_info(digest, record)
+                self.echotrail[digest] = record
+
+    def _import_hashlookup(self, cache):
+        """Apply the same manufacturer rules to cached and newly fetched replies."""
+        for digest, record in cache.items():
+            if record is not None:
+                if not re.fullmatch(r"[0-9a-f]{64}", digest) or str(record.get("SHA-256", "")).lower() != digest:
+                    raise ValueError("Invalid SHA256 in CIRCL hashlookup cache")
+                self.hashlookup[digest] = record_info(record)
+
+    def resolve_hashes(self, pairs: Iterable[ProcessPair]) -> None:
+        """Check all local sources first, then cache API replies for unknown hashes."""
+        hashes = {process.sha256 for pair in pairs for process in (pair.parent, pair.child) if process.sha256}
+        self.resolve_digests(hashes)
+
+    def resolve_digests(self, hashes, *, echotrail_limit=50):
+        """CIRCL fills local misses; EchoTrail may add missing publisher evidence."""
+        if not hasattr(self, "hashlookup"):
+            self.hashlookup = {}
+        hashes = set(hashes)
+        if not hashes:
+            return
+        missing = {digest for digest in hashes if self.lookup_hash(digest) is None}
+        print(f"Hash lookup: {len(hashes)} unique hashes, {len(hashes) - len(missing)} local matches", flush=True)
+        if not self.directory:
+            raise ValueError("A reference directory is required to save API results")
+        if missing:
+            cache = update_cache(missing, Path(self.directory) / "hashlookup.json")
+            self._import_hashlookup(cache)
+        unresolved = {digest for digest in hashes if self.needs_echotrail(digest)}
+        if unresolved:
+            cache = update_echotrail(unresolved, Path(self.directory) / "echotrail.json", echotrail_limit)
+            self._import_echotrail(cache)
+
+    def needs_echotrail(self, digest):
+        """Query unknown identity, not files already attributed to another vendor."""
+        if self.enrich_process(ProcessRecord(sha256=digest)).is_microsoft_binary:
+            return False
+        publisher = self.binary_metadata.get(digest, {}).get("publisher")
+        known = getattr(self, "hashlookup", {}).get(digest)
+        other_manufacturer = known is not None and record_info(known)["microsoft_package_manufacturer"] is False
+        return not publisher and not other_manufacturer
+
+    def lookup_hash(self, digest: str) -> dict[str, Any] | None:
+        """Look up an exact SHA256 without equating a Windows index hit to trust."""
+        digest = digest.strip().lower()
+        binary = self.binary_metadata.get(digest)
+        windows = getattr(self, "winbindex", {}).get(digest)
+        known_file = getattr(self, "hashlookup", {}).get(digest)
+        echo = getattr(self, "echotrail", {}).get(digest)
+        if binary is None and windows is None and known_file is None and echo is None:
+            return None
+        return {"sha256": digest, "binary": binary, "winbindex": windows, "hashlookup": known_file, "echotrail": echo}
 
     def import_xcyclopedia(self, content: Any) -> None:
         """Import upstream FileName/StdOut/Signature fields, preserving unknowns."""
@@ -147,77 +226,82 @@ class ReferenceDatabase:
             digest = text(fields.get("sha256", fields.get("hashsha256", ""))).lower()
             if not re.fullmatch(r"[0-9a-f]{64}", digest):
                 continue
-            signature = fields.get("signature", {})
-            signature = {key(k): v for k, v in signature.items()} if isinstance(signature, dict) else {}
-            valid = boolean(signature.get("status", fields.get("signaturestatus")))
-            # PowerShell SignatureStatus enum uses 0=Valid, unlike boolean 0.
-            if isinstance(fields.get("signaturestatus"), int):
-                valid = fields["signaturestatus"] == 0
-            signer = text(signature.get("subject", fields.get("signaturesubject", "")))
-            certificate = signature.get("signercertificate", {})
+            # Read publisher identity from the upstream catalog; do not validate certificates.
+            details = fields.get("signature", {})
+            details = {key(k): v for k, v in details.items()} if isinstance(details, dict) else {}
+            publisher = text(details.get("subject", fields.get("signaturesubject", "")))
+            certificate = details.get("signercertificate", {})
             if isinstance(certificate, dict):
-                signer = signer or text(certificate.get("Subject"))
-            self.signatures[digest] = {"signer": signer, "signature_valid": valid,
-                                       "original_file_name": text(fields.get("originalfilename", fields.get("metaoriginalfilename", "")))}
+                publisher = publisher or text(certificate.get("Subject"))
+            self.binary_metadata[digest] = {"publisher": publisher,
+                "original_file_name": text(fields.get("originalfilename", fields.get("metaoriginalfilename", "")))}
 
     def enrich_process(self, process: ProcessRecord) -> ProcessRecord:
-        """Fill missing fields using exact hash metadata; observed data wins."""
-        entry = self.signatures.get(process.sha256, {})
+        """Associate a process with Microsoft only through an exact catalog hash."""
+        binary = self.binary_metadata.get(process.sha256, {})
+        windows = getattr(self, "winbindex", {}).get(process.sha256)
+        known_file = getattr(self, "hashlookup", {}).get(process.sha256)
+        if known_file is not None:
+            # Recheck facts from older joblib snapshots; never trust saved policy flags.
+            known_file = record_info(known_file)
+        echo_record = getattr(self, "echotrail", {}).get(process.sha256)
+        echo = echotrail_info(process.sha256, echo_record) if echo_record is not None else None
+        microsoft = (microsoft_publisher(binary.get("publisher")) or windows is not None
+                     or (known_file or {}).get("microsoft_package_manufacturer") is True
+                     or (echo or {}).get("microsoft") is True)
         return replace(process,
-                       signer=process.signer or text(entry.get("signer")),
-                       signature_valid=process.signature_valid if process.signature_valid is not None else boolean(entry.get("signature_valid")),
-                       original_file_name=process.original_file_name or text(entry.get("original_file_name")))
+                       is_microsoft_binary=microsoft,
+                       original_file_name=process.original_file_name or text(binary.get("original_file_name")),
+                       metadata={**process.metadata, "winbindex": windows, "hashlookup": known_file, "echotrail": echo})
 
     def enrich(self, pairs: Iterable[ProcessPair]) -> list[ProcessPair]:
         return [replace(pair, parent=self.enrich_process(pair.parent), child=self.enrich_process(pair.child)) for pair in pairs]
 
-    def import_pe_directory(self, directory: str | Path) -> int:
-        """Read OriginalFilename from local PE files, indexed by computed SHA256.
+    def infer_microsoft(self, pairs: Iterable[ProcessPair]) -> list[ProcessPair]:
+        """Explicit experiment: catalog executable name plus protected Windows path.
 
-        pefile cannot validate Authenticode trust. This operation never sets signer
-        or signature_valid and never executes files. Existing signature data stays.
+        Never writes inferred identity into hash catalogs or the verified flag.
+        Labels and hash-only F26 are unchanged. Names/paths can still be spoofed.
         """
-        import pefile
+        names = {str(name).lower() for entry in self.winbindex.values() for name in entry.get('filenames', [])}
+        names.update(ntpath.basename(entry.get('original_file_name', '')).lower()
+                     for entry in self.binary_metadata.values() if microsoft_publisher(entry.get('publisher')))
+        roots = ('c:\\windows\\system32\\', 'c:\\windows\\syswow64\\',
+                 'c:\\windows\\winsxs\\', 'c:\\windows\\microsoft.net\\', 'c:\\windows\\servicing\\')
 
-        count = 0
-        for path in Path(directory).rglob("*"):
-            if not path.is_file() or path.suffix.lower() not in {".exe", ".dll", ".com", ".scr", ".cpl"}:
-                continue
-            try:
-                digest = hashlib.sha256(path.read_bytes()).hexdigest()
-                with pefile.PE(str(path), fast_load=False) as pe:
-                    original = ""
-                    for group in getattr(pe, "FileInfo", []):
-                        for entry in group:
-                            for table in getattr(entry, "StringTable", []):
-                                value = table.entries.get(b"OriginalFilename", b"")
-                                original = value.decode("utf-8", errors="replace").strip("\x00") or original
-                    if original:
-                        self.signatures.setdefault(digest, {})["original_file_name"] = original
-                        count += 1
-            except (pefile.PEFormatError, OSError):
-                continue
-        return count
+        def infer(process):
+            if process.is_microsoft_binary:
+                return replace(process, metadata={**process.metadata, 'microsoft_identity_status': 'verified'})
+            path = ntpath.normpath(process.image).lower()
+            protected = path.startswith(roots) or path in {'c:\\windows\\explorer.exe', 'c:\\windows\\splwow64.exe'}
+            original = ntpath.basename(process.original_file_name).lower()
+            compatible = not original or original == process.binary_name
+            other_vendor = not self.needs_echotrail(process.sha256)
+            inferred = protected and process.binary_name in names and compatible and not other_vendor
+            return replace(process, metadata={**process.metadata, 'microsoft_identity_status': 'inferred' if inferred else 'unknown'})
 
+        return [replace(pair, parent=infer(pair.parent), child=infer(pair.child), allow_inferred_microsoft=True)
+                for pair in self.enrich(pairs)]
 
 class CorpusEnricher:
-    """Fit per-binary execution frequencies, mean character ratios and time bounds.
+    """Học và trích xuất các thống kê phân phối từ ngữ liệu dòng lệnh tập huấn luyện (Corpus Statistics).
 
-    Arguments count once per process invocation, so F4 divides by invocations of
-    that binary, not by the total count of all switch tokens. Shared GUID parents
-    count once, preventing a prolific parent from distorting the baseline.
+    Bao gồm:
+    - Đếm số lần thực thi của từng binary (`execution_counts`).
+    - Thống kê tần suất xuất hiện của từng switch theo từng binary (`argument_frequency`).
+    - Tỷ lệ ký tự trung bình trên toàn bộ tập train (`character_ratios`) làm phân phối kỳ vọng cho kiểm định Chi-Square.
+    - Phát hiện tham số hiếm (`argument_is_rare`): tham số có tần suất xuất hiện dưới 1% tổng số lần thực thi của binary đó.
     """
 
     def __init__(self) -> None:
         self.argument_frequency: dict[str, Counter[str]] = {}
         self.execution_counts: Counter[str] = Counter()
         self.character_ratios = np.full(5, 0.2, dtype=np.float64)
-        self.time_min = 0.0
-        self.time_max = 0.0
         self.fitted = False
 
     @staticmethod
     def unique_processes(pairs: Iterable[ProcessPair]) -> list[ProcessRecord]:
+        """Trích xuất danh sách các tiến trình độc nhất (tránh đếm trùng tiến trình cha dùng chung)."""
         seen: set[tuple[Any, ...]] = set()
         result: list[ProcessRecord] = []
         for pair in pairs:
@@ -229,6 +313,7 @@ class CorpusEnricher:
         return result
 
     def fit(self, pairs: Iterable[ProcessPair]) -> CorpusEnricher:
+        """Học các thống kê ngữ liệu từ tập các cặp tiến trình huấn luyện."""
         pairs = list(pairs)
         if not pairs:
             raise ValueError("Cannot enrich an empty training corpus")
@@ -246,30 +331,30 @@ class CorpusEnricher:
         self.argument_frequency = dict(self.argument_frequency)
         if not ratios:
             raise ValueError("Training corpus contains no command lines")
+        # Phân phối xác suất ký tự nền tảng (trung bình các tỷ lệ ký tự)
         self.character_ratios = np.mean(ratios, axis=0)
-        deltas = [p.time_diff for p in pairs if p.time_diff is not None and p.time_diff >= 0]
-        self.time_min, self.time_max = (min(deltas), max(deltas)) if deltas else (0.0, 0.0)
         self.fitted = True
         return self
 
     def argument_is_rare(self, binary: str, argument: str) -> bool:
+        """Kiểm tra xem tham số dòng lệnh có phải là tham số hiếm gặp hay không (< 1% số lần gọi)."""
         if not self.fitted:
             raise RuntimeError("CorpusEnricher must be fitted first")
         total = self.execution_counts[binary.lower()]
-        # An unseen argument/binary has zero historical support.
+        # Tham số chưa từng thấy trong lịch sử hoặc tần suất dưới 1% được coi là hiếm gặp
         return total == 0 or self.argument_frequency.get(binary.lower(), {}).get(argument, 0) / total < 0.01
-
-    def normalized_time(self, delta: float | None) -> float:
-        if delta is None or self.time_max <= self.time_min:
-            return 0.0
-        return float(np.clip((delta - self.time_min) / (self.time_max - self.time_min), 0.0, 1.0))
 
 
 class ImageEmbedder:
-    """A real fastText skipgram path embedding with dim=1 and subword OOV support.
+    """Mô hình nhúng đường dẫn tệp thực thi (Image Path Embedding) sử dụng FastText Skipgram 1 chiều (dim=1).
 
-    Native model bytes are embedded in joblib state so saving and reloading never
-    retrains the embedding or changes the feature coordinate system.
+    Đặc điểm kỹ thuật:
+    - Sử dụng mô hình FastText với subword n-gram (minn=2, maxn=6): Giúp tính toán được vector ngay cả khi
+      gặp đường dẫn mới chưa từng xuất hiện trong tập train (Out-Of-Vocabulary / OOV).
+    - Ngữ cảnh đồng xuất hiện (Co-occurrence Context): Mỗi dòng huấn luyện là một cặp `parent_image child_image`,
+      giúp mô hình học mối liên hệ thực thi giữa cha và con.
+    - Nhúng nhị phân (Binary state): File nhị phân C++ của FastText được tuần tự hóa thành mảng byte thô trong
+      `__getstate__` để khi lưu `joblib.dump()`, mô hình được bảo toàn 100% mà không bị retrain.
     """
 
     def __init__(self) -> None:
@@ -277,9 +362,11 @@ class ImageEmbedder:
 
     @staticmethod
     def normalize(image: str) -> str:
+        """Chuẩn hóa đường dẫn: thay khoảng trắng bằng %20, chuẩn hóa slash Windows và đưa về chữ thường."""
         return re.sub(r"\s", "%20", ntpath.normpath(image).lower()) if image else ""
 
     def fit(self, pairs: Iterable[ProcessPair]) -> ImageEmbedder:
+        """Huấn luyện mô hình FastText Unsupervised Skipgram từ các cặp đường dẫn ảnh."""
         try:
             import fasttext
         except ImportError as exc:
@@ -290,7 +377,7 @@ class ImageEmbedder:
             raise ValueError("No process images available for fastText training")
         with tempfile.TemporaryDirectory(prefix="lolbin-fasttext-") as folder:
             corpus = Path(folder) / "images.txt"
-            # A parent/child image per line provides a co-occurrence context.
+            # Ghép đường dẫn cha và con trên cùng 1 dòng để tạo ngữ cảnh đồng xuất hiện
             lines = [self.normalize(pair.parent.image) + " " + self.normalize(pair.child.image) for pair in pairs]
             corpus.write_text("\n".join(lines) + "\n", encoding="utf-8")
             self.model = fasttext.train_unsupervised(str(corpus), model="skipgram", dim=1, minCount=1,
@@ -299,12 +386,14 @@ class ImageEmbedder:
         return self
 
     def transform(self, image: str) -> float:
+        """Chuyển đổi đường dẫn tệp thực thi thành một giá trị số thực float duy nhất (F19/F20)."""
         if self.model is None:
             raise RuntimeError("ImageEmbedder must be fitted first")
         image = self.normalize(image)
         return float(self.model.get_word_vector(image)[0]) if image else 0.0
 
     def __getstate__(self) -> dict[str, Any]:
+        """Tuần tự hóa mô hình C++ FastText thành chuỗi byte nhị phân để lưu trữ qua joblib."""
         if self.model is None:
             return {"native_model": None}
         with tempfile.TemporaryDirectory(prefix="lolbin-save-") as folder:
@@ -313,6 +402,7 @@ class ImageEmbedder:
             return {"native_model": path.read_bytes()}
 
     def __setstate__(self, state: dict[str, Any]) -> None:
+        """Khôi phục lại mô hình FastText từ chuỗi byte nhị phân khi load joblib."""
         self.model = None
         if state["native_model"] is not None:
             import fasttext
