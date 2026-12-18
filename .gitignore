@@ -66,3 +66,5 @@ data/external/xcyclopedia.json
 data/external/winbindex.json.gz
 data/external/hashlookup.json
 data/external/echotrail.json
+
+docs/features.md
